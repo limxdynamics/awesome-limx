@@ -61,12 +61,12 @@ order - these are LimX's official repositories, not community projects.
 
 > **Try it before you install anything:** the official policies and motions run in your browser on Hugging Face Spaces — [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer).
 
-1. **Models** <sub>URDF, MJCF, USD</sub><br>[TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description)
-2. **Interface** <sub>low-level motion SDK, ROS 2</sub><br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (all robots)
-3. **Train** <sub>RL in Isaac Lab / Isaac Gym</sub><br>[TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)
+1. **Models** (URDF, MJCF, USD)<br>[TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description)
+2. **Interface** (low-level motion SDK, ROS 2)<br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (all robots)
+3. **Train** (RL in Isaac Lab / Isaac Gym)<br>[TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)
    - MuJoCo sim-to-sim: [TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim)
    - Manipulation with Pi0.5 on TRON2: [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [6 free task datasets](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)
-4. **Deploy** <sub>ONNX runtime, ROS 2, C++</sub><br>[TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) · Luna: not public yet
+4. **Deploy** (ONNX runtime, ROS 2, C++)<br>[TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) · Luna: not public yet
    - Pretrained ONNX policies on Hugging Face: [TRON1](https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies) · [TRON2](https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies) · [Oli](https://huggingface.co/limxdynamics/oli-rl-policies)
 
 ## Locomotion & whole-body control

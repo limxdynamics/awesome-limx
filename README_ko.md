@@ -60,12 +60,12 @@
 
 > **설치 전에 브라우저에서 체험:** 공식 정책과 모션을 Hugging Face Spaces에서 바로 실행해 볼 수 있습니다 — [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer).
 
-1. **모델** <sub>URDF, MJCF, USD</sub><br>[TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description)
-2. **인터페이스** <sub>저수준 모션 SDK, ROS 2</sub><br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (모든 로봇 공통)
-3. **학습** <sub>Isaac Lab / Isaac Gym 강화학습</sub><br>[TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)
+1. **모델**（URDF, MJCF, USD）<br>[TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description)
+2. **인터페이스**（저수준 모션 SDK, ROS 2）<br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (모든 로봇 공통)
+3. **학습**（Isaac Lab / Isaac Gym 강화학습）<br>[TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)
    - MuJoCo sim-to-sim 검증: [TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim)
    - TRON2 매니퓰레이션(Pi0.5): [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [무료 태스크 데이터셋 6개](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)
-4. **배포** <sub>ONNX 런타임, ROS 2, C++</sub><br>[TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) · Luna: 아직 미공개
+4. **배포**（ONNX 런타임, ROS 2, C++）<br>[TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) · Luna: 아직 미공개
    - Hugging Face의 사전 학습 ONNX 정책: [TRON1](https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies) · [TRON2](https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies) · [Oli](https://huggingface.co/limxdynamics/oli-rl-policies)
 
 ## 보행 및 전신 제어
