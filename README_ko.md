@@ -65,10 +65,10 @@
 | **1 · 모델** | URDF, MJCF, USD | [TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description) |
 | **2 · 인터페이스** | 저수준 모션 SDK, ROS 2 | [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (모든 로봇 공통) |
 | **3 · 학습** | Isaac Lab / Isaac Gym 강화학습 | [TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic) |
-| ↳ 검증 | MuJoCo sim-to-sim | [TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim) |
-| ↳ 매니퓰레이션 | TRON2의 Pi0.5 | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [무료 데이터셋 6개](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83) |
+| ↳&nbsp;검증 | MuJoCo sim-to-sim | [TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim) |
+| ↳&nbsp;매니퓰레이션 | TRON2의 Pi0.5 | [tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [무료 데이터셋 6개](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83) |
 | **4 · 배포** | ONNX 런타임, ROS 2, C++ | [TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) |
-| ↳ 사전 학습 정책 | ONNX, Hugging Face에서 제공 | [TRON1](https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies) · [TRON2](https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies) · [Oli](https://huggingface.co/limxdynamics/oli-rl-policies) |
+| ↳&nbsp;사전 학습 정책 | ONNX, Hugging Face에서 제공 | [TRON1](https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies) · [TRON2](https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies) · [Oli](https://huggingface.co/limxdynamics/oli-rl-policies) |
 
 ## 보행 및 전신 제어
 
