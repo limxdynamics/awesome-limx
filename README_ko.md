@@ -10,19 +10,22 @@
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 
-> LimX 로봇과 LimX SDK 관련 **145**개 프로젝트를 모았고, 그중 **111**개는 오픈소스 코드를 제공합니다. 논문, 코드, 데이터셋, 튜토리얼, 대회 결과, 기업 오픈소스를 다룹니다. LimX 공식 오픈소스는 [GitHub](https://github.com/limxdynamics)와 [Hugging Face](https://huggingface.co/limxdynamics)에서 확인하세요.
->
-> **이 목록에 대하여**: LimX 로봇과 관련된 공개 정보를 각 항목의 원출처 링크와 함께 정리한 목록입니다. 수록은 LimX Dynamics의 보증·인증·추천을 의미하지 않으며, 어떠한 상업적 관계에 대한 LimX의 표명도 아닙니다. 제3자 프로젝트, 논문, 명칭, 자료의 권리는 각 권리자에게 있으며 각자의 라이선스가 적용됩니다. 산업 적용 항목은 링크된 공개 출처의 내용을 요약한 것일 뿐입니다. 정정이나 삭제를 원하시면 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
+> **사람들은 LimX 로봇으로 무엇을 만들었을까요?** 취리히 연방공대는 TRON1으로 드문드문한 발판 위를 민첩하게 걷게 했고, 상하이대학교는 바퀴 다리형 TRON1이 시각 없이 계단을 오르게 했으며, 한 개발자는 로컬 비전-언어 모델로 시뮬레이션 속 TRON2에 집기와 놓기를 지시합니다. LimX 로봇과 LimX SDK 관련 **145**개 프로젝트를 모았고, 그중 **111**개는 오픈소스 코드를 제공합니다. 논문, 코드, 데이터셋, 튜토리얼, 대회 결과, 기업 오픈소스가 포함됩니다. LimX 공식 공개 자료는 [GitHub](https://github.com/limxdynamics)와 [Hugging Face](https://huggingface.co/limxdynamics)에 있습니다.
+
+<p align="center">
+  <a href="https://limxdynamics.github.io/awesome-limx/#lang=ko"><img src="https://img.shields.io/badge/%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B3%B4%EA%B8%B0-1d1d1f?style=for-the-badge" alt="갤러리 보기"></a>
+  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0-2f6feb?style=for-the-badge" alt="프로젝트 제출하기"></a>
+</p>
+
+<p align="center"><a href="https://github.com/limxdynamics/awesome-limx/edit/main/README.md">Pull Request를 보내</a> 한 줄을 추가해도 됩니다. 링크만 있으면 충분하고, 코드는 여러분의 저장소에 그대로 두면 됩니다.</p>
+
+<sub>수록 내용은 모두 공개 출처에서 가져온 것이며, LimX Dynamics의 보증을 의미하지 않습니다. [이 목록에 대하여](#이-목록에-대하여)</sub>
 
 **기종별로 찾기**
 
 | [**TRON1**](robots/TRON1_ko.md) | [**TRON2**](robots/TRON2_ko.md) | [**Oli**](robots/Oli_ko.md) | [**Luna**](robots/Luna_ko.md) | [**P1**](robots/P1_ko.md) | [**W1**](robots/W1_ko.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 88개 | 32개 | 25개 | 3개 | 3개 | 3개 |
-
-**보면서 찾고 싶다면:** [갤러리](https://limxdynamics.github.io/awesome-limx/#lang=ko)에서 모든 항목을 카드로 보고, 데모 영상 링크를 확인하고, 기종·유형·실제 로봇/시뮬레이션으로 거를 수 있습니다.
-
-**LimX 로봇으로 무언가 만들었나요?** 이 목록에 추가할 수 있습니다 —— [Pull Request 보내기](https://github.com/limxdynamics/awesome-limx/edit/main/README.md)(한 줄만 추가), 파일을 직접 수정하고 싶지 않다면 [제출 양식](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)을 이용하세요. 링크만 있으면 됩니다. 코드는 원래 저장소에 그대로 두시면 됩니다.
 
 ## 목차
 
@@ -322,6 +325,10 @@ LimX 로봇이 관련된 기업 오픈소스와 공개 수상 내역을 출처 �
 
 제휴 및 구매 문의는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
+
+## 이 목록에 대하여
+
+LimX 로봇과 관련된 공개 정보를 각 항목의 원출처 링크와 함께 정리한 목록입니다. 수록은 LimX Dynamics의 보증·인증·추천을 의미하지 않으며, 어떠한 상업적 관계에 대한 LimX의 표명도 아닙니다. 제3자 프로젝트, 논문, 명칭, 자료의 권리는 각 권리자에게 있으며 각자의 라이선스가 적용됩니다. 산업 적용 항목은 링크된 공개 출처의 내용을 요약한 것일 뿐입니다. 정정이나 삭제를 원하시면 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
 ## 라이선스
 

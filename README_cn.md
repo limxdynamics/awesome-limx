@@ -10,19 +10,22 @@
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E5%BC%80%E5%8F%91%E8%80%85%E7%A4%BE%E5%8C%BA-07C160?logo=wechat&logoColor=white" alt="微信开发者社区"></a>
 </p>
 
-> 收录 **145** 个项目，其中 **111** 个有开源代码，都围绕 LimX 机器人或 LimX SDK：论文、代码、数据集、教程、比赛成绩和企业开源项目。官方开源请见 [GitHub](https://github.com/limxdynamics) 和 [Hugging Face](https://huggingface.co/limxdynamics)。
->
-> **关于本列表**：本列表汇编与 LimX 机器人相关的公开信息，每条均附原始来源链接。收录不代表逐际动力对相关项目、成果或企业的认可、认证或背书，也不构成逐际动力对任何商业合作关系的表述。第三方项目、论文、名称及素材的权利归各自权利人所有，并适用其各自的许可证。行业应用类条目仅转述所附公开来源的内容。如需更正或下架，请发邮件至 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
+> **大家用 LimX 机器人做了什么？** 苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里收录 **145** 个项目，其中 **111** 个有开源代码，都围绕 LimX 机器人或 LimX SDK：论文、代码、数据集、教程、比赛成绩和企业开源项目。官方开源请见 [GitHub](https://github.com/limxdynamics) 和 [Hugging Face](https://huggingface.co/limxdynamics)。
+
+<p align="center">
+  <a href="https://limxdynamics.github.io/awesome-limx/#lang=cn"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%9B%BE%E5%BA%93-1d1d1f?style=for-the-badge" alt="浏览图库"></a>
+  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/%E6%8F%90%E4%BA%A4%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE-2f6feb?style=for-the-badge" alt="提交你的项目"></a>
+</p>
+
+<p align="center">也可以直接<a href="https://github.com/limxdynamics/awesome-limx/edit/main/README.md">提 Pull Request</a> 加一行。给个链接就够了，代码留在你自己的仓里。</p>
+
+<sub>收录内容均来自公开来源，不代表逐际动力的背书。[关于本列表](#关于本列表)</sub>
 
 **按机型直达**
 
 | [**TRON1**](robots/TRON1_cn.md) | [**TRON2**](robots/TRON2_cn.md) | [**Oli**](robots/Oli_cn.md) | [**Luna**](robots/Luna_cn.md) | [**P1**](robots/P1_cn.md) | [**W1**](robots/W1_cn.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 88&nbsp;条 | 32&nbsp;条 | 25&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 |
-
-**想直接看？** [图库](https://limxdynamics.github.io/awesome-limx/#lang=cn)把每条做成卡片，附演示视频链接，并可按机型、类型、实机或仿真筛选。
-
-**用 LimX 机器人做出过东西？** 欢迎加到这个清单里 —— 直接[提 Pull Request](https://github.com/limxdynamics/awesome-limx/edit/main/README.md)加一行；不想改文件的话，[填写提交表单](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)也可以。给个链接就够了，代码留在你自己的仓里。
 
 ## 目录
 
@@ -322,6 +325,10 @@ _15 个条目，分 2 组_
 
 合作采购请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
+
+## 关于本列表
+
+本列表汇编与 LimX 机器人相关的公开信息，每条均附原始来源链接。收录不代表逐际动力对相关项目、成果或企业的认可、认证或背书，也不构成逐际动力对任何商业合作关系的表述。第三方项目、论文、名称及素材的权利归各自权利人所有，并适用其各自的许可证。行业应用类条目仅转述所附公开来源的内容。如需更正或下架，请发邮件至 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
 ## 许可
 

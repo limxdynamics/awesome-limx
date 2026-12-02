@@ -10,19 +10,22 @@
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 
-> **145** projects around LimX robots and the LimX SDK, **111** of them with open-source code: papers, code, datasets, tutorials, competition results and company open source. LimX's own releases are on [GitHub](https://github.com/limxdynamics) and [Hugging Face](https://huggingface.co/limxdynamics).
->
-> **About this list.** It compiles publicly available information about work that uses LimX robots, with a link to each original source. A listing is not an endorsement or certification by LimX Dynamics, and it is not a statement by LimX about any business relationship. Third-party projects, papers, names and media belong to their owners and stay under their own licenses. Industry entries only summarize what the linked public source reports. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
+> **What have people built with LimX robots?** ETH Zurich has TRON1 walking nimbly across sparse footholds, Shanghai University has a wheeled TRON1 climbing stairs blind, and a developer uses a local vision-language model to direct TRON2 to pick and place in simulation. This list collects **145** projects around LimX robots and the LimX SDK, **111** of them with open-source code: papers, code, datasets, tutorials, competition results and company open source. LimX's own releases are on [GitHub](https://github.com/limxdynamics) and [Hugging Face](https://huggingface.co/limxdynamics).
+
+<p align="center">
+  <a href="https://limxdynamics.github.io/awesome-limx/"><img src="https://img.shields.io/badge/Browse%20the%20gallery-1d1d1f?style=for-the-badge" alt="Browse the gallery"></a>
+  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/Submit%20your%20project-2f6feb?style=for-the-badge" alt="Submit your project"></a>
+</p>
+
+<p align="center">Or <a href="https://github.com/limxdynamics/awesome-limx/edit/main/README.md">open a pull request</a> with one row. A link is enough; your code stays in your own repository.</p>
+
+<sub>Entries come from public sources and do not imply endorsement by LimX Dynamics. [More about this list](#about-this-list)</sub>
 
 **Find by robot**
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) | [**P1**](robots/P1.md) | [**W1**](robots/W1.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 88&nbsp;projects | 32&nbsp;projects | 25&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects |
-
-**Prefer to look?** The [gallery](https://limxdynamics.github.io/awesome-limx/) shows every entry as a card, with links to demo videos and filters by robot, type and real or sim.
-
-**Built something with a LimX robot?** Add it to the list — [open a pull request](https://github.com/limxdynamics/awesome-limx/edit/main/README.md) with one row, or [fill the submission form](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml) if you would rather not edit the file. A link is enough; your code stays in your own repository.
 
 ## Contents
 
@@ -323,6 +326,10 @@ A listing is not an endorsement, and all rights stay with the owners. Owners can
 
 For partnership and procurement inquiries, contact [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
+
+## About this list
+
+It compiles publicly available information about work that uses LimX robots, with a link to each original source. A listing is not an endorsement or certification by LimX Dynamics, and it is not a statement by LimX about any business relationship. Third-party projects, papers, names and media belong to their owners and stay under their own licenses. Industry entries only summarize what the linked public source reports. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
 ## License
 

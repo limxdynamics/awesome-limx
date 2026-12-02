@@ -10,19 +10,22 @@
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 
-> LimX のロボットと LimX SDK にまつわる **145** プロジェクトを収録しています。うち **111** 件はオープンソースコードあり。論文、コード、データセット、チュートリアル、競技会の結果、企業のオープンソースを扱います。LimX 公式のオープンソースは [GitHub](https://github.com/limxdynamics) と [Hugging Face](https://huggingface.co/limxdynamics) をご覧ください。
->
-> **このリストについて**：LimX のロボットに関する公開情報を、各項目の出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証を意味せず、いかなる商業上の関係についての LimX の表明でもありません。第三者のプロジェクト、論文、名称、素材の権利はそれぞれの権利者に帰属し、各自のライセンスが適用されます。産業応用の項目は、リンク先の公開情報の内容を要約したものにすぎません。訂正や掲載の取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) までご連絡ください。
+> **LimX のロボットでみんなは何を作ったのか？** チューリッヒ工科大学は TRON1 でまばらな足場を軽快に歩かせ、上海大学は車輪脚型 TRON1 に視覚なしで階段を登らせ、ある開発者はローカルの視覚言語モデルでシミュレーション内の TRON2 にピック＆プレースを指示しています。LimX のロボットと LimX SDK にまつわる **145** プロジェクトを収録しています。うち **111** 件はオープンソースコードあり。論文、コード、データセット、チュートリアル、大会結果、企業のオープンソースを含みます。LimX 公式のリリースは [GitHub](https://github.com/limxdynamics) と [Hugging Face](https://huggingface.co/limxdynamics) にあります。
+
+<p align="center">
+  <a href="https://limxdynamics.github.io/awesome-limx/#lang=ja"><img src="https://img.shields.io/badge/%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%92%E8%A6%8B%E3%82%8B-1d1d1f?style=for-the-badge" alt="ギャラリーを見る"></a>
+  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%92%E6%8A%95%E7%A8%BF-2f6feb?style=for-the-badge" alt="プロジェクトを投稿"></a>
+</p>
+
+<p align="center"><a href="https://github.com/limxdynamics/awesome-limx/edit/main/README.md">Pull Request を送って</a> 1 行追加することもできます。リンクだけで十分で、コードはご自身のリポジトリに置いたままで構いません。</p>
+
+<sub>掲載内容はすべて公開情報に基づくもので、LimX Dynamics による推奨を意味するものではありません。[このリストについて](#このリストについて)</sub>
 
 **機種から探す**
 
 | [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) | [**P1**](robots/P1_ja.md) | [**W1**](robots/W1_ja.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 88&nbsp;件 | 32&nbsp;件 | 25&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 |
-
-**見て探したい方へ：** [ギャラリー](https://limxdynamics.github.io/awesome-limx/#lang=ja)では各項目をカードで表示し、デモ動画へのリンクも掲載しています。機種・種別・実機/シミュレーションで絞り込めます。
-
-**LimX のロボットで何か作りましたか？** このリストに追加できます —— [Pull Request を送る](https://github.com/limxdynamics/awesome-limx/edit/main/README.md)（1 行追加するだけ）、ファイルを編集したくない場合は[投稿フォーム](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)をご利用ください。リンクだけで構いません。コードはご自身のリポジトリに置いたままで大丈夫です。
 
 ## 目次
 
@@ -322,6 +325,10 @@ LimX のロボットが関わる企業のオープンソースと公開された
 
 提携・購入のお問い合わせは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) まで。
 
+
+## このリストについて
+
+LimX のロボットに関する公開情報を、各項目の出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証を意味せず、いかなる商業上の関係についての LimX の表明でもありません。第三者のプロジェクト、論文、名称、素材の権利はそれぞれの権利者に帰属し、各自のライセンスが適用されます。産業応用の項目は、リンク先の公開情報の内容を要約したものにすぎません。訂正や掲載の取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) までご連絡ください。
 
 ## ライセンス
 
