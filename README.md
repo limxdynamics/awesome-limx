@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) | [**P1**](robots/P1.md) | [**W1**](robots/W1.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 88&nbsp;projects | 32&nbsp;projects | 25&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects |
+| 88&nbsp;projects | 32&nbsp;projects | 26&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects |
 
 </div>
 
@@ -38,7 +38,7 @@
   - [Model-based control](#model-based-control)
   - [Motion tracking & retargeting](#motion-tracking--retargeting)
 - [Perception & navigation](#perception--navigation) — 13
-- [Manipulation](#manipulation) — 11
+- [Manipulation](#manipulation) — 12
 - [Embodied AI](#embodied-ai) — 12
 - [Tools, simulation & SDK](#tools-simulation--sdk) — 24
   - [Training frameworks](#training-frameworks)
@@ -166,10 +166,11 @@ _13 entries: 2 papers · 11 code_
 
 ## Manipulation
 
-_11 entries: 5 papers · 6 code_
+_12 entries: 6 papers · 6 code_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**: distils black-box VLA, world-action and agentic teacher policies into compact whole-body controllers, refined with human corrections | `Oli` | HKU, LimX, TU Delft | 2026 | Paper | [project](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cola-on-tron2"></a>**COLA on TRON2**: COLA human-robot collaborative carrying, ported from Unitree G1 | `TRON2`&nbsp;*sim* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | Code | [code](https://github.com/Matt14-mander/COLA_TRON2) |
 | <a id="p-holistic-loco-manipulation"></a>**Holistic Loco-Manipulation**: RL whole-body controller mapping 6-DoF end-effector targets to leg and arm actions on TRON1 with an arm | `TRON1` | ZJU-UIUC, LimX | 2026 | Paper | [paper](https://arxiv.org/abs/2609.18930) |
 | <a id="p-tron1-to-ur5e-bottle-transfer"></a>**TRON1-to-UR5e Bottle Transfer**: biped carries a bottle to a handover zone where a UR5e arm grasps it, in MuJoCo (Korean) | `TRON1`&nbsp;*sim* | [Centaucyan](https://github.com/Centaucyan) | 2026 | Code | [code](https://github.com/Centaucyan/Proj_Transferring_bottle_from_tron1_to_ur5e_in_mujoco_env) |
@@ -315,7 +316,7 @@ Entries per robot and section:
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1.md) | **88** | 33 | 12 | 6 | 1 | 18 | 10 | 8 |
 | [`TRON2`](robots/TRON2.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
-| [`Oli`](robots/Oli.md) | **25** | 14 |  | 2 | 3 | 3 | 2 | 1 |
+| [`Oli`](robots/Oli.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
 | [`Luna`](robots/Luna.md) | **3** | 2 | 1 |  |  |  |  |  |
 | [`P1`](robots/P1.md) | **3** | 3 |  |  |  |  |  |  |
 | [`W1`](robots/W1.md) | **3** | 2 |  | 1 |  |  |  |  |

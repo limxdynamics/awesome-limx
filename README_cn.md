@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1_cn.md) | [**TRON2**](robots/TRON2_cn.md) | [**Oli**](robots/Oli_cn.md) | [**Luna**](robots/Luna_cn.md) | [**P1**](robots/P1_cn.md) | [**W1**](robots/W1_cn.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 88&nbsp;条 | 32&nbsp;条 | 25&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 |
+| 88&nbsp;条 | 32&nbsp;条 | 26&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 |
 
 </div>
 
@@ -38,7 +38,7 @@
   - [基于模型的控制](#基于模型的控制)
   - [动作跟踪与重定向](#动作跟踪与重定向)
 - [感知与导航](#感知与导航) — 13
-- [操作](#操作) — 11
+- [操作](#操作) — 12
 - [具身智能](#具身智能) — 12
 - [工具、仿真与 SDK](#工具仿真与-sdk) — 24
   - [训练框架](#训练框架)
@@ -165,10 +165,11 @@ _13 个条目：2 篇论文 · 11 个代码_
 
 ## 操作
 
-_11 个条目：5 篇论文 · 6 个代码_
+_12 个条目：6 篇论文 · 6 个代码_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**：把 VLA、世界动作模型等黑盒教师策略蒸馏成轻量的全身控制器，再结合人工纠正继续训练 | `Oli` | 香港大学、逐际动力、代尔夫特理工 | 2026 | 论文 | [主页](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cola-on-tron2"></a>**COLA on TRON2**：把 COLA 人机协同搬运从 Unitree G1 移植过来 | `TRON2`&nbsp;*仿真* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | 代码 | [代码](https://github.com/Matt14-mander/COLA_TRON2) |
 | <a id="p-holistic-loco-manipulation"></a>**全身一体化移动操作**：强化学习全身控制器，把 6 自由度末端目标直接映射为加装机械臂的 TRON1 的腿臂动作 | `TRON1` | 浙大-UIUC、逐际动力 | 2026 | 论文 | [论文](https://arxiv.org/abs/2609.18930) |
 | <a id="p-tron1-to-ur5e-bottle-transfer"></a>**TRON1 与 UR5e 交接水瓶**：双足机器人把瓶子送到交接区，再由 UR5e 机械臂抓取，基于 MuJoCo（韩语） | `TRON1`&nbsp;*仿真* | [Centaucyan](https://github.com/Centaucyan) | 2026 | 代码 | [代码](https://github.com/Centaucyan/Proj_Transferring_bottle_from_tron1_to_ur5e_in_mujoco_env) |
@@ -314,7 +315,7 @@ _15 个条目，分 2 组_
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1_cn.md) | **88** | 33 | 12 | 6 | 1 | 18 | 10 | 8 |
 | [`TRON2`](robots/TRON2_cn.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
-| [`Oli`](robots/Oli_cn.md) | **25** | 14 |  | 2 | 3 | 3 | 2 | 1 |
+| [`Oli`](robots/Oli_cn.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
 | [`Luna`](robots/Luna_cn.md) | **3** | 2 | 1 |  |  |  |  |  |
 | [`P1`](robots/P1_cn.md) | **3** | 3 |  |  |  |  |  |  |
 | [`W1`](robots/W1_cn.md) | **3** | 2 |  | 1 |  |  |  |  |

@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> 基于 Oli 的 **25** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 Oli 的 **26** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -17,7 +17,7 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 ## 目录
 
 - [运动控制](#运动控制) — 14
-- [操作](#操作) — 2
+- [操作](#操作) — 3
 - [具身智能](#具身智能) — 3
 - [工具、仿真与 SDK](#工具仿真与-sdk) — 3
 - [教学与竞赛](#教学与竞赛) — 2
@@ -65,6 +65,7 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**：把 VLA、世界动作模型等黑盒教师策略蒸馏成轻量的全身控制器，再结合人工纠正继续训练 | `Oli` | 香港大学、逐际动力、代尔夫特理工 | 2026 | 论文 | [主页](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cwi"></a>**CWI**：把动捕数据与指令结合的复合全身模仿系统，用于边走边操作 | `Oli` | 逐际动力、港大等 | 2026 | 论文 | [主页](https://cwi-ral.github.io/CWI-RAL-Webpage/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2606.27676) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Oli 的 Quest VR 遥操作**：用 Meta Quest 遥操作双臂、夹爪和头部，机器人相机画面实时回传头显 | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | 代码 | [代码](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
 

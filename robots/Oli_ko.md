@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> Oli로 만든 **25**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
+> Oli로 만든 **26**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
 >
 > 공개 출처에서 정리했으며 각 항목에 원출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아닙니다. 제3자 프로젝트에는 각자의 라이선스가 적용되며 권리는 각 권리자에게 있습니다. 정정이나 삭제는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
@@ -17,7 +17,7 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 ## 목차
 
 - [보행 및 전신 제어](#보행-및-전신-제어) — 14
-- [매니퓰레이션](#매니퓰레이션) — 2
+- [매니퓰레이션](#매니퓰레이션) — 3
 - [임바디드 AI](#임바디드-ai) — 3
 - [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 3
 - [교육 및 대회](#교육-및-대회) — 2
@@ -65,6 +65,7 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**: VLA·월드 액션 모델 등 블랙박스 교사 정책을 경량 전신 제어기로 증류하고 사람의 수정으로 다듬는 사후 학습 | `Oli` | HKU, LimX, TU Delft | 2026 | 논문 | [프로젝트](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cwi"></a>**CWI**: 모캡과 명령을 결합한 복합 전신 모방으로 걸으면서 조작 | `Oli` | LimX, HKU et al. | 2026 | 논문 | [프로젝트](https://cwi-ral.github.io/CWI-RAL-Webpage/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2606.27676) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Quest VR Teleop for Oli**: Meta Quest로 양팔·그리퍼·머리를 원격 조작, 카메라 영상을 헤드셋에 실시간 표시 | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | 코드 | [코드](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
 

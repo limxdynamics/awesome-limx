@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> Oli を使った **25** プロジェクト（[Awesome LimX](../README_ja.md) より）。
+> Oli を使った **26** プロジェクト（[Awesome LimX](../README_ja.md) より）。
 >
 > 公開情報を出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証や商業上の関係の表明ではありません。第三者のプロジェクトには各自のライセンスが適用され、権利は各権利者に帰属します。訂正や取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) まで。
 
@@ -17,7 +17,7 @@ Oli 公式リポジトリ：[humanoid-description](https://github.com/limxdynami
 ## 目次
 
 - [移動と全身制御](#移動と全身制御) — 14
-- [マニピュレーション](#マニピュレーション) — 2
+- [マニピュレーション](#マニピュレーション) — 3
 - [エンボディドAI](#エンボディドai) — 3
 - [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 3
 - [教育と競技会](#教育と競技会) — 2
@@ -65,6 +65,7 @@ Oli 公式リポジトリ：[humanoid-description](https://github.com/limxdynami
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**：VLA・世界行動モデルなどブラックボックスの教師方策を小型の全身制御器に蒸留し、人による修正で仕上げる | `Oli` | HKU, LimX, TU Delft | 2026 | 論文 | [プロジェクト](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cwi"></a>**CWI**：モーキャプと指令を組み合わせた複合全身模倣で、歩きながらの操作を実現 | `Oli` | LimX, HKU et al. | 2026 | 論文 | [プロジェクト](https://cwi-ral.github.io/CWI-RAL-Webpage/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2606.27676) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Quest VR Teleop for Oli**：Meta Quest で両腕・グリッパー・頭部を遠隔操作し、カメラ映像をヘッドセットに表示 | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | コード | [コード](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
 

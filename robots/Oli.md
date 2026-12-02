@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> **25** projects built on Oli, from the [Awesome LimX](../README.md) list.
+> **26** projects built on Oli, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -17,7 +17,7 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 ## Contents
 
 - [Locomotion & whole-body control](#locomotion--whole-body-control) — 14
-- [Manipulation](#manipulation) — 2
+- [Manipulation](#manipulation) — 3
 - [Embodied AI](#embodied-ai) — 3
 - [Tools, simulation & SDK](#tools-simulation--sdk) — 3
 - [Education & competitions](#education--competitions) — 2
@@ -65,6 +65,7 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**: distils black-box VLA, world-action and agentic teacher policies into compact whole-body controllers, refined with human corrections | `Oli` | HKU, LimX, TU Delft | 2026 | Paper | [project](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cwi"></a>**CWI**: composite whole-body imitation combining mocap and commands for walking while manipulating | `Oli` | LimX, HKU et al. | 2026 | Paper | [project](https://cwi-ral.github.io/CWI-RAL-Webpage/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2606.27676) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Quest VR Teleop for Oli**: Meta Quest teleoperation of both arms, grippers and head, with live camera video in the headset | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | Code | [code](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
 

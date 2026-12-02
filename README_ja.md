@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) | [**P1**](robots/P1_ja.md) | [**W1**](robots/W1_ja.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 88&nbsp;件 | 32&nbsp;件 | 25&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 |
+| 88&nbsp;件 | 32&nbsp;件 | 26&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 |
 
 </div>
 
@@ -38,7 +38,7 @@
   - [モデルベース制御](#モデルベース制御)
   - [モーショントラッキングとリターゲティング](#モーショントラッキングとリターゲティング)
 - [知覚とナビゲーション](#知覚とナビゲーション) — 13
-- [マニピュレーション](#マニピュレーション) — 11
+- [マニピュレーション](#マニピュレーション) — 12
 - [エンボディドAI](#エンボディドai) — 12
 - [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 24
   - [学習フレームワーク](#学習フレームワーク)
@@ -165,10 +165,11 @@ _13 件：論文 2 · コード 11_
 
 ## マニピュレーション
 
-_11 件：論文 5 · コード 6_
+_12 件：論文 6 · コード 6_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-rapid"></a>**RAPID**：VLA・世界行動モデルなどブラックボックスの教師方策を小型の全身制御器に蒸留し、人による修正で仕上げる | `Oli` | HKU, LimX, TU Delft | 2026 | 論文 | [プロジェクト](https://song-kun.github.io/RAPID/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2611.41658) |
 | <a id="p-cola-on-tron2"></a>**COLA on TRON2**：人とロボットの協調搬送 COLA を Unitree G1 から移植 | `TRON2`&nbsp;*sim* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | コード | [コード](https://github.com/Matt14-mander/COLA_TRON2) |
 | <a id="p-holistic-loco-manipulation"></a>**Holistic Loco-Manipulation**：6 自由度の手先目標を、アーム付き TRON1 の脚と腕の動作に直接写像する RL 全身制御 | `TRON1` | ZJU-UIUC, LimX | 2026 | 論文 | [論文](https://arxiv.org/abs/2609.18930) |
 | <a id="p-tron1-to-ur5e-bottle-transfer"></a>**TRON1-to-UR5e Bottle Transfer**：二足ロボットが瓶を受け渡し場所へ運び、UR5e アームが把持、MuJoCo で実装（韓国語） | `TRON1`&nbsp;*sim* | [Centaucyan](https://github.com/Centaucyan) | 2026 | コード | [コード](https://github.com/Centaucyan/Proj_Transferring_bottle_from_tron1_to_ur5e_in_mujoco_env) |
@@ -314,7 +315,7 @@ LimX のロボットが関わる企業のオープンソースと公開された
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1_ja.md) | **88** | 33 | 12 | 6 | 1 | 18 | 10 | 8 |
 | [`TRON2`](robots/TRON2_ja.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
-| [`Oli`](robots/Oli_ja.md) | **25** | 14 |  | 2 | 3 | 3 | 2 | 1 |
+| [`Oli`](robots/Oli_ja.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
 | [`Luna`](robots/Luna_ja.md) | **3** | 2 | 1 |  |  |  |  |  |
 | [`P1`](robots/P1_ja.md) | **3** | 3 |  |  |  |  |  |  |
 | [`W1`](robots/W1_ja.md) | **3** | 2 |  | 1 |  |  |  |  |
