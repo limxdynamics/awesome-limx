@@ -10,7 +10,7 @@
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E5%BC%80%E5%8F%91%E8%80%85%E7%A4%BE%E5%8C%BA-07C160?logo=wechat&logoColor=white" alt="微信开发者社区"></a>
 </p>
 
-> **大家用 LimX 机器人做了什么？** 苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里收录 **145** 个项目，其中 **111** 个有开源代码，都围绕 LimX 机器人或 LimX SDK：论文、代码、数据集、教程、比赛成绩和企业开源项目。官方开源请见 [GitHub](https://github.com/limxdynamics) 和 [Hugging Face](https://huggingface.co/limxdynamics)。
+> **大家用 LimX 机器人做了什么？** 苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里收录 100+ 个项目，大部分有开源代码，都围绕 LimX 机器人或 LimX SDK：论文、代码、数据集、教程、比赛成绩和企业开源项目。官方开源请见 [GitHub](https://github.com/limxdynamics) 和 [Hugging Face](https://huggingface.co/limxdynamics)。
 
 <p align="center">
   <a href="https://limxdynamics.github.io/awesome-limx/#lang=cn"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%9B%BE%E5%BA%93-2f6feb?style=for-the-badge" alt="浏览图库"></a>&nbsp;

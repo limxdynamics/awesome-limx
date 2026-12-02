@@ -10,7 +10,7 @@
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
 </p>
 
-> **LimX のロボットでみんなは何を作ったのか？** チューリッヒ工科大学は TRON1 でまばらな足場を軽快に歩かせ、上海大学は車輪脚型 TRON1 に視覚なしで階段を登らせ、ある開発者はローカルの視覚言語モデルでシミュレーション内の TRON2 にピック＆プレースを指示しています。LimX のロボットと LimX SDK にまつわる **145** プロジェクトを収録しています。うち **111** 件はオープンソースコードあり。論文、コード、データセット、チュートリアル、大会結果、企業のオープンソースを含みます。LimX 公式のリリースは [GitHub](https://github.com/limxdynamics) と [Hugging Face](https://huggingface.co/limxdynamics) にあります。
+> **LimX のロボットでみんなは何を作ったのか？** チューリッヒ工科大学は TRON1 でまばらな足場を軽快に歩かせ、上海大学は車輪脚型 TRON1 に視覚なしで階段を登らせ、ある開発者はローカルの視覚言語モデルでシミュレーション内の TRON2 にピック＆プレースを指示しています。LimX のロボットと LimX SDK にまつわるプロジェクトを 100 件以上収録しています。多くはオープンソースコードあり。論文、コード、データセット、チュートリアル、大会結果、企業のオープンソースを含みます。LimX 公式のリリースは [GitHub](https://github.com/limxdynamics) と [Hugging Face](https://huggingface.co/limxdynamics) にあります。
 
 <p align="center">
   <a href="https://limxdynamics.github.io/awesome-limx/#lang=ja"><img src="https://img.shields.io/badge/%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%92%E8%A6%8B%E3%82%8B-2f6feb?style=for-the-badge" alt="ギャラリーを見る"></a>&nbsp;
