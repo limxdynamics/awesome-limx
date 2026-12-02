@@ -61,7 +61,7 @@
 > **インストール前にブラウザで試す：**公式のポリシーとモーションを Hugging Face Spaces 上でそのまま動かせます — [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)。
 
 1. **モデル**（URDF、MJCF、USD）<br>[TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description)
-2. **インターフェース**（低レベル運動 SDK、ROS 2）<br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (全機種共通)
+2. **インターフェース**（低レベル運動 SDK、ROS 2）<br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)（全機種共通）
 3. **学習**（Isaac Lab / Isaac Gym で強化学習）<br>[TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)
    - MuJoCo での sim-to-sim 検証：[TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim)
    - TRON2 マニピュレーション（Pi0.5）：[tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [無料タスクデータセット 6 件](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)
