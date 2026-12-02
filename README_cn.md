@@ -13,13 +13,11 @@
 > **大家用 LimX 机器人做了什么？** 苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里收录 **145** 个项目，其中 **111** 个有开源代码，都围绕 LimX 机器人或 LimX SDK：论文、代码、数据集、教程、比赛成绩和企业开源项目。官方开源请见 [GitHub](https://github.com/limxdynamics) 和 [Hugging Face](https://huggingface.co/limxdynamics)。
 
 <p align="center">
-  <a href="https://limxdynamics.github.io/awesome-limx/#lang=cn"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%9B%BE%E5%BA%93-1d1d1f?style=for-the-badge" alt="浏览图库"></a>
+  <a href="https://limxdynamics.github.io/awesome-limx/#lang=cn"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%9B%BE%E5%BA%93-1d1d1f?style=for-the-badge" alt="浏览图库"></a>&nbsp;
   <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/%E6%8F%90%E4%BA%A4%E4%BD%A0%E7%9A%84%E9%A1%B9%E7%9B%AE-2f6feb?style=for-the-badge" alt="提交你的项目"></a>
+  <br>
+  <sub>收录内容均来自公开来源，不代表逐际动力的背书 · <a href="#关于本列表">关于本列表</a></sub>
 </p>
-
-<p align="center">也可以直接<a href="https://github.com/limxdynamics/awesome-limx/edit/main/README.md">提 Pull Request</a> 加一行。给个链接就够了，代码留在你自己的仓里。</p>
-
-<sub>收录内容均来自公开来源，不代表逐际动力的背书。[关于本列表](#关于本列表)</sub>
 
 **按机型直达**
 

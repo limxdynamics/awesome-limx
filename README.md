@@ -13,13 +13,11 @@
 > **What have people built with LimX robots?** ETH Zurich has TRON1 walking nimbly across sparse footholds, Shanghai University has a wheeled TRON1 climbing stairs blind, and a developer uses a local vision-language model to direct TRON2 to pick and place in simulation. This list collects **145** projects around LimX robots and the LimX SDK, **111** of them with open-source code: papers, code, datasets, tutorials, competition results and company open source. LimX's own releases are on [GitHub](https://github.com/limxdynamics) and [Hugging Face](https://huggingface.co/limxdynamics).
 
 <p align="center">
-  <a href="https://limxdynamics.github.io/awesome-limx/"><img src="https://img.shields.io/badge/Browse%20the%20gallery-1d1d1f?style=for-the-badge" alt="Browse the gallery"></a>
+  <a href="https://limxdynamics.github.io/awesome-limx/"><img src="https://img.shields.io/badge/Browse%20the%20gallery-1d1d1f?style=for-the-badge" alt="Browse the gallery"></a>&nbsp;
   <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/Submit%20your%20project-2f6feb?style=for-the-badge" alt="Submit your project"></a>
+  <br>
+  <sub>Entries come from public sources and do not imply endorsement by LimX Dynamics · <a href="#about-this-list">More about this list</a></sub>
 </p>
-
-<p align="center">Or <a href="https://github.com/limxdynamics/awesome-limx/edit/main/README.md">open a pull request</a> with one row. A link is enough; your code stays in your own repository.</p>
-
-<sub>Entries come from public sources and do not imply endorsement by LimX Dynamics. [More about this list](#about-this-list)</sub>
 
 **Find by robot**
 
