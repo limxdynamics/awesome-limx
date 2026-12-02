@@ -60,16 +60,13 @@
 
 > **インストール前にブラウザで試す：**公式のポリシーとモーションを Hugging Face Spaces 上でそのまま動かせます — [TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)。
 
-<table>
-<tr><th>ステップ</th><th>TRON1</th><th>TRON2</th><th>Oli</th><th>Luna</th></tr>
-<tr><td><b>1 · モデル</b><br><sub>URDF、MJCF、USD</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-robot-description">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2-robot-description">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-description">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/luna-description">リポジトリ</a></td></tr>
-<tr><td><b>2 · インターフェース</b><br><sub>低レベル運動 SDK、ROS 2</sub></td><td colspan="4" align="center"><a href="https://github.com/limxdynamics/limxsdk-lowlevel">limxsdk-lowlevel</a> <sub>(全機種共通)</sub></td></tr>
-<tr><td><b>3 · 学習</b><br><sub>Isaac Lab / Isaac Gym で強化学習</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-rl-isaaclab">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2_rl_lab">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-rl-isaaclab">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/luna-beyondmimic">リポジトリ</a></td></tr>
-<tr><td><sub>MuJoCo で sim-to-sim 検証</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-mujoco-sim">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2_mujoco_sim">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-mujoco-sim">リポジトリ</a></td><td align="center">—</td></tr>
-<tr><td><sub>マニピュレーション（Pi0.5）</sub></td><td align="center">—</td><td align="center"><a href="https://github.com/limxdynamics/tron2_openpi">tron2_openpi</a><br><a href="https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83">無料データセット 6 件</a></td><td align="center">—</td><td align="center">—</td></tr>
-<tr><td><b>4 · デプロイ</b><br><sub>ONNX ランタイム、ROS 2、C++</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-rl-deploy-python">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2_rl_deploy_python">リポジトリ</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-rl-deploy-python">リポジトリ</a></td><td align="center"><sub>未公開</sub></td></tr>
-<tr><td><sub>学習済み ONNX ポリシー</sub></td><td align="center"><a href="https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies">Hugging Face</a></td><td align="center"><a href="https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies">Hugging Face</a></td><td align="center"><a href="https://huggingface.co/limxdynamics/oli-rl-policies">Hugging Face</a></td><td align="center">—</td></tr>
-</table>
+1. **モデル** <sub>URDF、MJCF、USD</sub><br>[TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description)
+2. **インターフェース** <sub>低レベル運動 SDK、ROS 2</sub><br>[limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) (全機種共通)
+3. **学習** <sub>Isaac Lab / Isaac Gym で強化学習</sub><br>[TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)
+   - MuJoCo での sim-to-sim 検証：[TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim)
+   - TRON2 マニピュレーション（Pi0.5）：[tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [無料タスクデータセット 6 件](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83)
+4. **デプロイ** <sub>ONNX ランタイム、ROS 2、C++</sub><br>[TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) · Luna は未公開
+   - Hugging Face の学習済み ONNX ポリシー：[TRON1](https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies) · [TRON2](https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies) · [Oli](https://huggingface.co/limxdynamics/oli-rl-policies)
 
 ## 移動と全身制御
 
