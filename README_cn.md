@@ -60,12 +60,16 @@
 
 > **先在浏览器里试试：**不用安装，官方策略和动作直接在 Hugging Face Spaces 上运行——[TRON1 Teleop](https://huggingface.co/spaces/limxdynamics/tron1-teleop) · [TRON2 Teleop](https://huggingface.co/spaces/limxdynamics/tron2-teleop) · [Oli Teleop](https://huggingface.co/spaces/limxdynamics/oli-teleop) · [Luna Viewer](https://huggingface.co/spaces/limxdynamics/luna-viewer)。
 
-| 步骤 | 需要什么 | 从哪拿 |
-|---|---|---|
-| 1 · 模型 | 机器人的 URDF、MJCF 和 USD | [TRON1](https://github.com/limxdynamics/tron1-robot-description) · [TRON2](https://github.com/limxdynamics/tron2-robot-description) · [Oli](https://github.com/limxdynamics/humanoid-description) · [Luna](https://github.com/limxdynamics/luna-description) |
-| 2 · 接口 | 低层运动 SDK、ROS 2 | [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel) |
-| 3 · 训练 | Isaac Lab、Isaac Gym、MuJoCo | [TRON1](https://github.com/limxdynamics/tron1-rl-isaaclab) · [TRON2](https://github.com/limxdynamics/tron2_rl_lab) · [Oli](https://github.com/limxdynamics/humanoid-rl-isaaclab) · [Luna](https://github.com/limxdynamics/luna-beyondmimic)<br>MuJoCo 仿真验证：[TRON1](https://github.com/limxdynamics/tron1-mujoco-sim) · [TRON2](https://github.com/limxdynamics/tron2_mujoco_sim) · [Oli](https://github.com/limxdynamics/humanoid-mujoco-sim)<br>TRON2 操作（Pi0.5）：[tron2_openpi](https://github.com/limxdynamics/tron2_openpi) · [6 个免费任务数据集](https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83) |
-| 4 · 部署 | ONNX 推理、ROS 2、C++ | [TRON1](https://github.com/limxdynamics/tron1-rl-deploy-python) · [TRON2](https://github.com/limxdynamics/tron2_rl_deploy_python) · [Oli](https://github.com/limxdynamics/humanoid-rl-deploy-python) · Luna：暂未公开部署仓库<br>Hugging Face 上的预训练 ONNX 策略：[TRON1](https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies) · [TRON2](https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies) · [Oli](https://huggingface.co/limxdynamics/oli-rl-policies) |
+<table>
+<tr><th>步骤</th><th>TRON1</th><th>TRON2</th><th>Oli</th><th>Luna</th></tr>
+<tr><td><b>1 · 模型</b><br><sub>URDF、MJCF、USD</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-robot-description">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2-robot-description">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-description">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/luna-description">仓库</a></td></tr>
+<tr><td><b>2 · 接口</b><br><sub>低层运动 SDK、ROS 2</sub></td><td colspan="4" align="center"><a href="https://github.com/limxdynamics/limxsdk-lowlevel">limxsdk-lowlevel</a> <sub>(所有机型通用)</sub></td></tr>
+<tr><td><b>3 · 训练</b><br><sub>Isaac Lab / Isaac Gym 强化学习</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-rl-isaaclab">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2_rl_lab">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-rl-isaaclab">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/luna-beyondmimic">仓库</a></td></tr>
+<tr><td><sub>MuJoCo 仿真验证</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-mujoco-sim">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2_mujoco_sim">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-mujoco-sim">仓库</a></td><td align="center">—</td></tr>
+<tr><td><sub>操作（Pi0.5）</sub></td><td align="center">—</td><td align="center"><a href="https://github.com/limxdynamics/tron2_openpi">tron2_openpi</a><br><a href="https://huggingface.co/collections/limxdynamics/tron-2-6aec3c3c438b8efca8e1fb83">6 个免费数据集</a></td><td align="center">—</td><td align="center">—</td></tr>
+<tr><td><b>4 · 部署</b><br><sub>ONNX 推理、ROS 2、C++</sub></td><td align="center"><a href="https://github.com/limxdynamics/tron1-rl-deploy-python">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/tron2_rl_deploy_python">仓库</a></td><td align="center"><a href="https://github.com/limxdynamics/humanoid-rl-deploy-python">仓库</a></td><td align="center"><sub>暂未公开</sub></td></tr>
+<tr><td><sub>预训练 ONNX 策略</sub></td><td align="center"><a href="https://huggingface.co/limxdynamics/tron1-rl-locomotion-policies">Hugging Face</a></td><td align="center"><a href="https://huggingface.co/limxdynamics/tron2-rl-locomotion-policies">Hugging Face</a></td><td align="center"><a href="https://huggingface.co/limxdynamics/oli-rl-policies">Hugging Face</a></td><td align="center">—</td></tr>
+</table>
 
 ## 运动控制
 
