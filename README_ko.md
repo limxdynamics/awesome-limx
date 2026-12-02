@@ -13,17 +13,21 @@
 > **사람들은 LimX 로봇으로 무엇을 만들었을까요?** 취리히 연방공대는 TRON1으로 드문드문한 발판 위를 민첩하게 걷게 했고, 상하이대학교는 바퀴 다리형 TRON1이 시각 없이 계단을 오르게 했으며, 한 개발자는 로컬 비전-언어 모델로 시뮬레이션 속 TRON2에 집기와 놓기를 지시합니다. LimX 로봇과 LimX SDK 관련 **145**개 프로젝트를 모았고, 그중 **111**개는 오픈소스 코드를 제공합니다. 논문, 코드, 데이터셋, 튜토리얼, 대회 결과, 기업 오픈소스가 포함됩니다. LimX 공식 공개 자료는 [GitHub](https://github.com/limxdynamics)와 [Hugging Face](https://huggingface.co/limxdynamics)에 있습니다.
 
 <p align="center">
-  <a href="https://limxdynamics.github.io/awesome-limx/#lang=ko"><img src="https://img.shields.io/badge/%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B3%B4%EA%B8%B0-1d1d1f?style=for-the-badge" alt="갤러리 보기"></a>&nbsp;
-  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0-2f6feb?style=for-the-badge" alt="프로젝트 제출하기"></a>
+  <a href="https://limxdynamics.github.io/awesome-limx/#lang=ko"><img src="https://img.shields.io/badge/%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B3%B4%EA%B8%B0-2f6feb?style=for-the-badge" alt="갤러리 보기"></a>&nbsp;
+  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%A0%9C%EC%B6%9C%ED%95%98%EA%B8%B0-e8710a?style=for-the-badge" alt="프로젝트 제출하기"></a>
   <br>
   <sub>수록 내용은 모두 공개 출처에서 가져온 것이며, LimX Dynamics의 보증을 의미하지 않습니다 · <a href="#이-목록에-대하여">이 목록에 대하여</a></sub>
 </p>
+
+<div align="center">
 
 **기종별로 찾기**
 
 | [**TRON1**](robots/TRON1_ko.md) | [**TRON2**](robots/TRON2_ko.md) | [**Oli**](robots/Oli_ko.md) | [**Luna**](robots/Luna_ko.md) | [**P1**](robots/P1_ko.md) | [**W1**](robots/W1_ko.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 88개 | 32개 | 25개 | 3개 | 3개 | 3개 |
+
+</div>
 
 ## 목차
 

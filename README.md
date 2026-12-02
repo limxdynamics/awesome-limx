@@ -13,17 +13,21 @@
 > **What have people built with LimX robots?** ETH Zurich has TRON1 walking nimbly across sparse footholds, Shanghai University has a wheeled TRON1 climbing stairs blind, and a developer uses a local vision-language model to direct TRON2 to pick and place in simulation. This list collects **145** projects around LimX robots and the LimX SDK, **111** of them with open-source code: papers, code, datasets, tutorials, competition results and company open source. LimX's own releases are on [GitHub](https://github.com/limxdynamics) and [Hugging Face](https://huggingface.co/limxdynamics).
 
 <p align="center">
-  <a href="https://limxdynamics.github.io/awesome-limx/"><img src="https://img.shields.io/badge/Browse%20the%20gallery-1d1d1f?style=for-the-badge" alt="Browse the gallery"></a>&nbsp;
-  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/Submit%20your%20project-2f6feb?style=for-the-badge" alt="Submit your project"></a>
+  <a href="https://limxdynamics.github.io/awesome-limx/"><img src="https://img.shields.io/badge/Browse%20the%20gallery-2f6feb?style=for-the-badge" alt="Browse the gallery"></a>&nbsp;
+  <a href="https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml"><img src="https://img.shields.io/badge/Submit%20your%20project-e8710a?style=for-the-badge" alt="Submit your project"></a>
   <br>
   <sub>Entries come from public sources and do not imply endorsement by LimX Dynamics · <a href="#about-this-list">More about this list</a></sub>
 </p>
+
+<div align="center">
 
 **Find by robot**
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) | [**P1**](robots/P1.md) | [**W1**](robots/W1.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | 88&nbsp;projects | 32&nbsp;projects | 25&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects |
+
+</div>
 
 ## Contents
 
