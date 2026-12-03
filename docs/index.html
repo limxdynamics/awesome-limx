@@ -66,16 +66,6 @@ button, input, select { font: inherit; color: inherit; }
 .langs { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .langs button { border: 0; background: none; padding: 5px 10px; font-size: 13px; cursor: pointer; color: var(--muted); }
 .langs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-.toplink { font-size: 13px; color: var(--muted); text-decoration: none; white-space: nowrap; }
-.toplink:hover { color: var(--ink); text-decoration: underline; }
-.star {
-  display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; text-decoration: none; white-space: nowrap;
-  border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 5px 4px 5px 10px; color: var(--ink);
-}
-.star:hover { border-color: var(--ink); }
-.star svg { width: 15px; height: 15px; fill: #e3a008; flex: none; }
-.star .n { border-left: 1px solid var(--line); padding: 0 6px 0 8px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.star .n:empty { display: none; }
 
 /* Call to action above the footer */
 .cta { margin: 48px 0 32px; border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 28px 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
@@ -200,8 +190,6 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   .wrap { padding: 0 16px; }
   .top { flex-wrap: wrap; gap: 10px; }
   .top .spacer { display: none; }
-  .toplink { order: 3; }
-  .star { order: 4; }
   .cta { padding: 20px; margin: 32px 0 24px; }
   .intro { padding-top: 16px; }
   .robot { min-width: 84px; padding: 8px 10px 12px; }
@@ -368,8 +356,6 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   <a class="mark" href="https://github.com/limxdynamics/awesome-limx">Awesome LimX <span data-i="gallery"></span></a>
   <div class="spacer"></div>
   <div class="langs" role="group" aria-label="Language"></div>
-  <a class="toplink" id="listlink" href="https://github.com/limxdynamics/awesome-limx" data-i="list"></a>
-  <a class="star" id="star" href="https://github.com/limxdynamics/awesome-limx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.5 4.9.7-3.6 3.5.9 4.9L8 12.2l-4.4 2.3.9-4.9L.9 6.1l4.9-.7z"/></svg><span data-i="star"></span><span class="n" id="starn"></span></a>
 </header>
 
 <section class="wrap intro">
@@ -377,7 +363,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   <p class="lead" id="lead"></p>
   <div class="acts">
     <a class="btn primary" id="herosubmit" data-i="ctaSubmit"></a>
-    <a class="btn" href="https://github.com/limxdynamics/awesome-limx" data-i="list"></a>
+    <a class="btn" id="herolist" href="https://github.com/limxdynamics/awesome-limx" data-i="list"></a>
     <a class="btn" href="https://github.com/limxdynamics/awesome-limx/discussions" data-i="discuss"></a>
   </div>
   <p class="disc" data-i="disc"></p>
@@ -880,24 +866,6 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       types: { code: "코드", tutorial: "튜토리얼", paper: "논문", news: "보도" },
       foot: "<a href=\"{readme}\">README 목록</a>에서 생성되며, 목록이 기준입니다. 공개 정보를 정리한 것으로 각 항목에 출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아니며, 제3자 프로젝트와 자료의 권리는 각 권리자에게 있고 각자의 라이선스가 적용됩니다. 카드의 그림은 이 페이지가 그린 일러스트이며, 영상은 원래 사이트에서 열립니다. 정정이나 삭제는 <a href=\"mailto:opensource@limxdynamics.com\">opensource@limxdynamics.com</a>으로 연락해 주세요. 방문 수는 쿠키를 사용하지 않는 Cloudflare Web Analytics로 집계합니다." }
   };
-  var MIN_STARS = 100; // below this the number undersells the list, so the button shows without it
-  function loadStars() { // live count from the GitHub API; the button works without it
-    var el = $("starn"), key = "awesome-limx-stars";
-    var show = function (n) {
-      if (n >= MIN_STARS) el.textContent = n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(n);
-    };
-    try { var c = JSON.parse(sessionStorage.getItem(key)); if (c && Date.now() - c.t < 36e5) return show(c.n); } catch (e) {}
-    if (!window.fetch) return;
-    var ctl = window.AbortController ? new AbortController() : null;
-    if (ctl) setTimeout(function () { ctl.abort(); }, 5000);
-    fetch("https://api.github.com/repos/limxdynamics/awesome-limx", ctl ? { signal: ctl.signal } : {})
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (j) {
-        if (!j || typeof j.stargazers_count !== "number") return;
-        show(j.stargazers_count);
-        try { sessionStorage.setItem(key, JSON.stringify({ n: j.stargazers_count, t: Date.now() })); } catch (e) {}
-      }).catch(function () {});
-  }
   var TYPE_ORDER = ["code", "tutorial", "paper", "news"];
   var PRIMARY = ["code", "project", "paper", "model", "dataset", "tutorial", "news", "result", "announcement", "video"];
 
@@ -999,7 +967,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     [].forEach.call(document.querySelectorAll("[data-i]"), function (el) { el.textContent = L[el.getAttribute("data-i")]; });
     $("lead").textContent = fmt(L.lead, { n: D.items.length });
     $("q").placeholder = L.search; $("q").setAttribute("aria-label", L.search);
-    $("listlink").href = REPO + "/blob/main/" + README[st.lang];
+    $("herolist").href = REPO + "/blob/main/" + README[st.lang];
     $("ctasubmit").href = SUBMIT;
     $("herosubmit").href = SUBMIT;
     $("foot").innerHTML = fmt(L.foot, { readme: REPO + "/blob/main/" + README[st.lang], submit: SUBMIT });
@@ -1103,7 +1071,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   $("dlg").addEventListener("click", function (e) { if (e.target === this) closeVideo(); });
   window.addEventListener("hashchange", function () { readHash(); renderChrome(); render(); });
 
-  readHash(); renderChrome(); render(); loadStars();
+  readHash(); renderChrome(); render();
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "42d715de58ec44e484537ea575ae1fb6"}'></script><!-- End Cloudflare Web Analytics -->
