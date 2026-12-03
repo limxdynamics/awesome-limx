@@ -37,9 +37,6 @@
     "ctbc": {
       "video": "https://ctbc-for-wheeled-bipedal-robots.github.io/static/videos/ours.mp4"
     },
-    "cts": {
-      "video": "https://www.bilibili.com/video/BV13Q4y1g7D3/"
-    },
     "cwi": {
       "video": "https://youtu.be/BLckpzHSI0w"
     },
@@ -101,9 +98,6 @@
     },
     "vaps": {
       "video": "https://vaps-r-al.github.io/static/videos/real_nominal.mp4"
-    },
-    "wheeled-quadrupedal-manipulator": {
-      "video": "https://www.bilibili.com/video/BV1yJBuYvEw4/"
     },
     "zetin-tron1-deploy": {
       "from": "https://raw.githubusercontent.com/chanjun-nyam/Zetin-Humanoid-RL-Deploy/HEAD/.assets/Tron1-P.png"
