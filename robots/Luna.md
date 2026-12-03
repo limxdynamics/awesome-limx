@@ -12,7 +12,7 @@
 
 Official Luna repositories: [luna-description](https://github.com/limxdynamics/luna-description)
 
-[Full list](../README.md) · Other robots: [TRON1](TRON1.md) · [TRON2](TRON2.md) · [Oli](Oli.md) · [P1](P1.md) · [W1](W1.md)
+[Full list](../README.md) · Other robots: [TRON1](TRON1.md) · [TRON2](TRON2.md) · [Oli](Oli.md)
 
 ## Contents
 

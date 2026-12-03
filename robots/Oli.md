@@ -12,7 +12,7 @@
 
 Official Oli repositories: [humanoid-description](https://github.com/limxdynamics/humanoid-description) · [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[Full list](../README.md) · Other robots: [TRON1](TRON1.md) · [TRON2](TRON2.md) · [Luna](Luna.md) · [P1](P1.md) · [W1](W1.md)
+[Full list](../README.md) · Other robots: [TRON1](TRON1.md) · [TRON2](TRON2.md) · [Luna](Luna.md)
 
 ## Contents
 

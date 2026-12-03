@@ -12,7 +12,7 @@
 
 Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/humanoid-description) · [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[전체 목록](../README_ko.md) · 다른 기종: [TRON1](TRON1_ko.md) · [TRON2](TRON2_ko.md) · [Luna](Luna_ko.md) · [P1](P1_ko.md) · [W1](W1_ko.md)
+[전체 목록](../README_ko.md) · 다른 기종: [TRON1](TRON1_ko.md) · [TRON2](TRON2_ko.md) · [Luna](Luna_ko.md)
 
 ## 목차
 

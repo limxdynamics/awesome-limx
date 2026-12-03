@@ -12,7 +12,7 @@
 
 TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxdynamics/tron1-robot-description) · [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab) · [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) · [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[全リスト](../README_ja.md) · ほかの機種: [TRON2](TRON2_ja.md) · [Oli](Oli_ja.md) · [Luna](Luna_ja.md) · [P1](P1_ja.md) · [W1](W1_ja.md)
+[全リスト](../README_ja.md) · ほかの機種: [TRON2](TRON2_ja.md) · [Oli](Oli_ja.md) · [Luna](Luna_ja.md)
 
 ## 目次
 

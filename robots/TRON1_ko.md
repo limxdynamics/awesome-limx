@@ -12,7 +12,7 @@
 
 TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamics/tron1-robot-description) · [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab) · [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) · [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[전체 목록](../README_ko.md) · 다른 기종: [TRON2](TRON2_ko.md) · [Oli](Oli_ko.md) · [Luna](Luna_ko.md) · [P1](P1_ko.md) · [W1](W1_ko.md)
+[전체 목록](../README_ko.md) · 다른 기종: [TRON2](TRON2_ko.md) · [Oli](Oli_ko.md) · [Luna](Luna_ko.md)
 
 ## 목차
 

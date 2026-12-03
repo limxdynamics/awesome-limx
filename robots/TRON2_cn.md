@@ -12,7 +12,7 @@
 
 TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) · [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[完整列表](../README_cn.md) · 其他机型: [TRON1](TRON1_cn.md) · [Oli](Oli_cn.md) · [Luna](Luna_cn.md) · [P1](P1_cn.md) · [W1](W1_cn.md)
+[完整列表](../README_cn.md) · 其他机型: [TRON1](TRON1_cn.md) · [Oli](Oli_cn.md) · [Luna](Luna_cn.md)
 
 ## 目录
 

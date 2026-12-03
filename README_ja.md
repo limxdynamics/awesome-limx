@@ -23,22 +23,22 @@
 
 **機種から探す**
 
-| [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) | [**P1**](robots/P1_ja.md) | [**W1**](robots/W1_ja.md) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 88&nbsp;件 | 32&nbsp;件 | 26&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 | 3&nbsp;件 |
+| [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) |
+|:---:|:---:|:---:|:---:|
+| 88&nbsp;件 | 32&nbsp;件 | 26&nbsp;件 | 3&nbsp;件 |
 
 </div>
 
 ## 目次
 
 - [はじめる前に](#はじめる前に)
-- [移動と全身制御](#移動と全身制御) — 52
+- [移動と全身制御](#移動と全身制御) — 47
   - [地形と知覚ロコモーション](#地形と知覚ロコモーション)
   - [強化学習の訓練と実機転移](#強化学習の訓練と実機転移)
   - [モデルベース制御](#モデルベース制御)
   - [モーショントラッキングとリターゲティング](#モーショントラッキングとリターゲティング)
 - [知覚とナビゲーション](#知覚とナビゲーション) — 13
-- [マニピュレーション](#マニピュレーション) — 12
+- [マニピュレーション](#マニピュレーション) — 11
 - [エンボディドAI](#エンボディドai) — 12
 - [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 24
   - [学習フレームワーク](#学習フレームワーク)
@@ -72,7 +72,7 @@
 
 ## 移動と全身制御
 
-_52 件（4 グループ）：論文 20 · コード 32_
+_47 件（4 グループ）：論文 17 · コード 30_
 
 ### 地形と知覚ロコモーション
 
@@ -89,7 +89,6 @@ _52 件（4 グループ）：論文 20 · コード 32_
 | <a id="p-ctbc"></a>**CTBC**：接触をきっかけに階段を登るブラインド手法、ホイール付き二足が指示軌道から学習 | `TRON1` | Shanghai University, COWAROBOT | 2025 | 論文 | [プロジェクト](https://ctbc-for-wheeled-bipedal-robots.github.io/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2509.02986) |
 | <a id="p-ga-phl"></a>**GA-PHL**：足元の地形をリアルタイムに再構成し、歩容タイミングを適応させる知覚歩行 | `Oli` | USTC, LimX et al. | 2025 | 論文 | [プロジェクト](https://ga-phl.github.io/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2512.07464) |
 | <a id="p-lipm-guided-rl"></a>**LIPM-Guided RL**：線形倒立振子モデルに基づく報酬で、屋外でも安定し外乱に強い知覚歩行 | `TRON1` | SUSTech CLEAR Lab, HKUST et al. | 2025 | 論文 | [論文](https://arxiv.org/abs/2509.09106) |
-| <a id="p-vmts"></a>**VMTS**：視覚を使う混合エキスパート型の教師・生徒 RL で多様な地形を歩行 | `P1` | Southeast University | 2025 | コード | [論文](https://arxiv.org/abs/2503.07049)&nbsp;·&nbsp;[コード](https://github.com/chenfu-user/VMTS) |
 
 ### 強化学習の訓練と実機転移
 
@@ -108,7 +107,6 @@ _52 件（4 グループ）：論文 20 · コード 32_
 | <a id="p-imfs"></a>**IMFS**：世界モデルで足置き位置を計画し、ソールフット TRON1 が追従（Isaac Gym） | `TRON1`&nbsp;*sim* | [Fleming-Sung](https://github.com/Fleming-Sung) | 2026 | コード | [コード](https://github.com/Fleming-Sung/imfs) |
 | <a id="p-shape-your-body"></a>**Shape Your Body**：50 種の脚式ロボットで価値勾配による設計探索、TRON1 には専用の学習設定がある | `TRON1`&nbsp;*sim* | [nico-bohlinger](https://github.com/nico-bohlinger) | 2026 | コード | [コード](https://github.com/nico-bohlinger/shape-your-body) |
 | <a id="p-model-based-gait-planning-rl"></a>**Model-Based Gait Planning RL**：3D-LIPM の参照歩容で手調整の歩容報酬を置き換えて RL 学習 | `TRON1` | ハルビン工業大学 | 2026 | 論文 | [論文](https://doi.org/10.1016/j.birob.2026.100338) |
-| <a id="p-w1-parkour-legged-gym"></a>**W1 Parkour in legged_gym**：legged_gym で W1 ホイール脚四足のパルクールと追従環境を構築、ROS コントローラ付き | `W1`&nbsp;*sim* | [yiqiuqwq](https://github.com/yiqiuqwq) | 2026 | コード | [コード](https://github.com/yiqiuqwq/wheellegged_control) |
 | <a id="p-him-pim-isaac-lab"></a>**HIM-PIM Isaac Lab**：Isaac Lab で HIM と PIM の歩行制御を比較、階段・斜面・外乱で検証 | `TRON1`&nbsp;*sim* | [DongyangLin](https://github.com/DongyangLin) | 2025 | コード | [コード](https://github.com/DongyangLin/HIM-PIM-isaaclab) |
 | <a id="p-leggedrobotslab"></a>**LeggedRobotsLab**：Isaac Lab による歩行学習、MuJoCo の sim-to-sim と実機展開付き、Go1 と TRON1 に対応 | `TRON1`&nbsp;*sim* | [Guohua Zhang](https://github.com/guohua-zhang) | 2025 | コード | [コード](https://github.com/guohua-zhang/LeggedRobotsLab) |
 | <a id="p-multi-loco"></a>**Multi-Loco**：1 つの拡散モデルのポリシーでポイントフットとホイールフットの両方を制御 | `TRON1` | SUSTech CLEAR Lab, Notre Dame, ZJUI, LimX | 2025 | コード | [プロジェクト](https://multi-loco.github.io)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2506.11470)&nbsp;·&nbsp;[コード](https://github.com/clearlab-sustech/multi_loco_isaacgym) |
@@ -116,7 +114,6 @@ _52 件（4 グループ）：論文 20 · コード 32_
 | <a id="p-tron-camp-wheel-foot-deployment"></a>**TRON Camp Wheel-Foot Deployment**：TRON Camp 2025 向けにホイールフットのポリシーを調整し実機で動作 | `TRON1` | [Yitao Zeng](https://github.com/24zen0) | 2025 | コード | [コード](https://github.com/24zen0/Deployment_of_wheelfoot_tron) |
 | <a id="p-ptrl"></a>**PTRL**：ロボット間で事前知識を転移して RL 学習時間を短縮、Go2 と TRON1 で実機検証 | `TRON1` | ハルビン工業大学（深圳）、蘇州大学 | 2025 | 論文 | [論文](https://arxiv.org/abs/2504.05629) |
 | <a id="p-anybipe"></a>**AnyBipe**：言語モデルが二足ポリシーの報酬設計・学習・展開を導くエンドツーエンドの枠組み | `TRON1` | [SJTU](https://github.com/sjtu-mvasl-robotics) | 2024 | コード | [コード](https://github.com/sjtu-mvasl-robotics/AnyBipe) |
-| <a id="p-cts"></a>**CTS**：教師ポリシーと生徒ポリシーを同時に学習する脚式ロコモーション RL | `P1` | SUSTech CLEAR Lab, ZJU-UIUC et al. | 2024 | 論文 | [プロジェクト](https://clearlab-sustech.github.io/concurrentTS/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2405.10830) |
 
 ### モデルベース制御
 
@@ -124,12 +121,10 @@ _52 件（4 グループ）：論文 20 · コード 32_
 |---|---|---|---|---|---|
 | <a id="p-learning-enhanced-pmp-mpc"></a>**Learning-Enhanced PMP-MPC**：ポントリャーギン最適化器と学習残差で重心 MPC を解き、MuJoCo で検証 | `TRON1`&nbsp;*sim* | [Markwcl2004](https://github.com/Markwcl2004) | 2026 | コード | [論文](https://doi.org/10.1109/ASCC70886.2026.11701800)&nbsp;·&nbsp;[コード](https://github.com/Markwcl2004/PMP_based_Bipedal_MPC) |
 | <a id="p-whole-body-humanoid-mpc"></a>**Whole-Body Humanoid MPC**：人型の移動操作向け非線形全身 MPC、MuJoCo での 31 自由度 Oli の例付き | `Oli`&nbsp;*sim* | [Tianxing Liu](https://github.com/liuskywalkerjskd) | 2026 | コード | [コード](https://github.com/liuskywalkerjskd/humanoid_mpc) |
-| <a id="p-terrain-aware-cfr-planning"></a>**Terrain-Aware CFR Planning**：凸実行可能領域による階段走破計画、W1 で 200 回中 200 回成功 | `W1` | SUSTech CLEAR Lab | 2026 | 論文 | [論文](https://doi.org/10.21203/rs.3.rs-10577407/v1) |
 | <a id="p-power-bounded-inverted-pendulum"></a>**Power-Bounded Inverted Pendulum**：出力上限を考慮した二足の最高速度モデル、関節モーターのパラメータ再調整に使用 | `TRON1`&nbsp;*sim* | 浙江大学 | 2026 | 論文 | [論文](https://doi.org/10.1007/s10409-026-25928-x) |
 | <a id="p-hierarchical-nmpc-stsmc"></a>**Hierarchical NMPC + STSMC**：階層型非線形 MPC とスーパーツイスティング・スライディングモード制御、不確かさのあるホイールフット TRON1 向け | `TRON1`&nbsp;*sim* | [pjmcconnellogue](https://github.com/pjmcconnellogue) | 2026 | コード | [論文](https://doi.org/10.1002/rnc.70845)&nbsp;·&nbsp;[コード](https://github.com/pjmcconnellogue/Hierarchical-Nonlinear-MPC-and-Super-Twisting-Sliding-Mode-Control-for-a-Wheeled-Biped-Robot-) |
 | <a id="p-two-wheeled-robot-lqr"></a>**Two-Wheeled Robot LQR**：ホイールフット TRON1 の LQR と全身制御、卒業研究プロジェクト | `TRON1`&nbsp;*sim* | [alpttex19](https://github.com/alpttex19) | 2025 | コード | [コード](https://github.com/alpttex19/Two_Wheeled_Robot_LQR) |
 | <a id="p-bipedal-mpc"></a>**Bipedal MPC**：凸 MPC と全身制御による MuJoCo での歩行、ROS 2 ベース | `TRON1`&nbsp;*sim* | [SUSTech CLEAR Lab](https://github.com/clearlab-sustech) | 2024 | コード | [コード](https://github.com/clearlab-sustech/Bipedal_MPC) |
-| <a id="p-task-space-riccati-wbc"></a>**Task-Space Riccati WBC**：劣駆動脚ロボット向け、タスク空間 Riccati フィードバックによる全身制御 | `P1`&nbsp;*sim* | SUSTech, HKUST et al. | 2024 | 論文 | [論文](https://arxiv.org/abs/2404.00591) |
 
 ### モーショントラッキングとリターゲティング
 
@@ -168,7 +163,7 @@ _13 件：論文 2 · コード 11_
 
 ## マニピュレーション
 
-_12 件：論文 6 · コード 6_
+_11 件：論文 5 · コード 6_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
@@ -183,7 +178,6 @@ _12 件：論文 6 · コード 6_
 | <a id="p-tron2-vision-teleoperation"></a>**TRON2 Vision Teleoperation**：カメラで腕と手を追跡し、ORCA ハンド付き双腕ロボットを遠隔操作（スペイン語） | `TRON2`&nbsp;*sim* | [Aremanky](https://github.com/Aremanky) | 2026 | コード | [コード](https://github.com/Aremanky/Teleoperacion-tron-2) |
 | <a id="p-umi-on-tron1"></a>**UMI on Tron1**：ARX5 アームで UMI の操作スキルを実機で実行 | `TRON1` | [Czy213hd](https://github.com/Czy213hd) | 2025 | コード | [コード](https://github.com/Czy213hd/umi-on-tron-lab) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Quest VR Teleop for Oli**：Meta Quest で両腕・グリッパー・頭部を遠隔操作し、カメラ映像をヘッドセットに表示 | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | コード | [コード](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
-| <a id="p-wheeled-quadrupedal-manipulator"></a>**Wheeled-Quadrupedal Manipulator**：ホイール付き四脚にアームを載せ、学習した制御器で手先の姿勢を追従 | `W1` | SUSTech CLEAR Lab, ZJU-UIUC et al. | 2024 | 論文 | [プロジェクト](https://clearlab-sustech.github.io/RFM_loco_mani/)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2412.03012) |
 
 ## エンボディドAI
 
@@ -310,7 +304,7 @@ LimX のロボットが関わる企業のオープンソースと公開された
 
 ## 機種別
 
-機種ごとに専用ページがあり、その機種を使った項目をすべてまとめています： [TRON1](robots/TRON1_ja.md) · [TRON2](robots/TRON2_ja.md) · [Oli](robots/Oli_ja.md) · [Luna](robots/Luna_ja.md) · [P1](robots/P1_ja.md) · [W1](robots/W1_ja.md)
+機種ごとに専用ページがあり、その機種を使った項目をすべてまとめています： [TRON1](robots/TRON1_ja.md) · [TRON2](robots/TRON2_ja.md) · [Oli](robots/Oli_ja.md) · [Luna](robots/Luna_ja.md)
 
 機種ごと・カテゴリごとの掲載数：
 
@@ -320,8 +314,6 @@ LimX のロボットが関わる企業のオープンソースと公開された
 | [`TRON2`](robots/TRON2_ja.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
 | [`Oli`](robots/Oli_ja.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
 | [`Luna`](robots/Luna_ja.md) | **3** | 2 | 1 |  |  |  |  |  |
-| [`P1`](robots/P1_ja.md) | **3** | 3 |  |  |  |  |  |  |
-| [`W1`](robots/W1_ja.md) | **3** | 2 |  | 1 |  |  |  |  |
 
 ## コントリビュート
 

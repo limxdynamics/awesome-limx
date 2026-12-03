@@ -43,7 +43,7 @@ TEMPLATE = os.path.join(ROOT, "scripts", "gallery_template.html")
 ILLUSTRATIONS = os.path.join(ROOT, "scripts", "gallery_illustrations.js")
 CONFIG = os.path.join(ROOT, "scripts", "gallery.json")
 
-ROBOTS = ["TRON1", "TRON2", "Oli", "Luna", "P1", "W1"]
+ROBOTS = ["TRON1", "TRON2", "Oli", "Luna"]
 EDITIONS = [("en", "README.md"), ("cn", "README_cn.md"), ("ja", "README_ja.md"), ("ko", "README_ko.md")]
 # Type labels in each edition, mapped to one key.
 TYPES = {

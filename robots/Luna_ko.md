@@ -12,7 +12,7 @@
 
 Luna 공식 저장소: [luna-description](https://github.com/limxdynamics/luna-description)
 
-[전체 목록](../README_ko.md) · 다른 기종: [TRON1](TRON1_ko.md) · [TRON2](TRON2_ko.md) · [Oli](Oli_ko.md) · [P1](P1_ko.md) · [W1](W1_ko.md)
+[전체 목록](../README_ko.md) · 다른 기종: [TRON1](TRON1_ko.md) · [TRON2](TRON2_ko.md) · [Oli](Oli_ko.md)
 
 ## 목차
 

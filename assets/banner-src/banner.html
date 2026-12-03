@@ -50,7 +50,7 @@ const T={en:{eb:'BUILT ON LIMX',tag:'Papers, open-source code, datasets, competi
   labs:['보행 및 전신 제어','인지 및 내비게이션','매니퓰레이션','임바디드 AI','도구, 시뮬레이션 및 SDK','교육 및 대회','산업 적용']}}[lang];
 if(lang!=='en'){document.body.classList.add('cn');const F={cn:'Noto Sans SC',ja:'Noto Sans JP',ko:'Noto Sans KR'}[lang];document.body.style.setProperty('--cjk',"'"+F+"'")}
 eb.textContent=T.eb;tag.textContent=T.tag;
-['TRON1','TRON2','Oli','Luna','P1','W1','LimX SDK'].forEach(c=>{const s=document.createElement('span');s.textContent=c;chips.appendChild(s)});
+['TRON1','TRON2','Oli','Luna','LimX SDK'].forEach(c=>{const s=document.createElement('span');s.textContent=c;chips.appendChild(s)});
 const NS='http://www.w3.org/2000/svg',svg=bg;
 function el(n,a){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e}
 const defs=el('defs',{});defs.innerHTML='<linearGradient id="fade" x1="0" x2="1"><stop offset="0.38" stop-color="#fff" stop-opacity="0"/><stop offset="0.62" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="m"><rect width="2560" height="800" fill="url(#fade)"/></mask>';

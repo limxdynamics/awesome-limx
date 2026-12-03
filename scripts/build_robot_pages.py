@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-ROBOTS = ["TRON1", "TRON2", "Oli", "Luna", "P1", "W1"]
+ROBOTS = ["TRON1", "TRON2", "Oli", "Luna"]
 EDITIONS = [  # (readme, suffix, language name)
     ("README.md", "", "English"),
     ("README_cn.md", "_cn", "中文"),
@@ -25,8 +25,6 @@ OFFICIAL = {
     "TRON2": ["tron2-robot-description", "tron2_rl_lab", "limxsdk-lowlevel"],
     "Oli": ["humanoid-description", "humanoid-rl-deploy-python", "limxsdk-lowlevel"],
     "Luna": ["luna-description"],
-    "P1": [],
-    "W1": [],
 }
 TEXT = {
     "": dict(

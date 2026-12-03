@@ -12,7 +12,7 @@
 
 Luna 公式リポジトリ：[luna-description](https://github.com/limxdynamics/luna-description)
 
-[全リスト](../README_ja.md) · ほかの機種: [TRON1](TRON1_ja.md) · [TRON2](TRON2_ja.md) · [Oli](Oli_ja.md) · [P1](P1_ja.md) · [W1](W1_ja.md)
+[全リスト](../README_ja.md) · ほかの機種: [TRON1](TRON1_ja.md) · [TRON2](TRON2_ja.md) · [Oli](Oli_ja.md)
 
 ## 目次
 

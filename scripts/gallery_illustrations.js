@@ -125,8 +125,6 @@
       case "TRON2": return tron2(x, g, s, k.foot, step, reach);
       case "Oli": return humanoid(x, g, s, step, reach, false);
       case "Luna": return humanoid(x, g, s, step, reach, true);
-      case "P1": return p1(x, g, s, "point", step);
-      case "W1": return w1(x, g, s, step);
     }
     return "";
   }

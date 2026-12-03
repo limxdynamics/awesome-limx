@@ -11,7 +11,7 @@
 <style>
   :root {
     --bg: #f5f7fa; --surface: #ffffff; --ink: #14181d; --muted: #59616c; --line: #e6e9ee;
-    --TRON1: #2f6feb; --TRON2: #0e8f80; --Oli: #7357e8; --Luna: #c4307a; --P1: #b06f12; --W1: #3d8a37;
+    --TRON1: #2f6feb; --TRON2: #0e8f80; --Oli: #7357e8; --Luna: #c4307a;
   }
   * { margin: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; }
@@ -38,7 +38,7 @@
 <script src="gallery_illustrations.js"></script>
 <script>
   // Each robot alone, cropped to the part of the 320 x 180 picture around it.
-  var names = ["TRON1", "TRON2", "Oli", "Luna", "P1", "W1"];
+  var names = ["TRON1", "TRON2", "Oli", "Luna"];
   document.getElementById("robots").innerHTML = names.map(function (r) {
     var svg = window.illustrateRobot(r).replace(/viewBox="[^"]*"/, 'viewBox="90 6 140 142" preserveAspectRatio="xMidYMax meet"');
     return '<div class="robot" style="--rc:var(--' + r + ')">' + svg + "<b>" + r + "</b></div>";

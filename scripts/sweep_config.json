@@ -168,42 +168,6 @@
         "limx_luna"
       ]
     },
-    "W1": {
-      "code": [
-        "\"LimX W1\"",
-        "WL_P311"
-      ],
-      "text": [
-        "LimX W1"
-      ],
-      "hf": [],
-      "aliases": [
-        "LimX W1",
-        "limx_w1",
-        "WL_P311D",
-        "WL_P311E"
-      ],
-      "repo": [
-        "WL_P311",
-        "limx_w1"
-      ]
-    },
-    "P1": {
-      "code": [
-        "\"LimX P1\""
-      ],
-      "text": [
-        "LimX P1"
-      ],
-      "hf": [],
-      "aliases": [
-        "LimX P1",
-        "limx_p1"
-      ],
-      "repo": [
-        "limx_p1"
-      ]
-    },
     "CL-1": {
       "code": [
         "\"LimX CL-1\""

@@ -12,7 +12,7 @@
 
 Oli 公式リポジトリ：[humanoid-description](https://github.com/limxdynamics/humanoid-description) · [humanoid-rl-deploy-python](https://github.com/limxdynamics/humanoid-rl-deploy-python) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[全リスト](../README_ja.md) · ほかの機種: [TRON1](TRON1_ja.md) · [TRON2](TRON2_ja.md) · [Luna](Luna_ja.md) · [P1](P1_ja.md) · [W1](W1_ja.md)
+[全リスト](../README_ja.md) · ほかの機種: [TRON1](TRON1_ja.md) · [TRON2](TRON2_ja.md) · [Luna](Luna_ja.md)
 
 ## 目次
 

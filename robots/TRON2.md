@@ -12,7 +12,7 @@
 
 Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) · [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[Full list](../README.md) · Other robots: [TRON1](TRON1.md) · [Oli](Oli.md) · [Luna](Luna.md) · [P1](P1.md) · [W1](W1.md)
+[Full list](../README.md) · Other robots: [TRON1](TRON1.md) · [Oli](Oli.md) · [Luna](Luna.md)
 
 ## Contents
 

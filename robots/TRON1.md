@@ -12,7 +12,7 @@
 
 Official TRON1 repositories: [tron1-robot-description](https://github.com/limxdynamics/tron1-robot-description) · [tron1-rl-isaaclab](https://github.com/limxdynamics/tron1-rl-isaaclab) · [tron1-mujoco-sim](https://github.com/limxdynamics/tron1-mujoco-sim) · [tron1-rl-deploy-python](https://github.com/limxdynamics/tron1-rl-deploy-python) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[Full list](../README.md) · Other robots: [TRON2](TRON2.md) · [Oli](Oli.md) · [Luna](Luna.md) · [P1](P1.md) · [W1](W1.md)
+[Full list](../README.md) · Other robots: [TRON2](TRON2.md) · [Oli](Oli.md) · [Luna](Luna.md)
 
 ## Contents
 

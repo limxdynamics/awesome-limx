@@ -23,22 +23,22 @@
 
 **按机型直达**
 
-| [**TRON1**](robots/TRON1_cn.md) | [**TRON2**](robots/TRON2_cn.md) | [**Oli**](robots/Oli_cn.md) | [**Luna**](robots/Luna_cn.md) | [**P1**](robots/P1_cn.md) | [**W1**](robots/W1_cn.md) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 88&nbsp;条 | 32&nbsp;条 | 26&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 | 3&nbsp;条 |
+| [**TRON1**](robots/TRON1_cn.md) | [**TRON2**](robots/TRON2_cn.md) | [**Oli**](robots/Oli_cn.md) | [**Luna**](robots/Luna_cn.md) |
+|:---:|:---:|:---:|:---:|
+| 88&nbsp;条 | 32&nbsp;条 | 26&nbsp;条 | 3&nbsp;条 |
 
 </div>
 
 ## 目录
 
 - [动手之前](#动手之前)
-- [运动控制](#运动控制) — 52
+- [运动控制](#运动控制) — 47
   - [地形与感知行走](#地形与感知行走)
   - [强化学习训练与部署](#强化学习训练与部署)
   - [基于模型的控制](#基于模型的控制)
   - [动作跟踪与重定向](#动作跟踪与重定向)
 - [感知与导航](#感知与导航) — 13
-- [操作](#操作) — 12
+- [操作](#操作) — 11
 - [具身智能](#具身智能) — 12
 - [工具、仿真与 SDK](#工具仿真与-sdk) — 24
   - [训练框架](#训练框架)
@@ -72,7 +72,7 @@
 
 ## 运动控制
 
-_52 个条目，分 4 组：20 篇论文 · 32 个代码_
+_47 个条目，分 4 组：17 篇论文 · 30 个代码_
 
 ### 地形与感知行走
 
@@ -89,7 +89,6 @@ _52 个条目，分 4 组：20 篇论文 · 32 个代码_
 | <a id="p-ctbc"></a>**CTBC**：接触触发的盲爬楼梯方法，让轮足双足机器人从指令轨迹中学习上台阶 | `TRON1` | 上海大学、酷哇机器人 | 2025 | 论文 | [主页](https://ctbc-for-wheeled-bipedal-robots.github.io/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2509.02986) |
 | <a id="p-ga-phl"></a>**GA-PHL**：实时重建机器人脚下地形并据此调整步态节奏的感知行走 | `Oli` | 中国科大、逐际动力等 | 2025 | 论文 | [主页](https://ga-phl.github.io/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2512.07464) |
 | <a id="p-lipm-guided-rl"></a>**LIPM 引导强化学习**：借鉴线性倒立摆模型设计奖励，实现户外稳定、抗扰的感知行走 | `TRON1` | 南科大 CLEAR 实验室、港科大等 | 2025 | 论文 | [论文](https://arxiv.org/abs/2509.09106) |
-| <a id="p-vmts"></a>**VMTS**：带视觉的混合专家师生强化学习，让双足机器人走过多种地形 | `P1` | 东南大学 | 2025 | 代码 | [论文](https://arxiv.org/abs/2503.07049)&nbsp;·&nbsp;[代码](https://github.com/chenfu-user/VMTS) |
 
 ### 强化学习训练与部署
 
@@ -108,7 +107,6 @@ _52 个条目，分 4 组：20 篇论文 · 32 个代码_
 | <a id="p-imfs"></a>**IMFS**：在 Isaac Gym 中用世界模型规划落脚点，双足 TRON1 跟踪落脚点 | `TRON1`&nbsp;*仿真* | [Fleming-Sung](https://github.com/Fleming-Sung) | 2026 | 代码 | [代码](https://github.com/Fleming-Sung/imfs) |
 | <a id="p-shape-your-body"></a>**Shape Your Body**：在 50 款足式机器人上做价值梯度构型搜索，TRON1 有专门的训练配置 | `TRON1`&nbsp;*仿真* | [nico-bohlinger](https://github.com/nico-bohlinger) | 2026 | 代码 | [代码](https://github.com/nico-bohlinger/shape-your-body) |
 | <a id="p-model-based-gait-planning-rl"></a>**Model-Based Gait Planning RL**：用 3D-LIPM 参考步态代替手调步态奖励进行强化学习训练 | `TRON1` | 哈尔滨工业大学 | 2026 | 论文 | [论文](https://doi.org/10.1016/j.birob.2026.100338) |
-| <a id="p-w1-parkour-legged-gym"></a>**W1 Parkour in legged_gym**：在 legged_gym 中为 W1 轮腿四足搭建跑酷与跟踪训练环境，附 ROS 控制器 | `W1`&nbsp;*仿真* | [yiqiuqwq](https://github.com/yiqiuqwq) | 2026 | 代码 | [代码](https://github.com/yiqiuqwq/wheellegged_control) |
 | <a id="p-him-pim-isaac-lab"></a>**HIM-PIM Isaac Lab**：在 Isaac Lab 中对比 HIM 与 PIM 两种运动控制，测试楼梯、斜坡和外力扰动 | `TRON1`&nbsp;*仿真* | [DongyangLin](https://github.com/DongyangLin) | 2025 | 代码 | [代码](https://github.com/DongyangLin/HIM-PIM-isaaclab) |
 | <a id="p-leggedrobotslab"></a>**LeggedRobotsLab**：基于 Isaac Lab 的运动训练，含 MuJoCo sim2sim 和实机部署，支持 Go1 与 TRON1 | `TRON1`&nbsp;*仿真* | [Guohua Zhang](https://github.com/guohua-zhang) | 2025 | 代码 | [代码](https://github.com/guohua-zhang/LeggedRobotsLab) |
 | <a id="p-multi-loco"></a>**Multi-Loco**：用一个扩散模型策略同时控制点足和轮足机器人 | `TRON1` | 南科大 CLEAR 实验室、圣母大学、浙大-UIUC 联合学院、逐际动力 | 2025 | 代码 | [主页](https://multi-loco.github.io)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2506.11470)&nbsp;·&nbsp;[代码](https://github.com/clearlab-sustech/multi_loco_isaacgym) |
@@ -116,7 +114,6 @@ _52 个条目，分 4 组：20 篇论文 · 32 个代码_
 | <a id="p-tron-camp-wheel-foot-deployment"></a>**TRON Camp 轮足部署**：为 2025 年 TRON Camp 调整轮足策略并部署到实机 | `TRON1` | [Yitao Zeng](https://github.com/24zen0) | 2025 | 代码 | [代码](https://github.com/24zen0/Deployment_of_wheelfoot_tron) |
 | <a id="p-ptrl"></a>**PTRL**：在机器人之间迁移先验以缩短强化学习训练时间，在 Go2 和 TRON1 上实测 | `TRON1` | 哈工大（深圳）、苏州大学 | 2025 | 论文 | [论文](https://arxiv.org/abs/2504.05629) |
 | <a id="p-anybipe"></a>**AnyBipe**：端到端框架，由大语言模型指导双足策略的奖励设计、训练和部署 | `TRON1` | [上海交通大学](https://github.com/sjtu-mvasl-robotics) | 2024 | 代码 | [代码](https://github.com/sjtu-mvasl-robotics/AnyBipe) |
-| <a id="p-cts"></a>**CTS**：教师策略与学生策略同时训练的足式运动强化学习 | `P1` | 南科大 CLEAR 实验室、浙大-UIUC等 | 2024 | 论文 | [主页](https://clearlab-sustech.github.io/concurrentTS/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2405.10830) |
 
 ### 基于模型的控制
 
@@ -124,11 +121,9 @@ _52 个条目，分 4 组：20 篇论文 · 32 个代码_
 |---|---|---|---|---|---|
 | <a id="p-whole-body-humanoid-mpc"></a>**人形全身 MPC**：面向人形移动操作的非线性全身 MPC，提供 MuJoCo 中 31 自由度 Oli 示例 | `Oli`&nbsp;*仿真* | [Tianxing Liu](https://github.com/liuskywalkerjskd) | 2026 | 代码 | [代码](https://github.com/liuskywalkerjskd/humanoid_mpc) |
 | <a id="p-learning-enhanced-pmp-mpc"></a>**学习增强的 PMP-MPC**：用庞特里亚金优化器加学习残差求解质心 MPC，在 MuJoCo 中验证 | `TRON1`&nbsp;*仿真* | [Markwcl2004](https://github.com/Markwcl2004) | 2026 | 代码 | [论文](https://doi.org/10.1109/ASCC70886.2026.11701800)&nbsp;·&nbsp;[代码](https://github.com/Markwcl2004/PMP_based_Bipedal_MPC) |
-| <a id="p-terrain-aware-cfr-planning"></a>**Terrain-Aware CFR Planning**：凸可行域规划上下楼梯，W1 实测 200 次全部通过 | `W1` | 南科大 CLEAR 实验室 | 2026 | 论文 | [论文](https://doi.org/10.21203/rs.3.rs-10577407/v1) |
 | <a id="p-power-bounded-inverted-pendulum"></a>**Power-Bounded Inverted Pendulum**：考虑功率上限的双足最高速度模型，并据此重新整定关节电机参数 | `TRON1`&nbsp;*仿真* | 浙江大学 | 2026 | 论文 | [论文](https://doi.org/10.1007/s10409-026-25928-x) |
 | <a id="p-hierarchical-nmpc-stsmc"></a>**Hierarchical NMPC + STSMC**：分层非线性 MPC 加超螺旋滑模控制，应对轮足 TRON1 的不确定性 | `TRON1`&nbsp;*仿真* | [pjmcconnellogue](https://github.com/pjmcconnellogue) | 2026 | 代码 | [论文](https://doi.org/10.1002/rnc.70845)&nbsp;·&nbsp;[代码](https://github.com/pjmcconnellogue/Hierarchical-Nonlinear-MPC-and-Super-Twisting-Sliding-Mode-Control-for-a-Wheeled-Biped-Robot-) |
 | <a id="p-two-wheeled-robot-lqr"></a>**Two-Wheeled Robot LQR**：轮足 TRON1 的 LQR 与全身控制，毕业论文项目 | `TRON1`&nbsp;*仿真* | [alpttex19](https://github.com/alpttex19) | 2025 | 代码 | [代码](https://github.com/alpttex19/Two_Wheeled_Robot_LQR) |
-| <a id="p-task-space-riccati-wbc"></a>**任务空间 Riccati 全身控制**：基于任务空间 Riccati 反馈的欠驱动足式机器人全身控制 | `P1`&nbsp;*仿真* | 南方科大、港科大等 | 2024 | 论文 | [论文](https://arxiv.org/abs/2404.00591) |
 | <a id="p-bipedal-mpc"></a>**双足 MPC**：在 MuJoCo 中用凸 MPC 加全身控制实现行走，基于 ROS 2 | `TRON1`&nbsp;*仿真* | [南方科技大学 CLEAR 实验室](https://github.com/clearlab-sustech) | 2024 | 代码 | [代码](https://github.com/clearlab-sustech/Bipedal_MPC) |
 
 ### 动作跟踪与重定向
@@ -168,7 +163,7 @@ _13 个条目：2 篇论文 · 11 个代码_
 
 ## 操作
 
-_12 个条目：6 篇论文 · 6 个代码_
+_11 个条目：5 篇论文 · 6 个代码_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
@@ -183,7 +178,6 @@ _12 个条目：6 篇论文 · 6 个代码_
 | <a id="p-tron2-vision-teleoperation"></a>**TRON2 Vision Teleoperation**：用相机跟踪手臂和手，遥操作装有 ORCA 灵巧手的双臂机器人（西班牙语） | `TRON2`&nbsp;*仿真* | [Aremanky](https://github.com/Aremanky) | 2026 | 代码 | [代码](https://github.com/Aremanky/Teleoperacion-tron-2) |
 | <a id="p-umi-on-tron1"></a>**UMI on Tron1**：用 ARX5 机械臂运行 UMI 操作技能，实机验证 | `TRON1` | [Czy213hd](https://github.com/Czy213hd) | 2025 | 代码 | [代码](https://github.com/Czy213hd/umi-on-tron-lab) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Oli 的 Quest VR 遥操作**：用 Meta Quest 遥操作双臂、夹爪和头部，机器人相机画面实时回传头显 | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | 代码 | [代码](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
-| <a id="p-wheeled-quadrupedal-manipulator"></a>**轮足四足移动操作**：在轮足四足机器人上加装机械臂，用学习控制器跟踪末端位姿 | `W1` | 南科大 CLEAR 实验室、浙大-UIUC等 | 2024 | 论文 | [主页](https://clearlab-sustech.github.io/RFM_loco_mani/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2412.03012) |
 
 ## 具身智能
 
@@ -310,7 +304,7 @@ _15 个条目，分 2 组_
 
 ## 按机型查找
 
-每个机型都有单独页面，收录用到该机型的全部条目： [TRON1](robots/TRON1_cn.md) · [TRON2](robots/TRON2_cn.md) · [Oli](robots/Oli_cn.md) · [Luna](robots/Luna_cn.md) · [P1](robots/P1_cn.md) · [W1](robots/W1_cn.md)
+每个机型都有单独页面，收录用到该机型的全部条目： [TRON1](robots/TRON1_cn.md) · [TRON2](robots/TRON2_cn.md) · [Oli](robots/Oli_cn.md) · [Luna](robots/Luna_cn.md)
 
 各机型在每个分类中的条目数：
 
@@ -320,8 +314,6 @@ _15 个条目，分 2 组_
 | [`TRON2`](robots/TRON2_cn.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
 | [`Oli`](robots/Oli_cn.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
 | [`Luna`](robots/Luna_cn.md) | **3** | 2 | 1 |  |  |  |  |  |
-| [`P1`](robots/P1_cn.md) | **3** | 3 |  |  |  |  |  |  |
-| [`W1`](robots/W1_cn.md) | **3** | 2 |  | 1 |  |  |  |  |
 
 ## 参与贡献
 

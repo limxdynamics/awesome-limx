@@ -23,22 +23,22 @@
 
 **Find by robot**
 
-| [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) | [**P1**](robots/P1.md) | [**W1**](robots/W1.md) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 88&nbsp;projects | 32&nbsp;projects | 26&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects | 3&nbsp;projects |
+| [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) |
+|:---:|:---:|:---:|:---:|
+| 88&nbsp;projects | 32&nbsp;projects | 26&nbsp;projects | 3&nbsp;projects |
 
 </div>
 
 ## Contents
 
 - [Before you start](#before-you-start)
-- [Locomotion & whole-body control](#locomotion--whole-body-control) — 52
+- [Locomotion & whole-body control](#locomotion--whole-body-control) — 47
   - [Terrain & perceptive locomotion](#terrain--perceptive-locomotion)
   - [RL training & sim-to-real](#rl-training--sim-to-real)
   - [Model-based control](#model-based-control)
   - [Motion tracking & retargeting](#motion-tracking--retargeting)
 - [Perception & navigation](#perception--navigation) — 13
-- [Manipulation](#manipulation) — 12
+- [Manipulation](#manipulation) — 11
 - [Embodied AI](#embodied-ai) — 12
 - [Tools, simulation & SDK](#tools-simulation--sdk) — 24
   - [Training frameworks](#training-frameworks)
@@ -73,7 +73,7 @@ order - these are LimX's official repositories, not community projects.
 
 ## Locomotion & whole-body control
 
-_52 entries in 4 groups: 20 papers · 32 code_
+_47 entries in 4 groups: 17 papers · 30 code_
 
 ### Terrain & perceptive locomotion
 
@@ -90,7 +90,6 @@ _52 entries in 4 groups: 20 papers · 32 code_
 | <a id="p-ctbc"></a>**CTBC**: contact-triggered blind stair climbing for wheeled bipeds, learned from instruction trajectories | `TRON1` | Shanghai University, COWAROBOT | 2025 | Paper | [project](https://ctbc-for-wheeled-bipedal-robots.github.io/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2509.02986) |
 | <a id="p-ga-phl"></a>**GA-PHL**: perceptive walking that adapts gait timing using terrain rebuilt under the robot in real time | `Oli` | USTC, LimX et al. | 2025 | Paper | [project](https://ga-phl.github.io/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2512.07464) |
 | <a id="p-lipm-guided-rl"></a>**LIPM-Guided RL**: LIPM-inspired rewards for stable, disturbance-resistant perceptive walking outdoors | `TRON1` | SUSTech CLEAR Lab, HKUST et al. | 2025 | Paper | [paper](https://arxiv.org/abs/2509.09106) |
-| <a id="p-vmts"></a>**VMTS**: mixture-of-experts teacher-student RL with vision for walking across many terrains | `P1` | Southeast University | 2025 | Code | [paper](https://arxiv.org/abs/2503.07049)&nbsp;·&nbsp;[code](https://github.com/chenfu-user/VMTS) |
 
 ### RL training & sim-to-real
 
@@ -109,7 +108,6 @@ _52 entries in 4 groups: 20 papers · 32 code_
 | <a id="p-imfs"></a>**IMFS**: foothold planning with a world model and foothold tracking on sole-foot TRON1 in Isaac Gym | `TRON1`&nbsp;*sim* | [Fleming-Sung](https://github.com/Fleming-Sung) | 2026 | Code | [code](https://github.com/Fleming-Sung/imfs) |
 | <a id="p-shape-your-body"></a>**Shape Your Body**: value-gradient design search across 50 legged robots, TRON1 with its own training config | `TRON1`&nbsp;*sim* | [nico-bohlinger](https://github.com/nico-bohlinger) | 2026 | Code | [code](https://github.com/nico-bohlinger/shape-your-body) |
 | <a id="p-model-based-gait-planning-rl"></a>**Model-Based Gait Planning RL**: 3D-LIPM reference gaits replace hand-tuned gait rewards in RL training | `TRON1` | Harbin Institute of Technology | 2026 | Paper | [paper](https://doi.org/10.1016/j.birob.2026.100338) |
-| <a id="p-w1-parkour-legged-gym"></a>**W1 Parkour in legged_gym**: parkour and tracking environments for the W1 wheel-legged quadruped in legged_gym, with a ROS controller | `W1`&nbsp;*sim* | [yiqiuqwq](https://github.com/yiqiuqwq) | 2026 | Code | [code](https://github.com/yiqiuqwq/wheellegged_control) |
 | <a id="p-him-pim-isaac-lab"></a>**HIM-PIM Isaac Lab**: compares HIM and PIM locomotion in Isaac Lab on stairs, slopes and under pushes | `TRON1`&nbsp;*sim* | [DongyangLin](https://github.com/DongyangLin) | 2025 | Code | [code](https://github.com/DongyangLin/HIM-PIM-isaaclab) |
 | <a id="p-leggedrobotslab"></a>**LeggedRobotsLab**: Isaac Lab locomotion training with MuJoCo sim-to-sim and real deployment, for Go1 and TRON1 | `TRON1`&nbsp;*sim* | [Guohua Zhang](https://github.com/guohua-zhang) | 2025 | Code | [code](https://github.com/guohua-zhang/LeggedRobotsLab) |
 | <a id="p-multi-loco"></a>**Multi-Loco**: a single diffusion-model policy that controls both point-foot and wheel-foot robots | `TRON1` | SUSTech CLEAR Lab, Notre Dame, ZJUI, LimX | 2025 | Code | [project](https://multi-loco.github.io)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2506.11470)&nbsp;·&nbsp;[code](https://github.com/clearlab-sustech/multi_loco_isaacgym) |
@@ -117,7 +115,6 @@ _52 entries in 4 groups: 20 papers · 32 code_
 | <a id="p-tron-camp-wheel-foot-deployment"></a>**TRON Camp Wheel-Foot Deployment**: wheel-foot policy adapted and run on the physical robot for TRON Camp 2025 | `TRON1` | [Yitao Zeng](https://github.com/24zen0) | 2025 | Code | [code](https://github.com/24zen0/Deployment_of_wheelfoot_tron) |
 | <a id="p-ptrl"></a>**PTRL**: prior transfer between robots to cut RL training time, tested on Go2 and TRON1 | `TRON1` | HIT Shenzhen, Soochow University | 2025 | Paper | [paper](https://arxiv.org/abs/2504.05629) |
 | <a id="p-anybipe"></a>**AnyBipe**: end-to-end framework where language models guide reward design, training and deployment of biped policies | `TRON1` | [SJTU](https://github.com/sjtu-mvasl-robotics) | 2024 | Code | [code](https://github.com/sjtu-mvasl-robotics/AnyBipe) |
-| <a id="p-cts"></a>**CTS**: trains the teacher and student policies together for legged locomotion | `P1` | SUSTech CLEAR Lab, ZJU-UIUC et al. | 2024 | Paper | [project](https://clearlab-sustech.github.io/concurrentTS/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2405.10830) |
 
 ### Model-based control
 
@@ -125,12 +122,10 @@ _52 entries in 4 groups: 20 papers · 32 code_
 |---|---|---|---|---|---|
 | <a id="p-learning-enhanced-pmp-mpc"></a>**Learning-Enhanced PMP-MPC**: centroidal MPC solved with a Pontryagin optimizer plus a learned residual, tested in MuJoCo | `TRON1`&nbsp;*sim* | [Markwcl2004](https://github.com/Markwcl2004) | 2026 | Code | [paper](https://doi.org/10.1109/ASCC70886.2026.11701800)&nbsp;·&nbsp;[code](https://github.com/Markwcl2004/PMP_based_Bipedal_MPC) |
 | <a id="p-whole-body-humanoid-mpc"></a>**Whole-Body Humanoid MPC**: nonlinear whole-body MPC for humanoid loco-manipulation, with a 31-DoF Oli example in MuJoCo | `Oli`&nbsp;*sim* | [Tianxing Liu](https://github.com/liuskywalkerjskd) | 2026 | Code | [code](https://github.com/liuskywalkerjskd/humanoid_mpc) |
-| <a id="p-terrain-aware-cfr-planning"></a>**Terrain-Aware CFR Planning**: convex feasible region planning for stairs, 200 of 200 trials on W1 | `W1` | SUSTech CLEAR Lab | 2026 | Paper | [paper](https://doi.org/10.21203/rs.3.rs-10577407/v1) |
 | <a id="p-power-bounded-inverted-pendulum"></a>**Power-Bounded Inverted Pendulum**: power-bounded maximum-speed model for bipeds, used to retune the robot's joint motor parameters | `TRON1`&nbsp;*sim* | Zhejiang University | 2026 | Paper | [paper](https://doi.org/10.1007/s10409-026-25928-x) |
 | <a id="p-hierarchical-nmpc-stsmc"></a>**Hierarchical NMPC + STSMC**: hierarchical nonlinear MPC with super-twisting sliding mode control for wheel-foot TRON1 under uncertainties | `TRON1`&nbsp;*sim* | [pjmcconnellogue](https://github.com/pjmcconnellogue) | 2026 | Code | [paper](https://doi.org/10.1002/rnc.70845)&nbsp;·&nbsp;[code](https://github.com/pjmcconnellogue/Hierarchical-Nonlinear-MPC-and-Super-Twisting-Sliding-Mode-Control-for-a-Wheeled-Biped-Robot-) |
 | <a id="p-two-wheeled-robot-lqr"></a>**Two-Wheeled Robot LQR**: LQR and whole-body control for wheel-foot TRON1, thesis project | `TRON1`&nbsp;*sim* | [alpttex19](https://github.com/alpttex19) | 2025 | Code | [code](https://github.com/alpttex19/Two_Wheeled_Robot_LQR) |
 | <a id="p-bipedal-mpc"></a>**Bipedal MPC**: convex MPC with whole-body control for walking in MuJoCo, built on ROS 2 | `TRON1`&nbsp;*sim* | [SUSTech CLEAR Lab](https://github.com/clearlab-sustech) | 2024 | Code | [code](https://github.com/clearlab-sustech/Bipedal_MPC) |
-| <a id="p-task-space-riccati-wbc"></a>**Task-Space Riccati WBC**: task-space Riccati feedback for whole-body control of underactuated legged robots | `P1`&nbsp;*sim* | SUSTech, HKUST et al. | 2024 | Paper | [paper](https://arxiv.org/abs/2404.00591) |
 
 ### Motion tracking & retargeting
 
@@ -169,7 +164,7 @@ _13 entries: 2 papers · 11 code_
 
 ## Manipulation
 
-_12 entries: 6 papers · 6 code_
+_11 entries: 5 papers · 6 code_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
@@ -184,7 +179,6 @@ _12 entries: 6 papers · 6 code_
 | <a id="p-tron2-vision-teleoperation"></a>**TRON2 Vision Teleoperation**: camera-based arm and hand tracking teleoperates the dual-arm robot with an ORCA hand (Spanish) | `TRON2`&nbsp;*sim* | [Aremanky](https://github.com/Aremanky) | 2026 | Code | [code](https://github.com/Aremanky/Teleoperacion-tron-2) |
 | <a id="p-umi-on-tron1"></a>**UMI on Tron1**: UMI manipulation skills with an ARX5 arm, run on the real robot | `TRON1` | [Czy213hd](https://github.com/Czy213hd) | 2025 | Code | [code](https://github.com/Czy213hd/umi-on-tron-lab) |
 | <a id="p-quest-vr-teleop-for-oli"></a>**Quest VR Teleop for Oli**: Meta Quest teleoperation of both arms, grippers and head, with live camera video in the headset | `Oli` | [MSTLE](https://github.com/MSTLE) | 2025 | Code | [code](https://github.com/MSTLE/Limx_teleoperate-end_pose) |
-| <a id="p-wheeled-quadrupedal-manipulator"></a>**Wheeled-Quadrupedal Manipulator**: arm mounted on a wheeled quadruped, with a learned controller tracking end-effector poses | `W1` | SUSTech CLEAR Lab, ZJU-UIUC et al. | 2024 | Paper | [project](https://clearlab-sustech.github.io/RFM_loco_mani/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2412.03012) |
 
 ## Embodied AI
 
@@ -311,7 +305,7 @@ Company open source and public recognition that involve LimX robots, each with a
 
 ## By robot
 
-Each robot has its own page with every entry that uses it: [TRON1](robots/TRON1.md) · [TRON2](robots/TRON2.md) · [Oli](robots/Oli.md) · [Luna](robots/Luna.md) · [P1](robots/P1.md) · [W1](robots/W1.md)
+Each robot has its own page with every entry that uses it: [TRON1](robots/TRON1.md) · [TRON2](robots/TRON2.md) · [Oli](robots/Oli.md) · [Luna](robots/Luna.md)
 
 Entries per robot and section:
 
@@ -321,8 +315,6 @@ Entries per robot and section:
 | [`TRON2`](robots/TRON2.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
 | [`Oli`](robots/Oli.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
 | [`Luna`](robots/Luna.md) | **3** | 2 | 1 |  |  |  |  |  |
-| [`P1`](robots/P1.md) | **3** | 3 |  |  |  |  |  |  |
-| [`W1`](robots/W1.md) | **3** | 2 |  | 1 |  |  |  |  |
 
 ## Contributing
 

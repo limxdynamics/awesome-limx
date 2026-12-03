@@ -12,7 +12,7 @@
 
 TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) · [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[전체 목록](../README_ko.md) · 다른 기종: [TRON1](TRON1_ko.md) · [Oli](Oli_ko.md) · [Luna](Luna_ko.md) · [P1](P1_ko.md) · [W1](W1_ko.md)
+[전체 목록](../README_ko.md) · 다른 기종: [TRON1](TRON1_ko.md) · [Oli](Oli_ko.md) · [Luna](Luna_ko.md)
 
 ## 목차
 

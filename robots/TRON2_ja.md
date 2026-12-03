@@ -12,7 +12,7 @@
 
 TRON2 公式リポジトリ：[tron2-robot-description](https://github.com/limxdynamics/tron2-robot-description) · [tron2_rl_lab](https://github.com/limxdynamics/tron2_rl_lab) · [limxsdk-lowlevel](https://github.com/limxdynamics/limxsdk-lowlevel)
 
-[全リスト](../README_ja.md) · ほかの機種: [TRON1](TRON1_ja.md) · [Oli](Oli_ja.md) · [Luna](Luna_ja.md) · [P1](P1_ja.md) · [W1](W1_ja.md)
+[全リスト](../README_ja.md) · ほかの機種: [TRON1](TRON1_ja.md) · [Oli](Oli_ja.md) · [Luna](Luna_ja.md)
 
 ## 目次
 
