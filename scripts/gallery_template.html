@@ -213,8 +213,8 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   <p class="lead" id="lead"></p>
   <div class="acts">
     <a class="btn primary" id="herosubmit" data-i="ctaSubmit"></a>
-    <a class="btn" id="herolist" href="https://github.com/limxdynamics/awesome-limx" data-i="list"></a>
-    <a class="btn" href="https://github.com/limxdynamics/awesome-limx/discussions" data-i="discuss"></a>
+    <a class="btn" id="herolist" data-track="list" href="https://github.com/limxdynamics/awesome-limx" data-i="list"></a>
+    <a class="btn" data-track="discuss" href="https://github.com/limxdynamics/awesome-limx/discussions" data-i="discuss"></a>
   </div>
   <p class="disc" data-i="disc"></p>
 </section>
@@ -245,7 +245,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     </div>
     <div class="acts">
       <a class="btn primary" id="ctasubmit" data-i="ctaSubmit"></a>
-      <a class="btn" href="https://github.com/limxdynamics/awesome-limx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.5 4.9.7-3.6 3.5.9 4.9L8 12.2l-4.4 2.3.9-4.9L.9 6.1l4.9-.7z"/></svg><span data-i="ctaStar"></span></a>
+      <a class="btn" data-track="star" href="https://github.com/limxdynamics/awesome-limx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.2 4.5 4.9.7-3.6 3.5.9 4.9L8 12.2l-4.4 2.3.9-4.9L.9 6.1l4.9-.7z"/></svg><span data-i="ctaStar"></span></a>
     </div>
   </div>
 </section>
@@ -382,19 +382,19 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     var img = item.thumb ? '<img loading="lazy" decoding="async" alt="" src="' + esc(item.thumb) + '" onerror="this.remove()">' : "";
     // Videos are not embedded: the card links to the video on its own site.
     if (item.video) {
-      thumb = '<a class="thumb" href="' + esc(item.video.url) + '" target="_blank" rel="noopener" aria-label="' + esc(L.play + ": " + t.name) + '">' +
+      thumb = '<a class="thumb" data-k="video" href="' + esc(item.video.url) + '" target="_blank" rel="noopener" aria-label="' + esc(L.play + ": " + t.name) + '">' +
         ph + img + '<span class="play"></span>' + badge + "</a>";
     } else {
-      thumb = '<a class="thumb" href="' + esc(url) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + ph + img + badge + "</a>";
+      thumb = '<a class="thumb" data-k="thumb" href="' + esc(url) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + ph + img + badge + "</a>";
     }
     var tags = item.robots.length
       ? item.robots.map(function (r) { return '<span class="tag" style="--rc:var(--' + r + ')">' + esc(r) + "</span>"; }).join("")
       : '<span class="tag" style="--rc:var(--none)">' + esc(L.none) + "</span>";
     var links = item.urls.map(function (u, i) {
-      return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t.links[i] || item.t.en.links[i]) + "</a>";
+      return '<a data-k="' + esc(item.t.en.links[i] || "link") + '" href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t.links[i] || item.t.en.links[i]) + "</a>";
     }).join("");
-    return '<article class="card" style="--rc:' + rc(item) + '">' + thumb +
-      '<div class="body"><h3 class="name"><a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(t.name) + "</a></h3>" +
+    return '<article class="card" data-id="' + esc(item.id) + '" style="--rc:' + rc(item) + '">' + thumb +
+      '<div class="body"><h3 class="name"><a data-k="title" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(t.name) + "</a></h3>" +
       (t.desc ? '<p class="desc">' + t.desc + "</p>" : "") +
       '<div class="meta">' + tags + "<span>" + (item.year || "") + '</span><span class="who">' + t.author + "</span></div>" +
       '<div class="links"><span class="kind">' + esc(t.type || L.types[item.type]) + "</span>" + links + "</div></div></article>";
@@ -509,6 +509,25 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   // Esc must close the player even when the video's own controls have focus.
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && $("dlg").open) { e.preventDefault(); closeVideo(); } });
   $("dlg").addEventListener("click", function (e) { if (e.target === this) closeVideo(); });
+  // Count outbound clicks as virtual page views (/awesome-limx/click/<entry>/<link>) in Cloudflare Web
+  // Analytics, which records route changes made through the History API. The address is restored at once.
+  function trackClick(e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    var card = a.closest("article.card"), name;
+    if (card && a.getAttribute("data-k")) name = card.getAttribute("data-id") + "/" + a.getAttribute("data-k");
+    else if (a.getAttribute("data-track")) name = "page/" + a.getAttribute("data-track");
+    else return;
+    var back = location.href, path = location.pathname.replace(/[^\/]*$/, "") + "click/" +
+      name.toLowerCase().replace(/[^a-z0-9\/_-]+/g, "-");
+    try {
+      if ("navigation" in window) history.replaceState(history.state, "", path);
+      else history.pushState(history.state, "", path);
+      history.replaceState(history.state, "", back);
+    } catch (err) {}
+  }
+  document.addEventListener("click", trackClick, true);
+  document.addEventListener("auxclick", trackClick, true);
   window.addEventListener("hashchange", function () { readHash(); renderChrome(); render(); });
 
   readHash(); renderChrome(); render();
