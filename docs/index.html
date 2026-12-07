@@ -7,7 +7,7 @@
 <title>Awesome LimX Gallery</title>
 <meta name="description" content="Papers, code, competition results and company open source built on LimX robots (TRON1, TRON2, Oli, Luna), with filters by robot and links to demo videos.">
 <link rel="canonical" href="https://limxdynamics.github.io/awesome-limx/">
-<!-- Share preview (LinkedIn, X, Slack, Feishu, WeChat). The image is docs/og.png, drawn by scripts/og_cover.html. -->
+<!-- Share preview (LinkedIn, X, Slack, Feishu, WeChat). The image is docs/og.png, drawn by assets/share-src/share.html. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome LimX">
 <meta property="og:title" content="Awesome LimX Gallery: what people build with LimX robots">
@@ -779,7 +779,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     return SECTION[item.section] || "sim";
   }
 
-  // One robot alone, standing at x = 160 on the ground line; used by scripts/og_cover.html.
+  // One robot alone, standing at x = 160 on the ground line; formerly used by scripts/og_cover.html, which assets/share-src/share.html replaced.
   window.illustrateRobot = function (name, foot) {
     return '<svg viewBox="0 0 320 180" aria-hidden="true">' + drawRobot({ name: name, foot: foot || "point" }, 160, G, 1, 6, false) + "<\/svg>";
   };

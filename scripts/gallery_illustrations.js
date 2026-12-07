@@ -374,7 +374,7 @@
     return SECTION[item.section] || "sim";
   }
 
-  // One robot alone, standing at x = 160 on the ground line; used by scripts/og_cover.html.
+  // One robot alone, standing at x = 160 on the ground line; formerly used by scripts/og_cover.html, which assets/share-src/share.html replaced.
   window.illustrateRobot = function (name, foot) {
     return '<svg viewBox="0 0 320 180" aria-hidden="true">' + drawRobot({ name: name, foot: foot || "point" }, 160, G, 1, 6, false) + "</svg>";
   };
