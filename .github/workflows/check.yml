@@ -11,6 +11,7 @@ on:
       - scripts/**
       - robots/**
       - docs/thumbs/**
+      - monthly/**
       - .github/workflows/check.yml
   pull_request:
     paths:
@@ -21,6 +22,7 @@ on:
       - scripts/**
       - robots/**
       - docs/thumbs/**
+      - monthly/**
       - .github/workflows/check.yml
   schedule:
     # Monday 03:00 UTC: look for links that died since the last sweep.

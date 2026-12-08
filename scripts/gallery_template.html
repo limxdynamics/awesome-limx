@@ -171,6 +171,24 @@ main { padding: 8px 0 40px; }
 .links a:hover { text-decoration: underline; }
 .kind { font-size: 12px; color: var(--faint); margin-right: auto; }
 
+/* Project of the month: one pick, above everything else */
+.potm { margin-top: 32px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.potm .thumb { aspect-ratio: auto; min-height: 100%; }
+.potm .thumb .ph .big { font-size: 140px; }
+.potm-body { padding: 26px 28px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.potm-kicker { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #e8352e; }
+.potm-kicker::before { content: ""; width: 18px; height: 3px; background: #e8352e; }
+.potm-kicker span { color: var(--faint); font-weight: 500; }
+.potm h2 { margin: 0; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.22; font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; }
+.potm h2 a { text-decoration: none; }
+.potm h2 a:hover { text-decoration: underline; }
+.potm-proj { margin: 0; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.potm-proj b { color: var(--ink); font-weight: 600; }
+.potm-sum { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
+.potm-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: auto; padding-top: 8px; }
+.potm-acts .past { font-size: 13.5px; color: var(--accent); text-decoration: none; }
+.potm-acts .past:hover { text-decoration: underline; }
+
 .empty { padding: 60px 0; text-align: center; color: var(--muted); }
 .empty button { margin-top: 12px; }
 footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 13.5px; }
@@ -193,6 +211,9 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   .intro { padding-top: 16px; }
   .robot { min-width: 84px; padding: 8px 10px 12px; }
   .featured .grid, .grid { grid-template-columns: 1fr; }
+  .potm { grid-template-columns: 1fr; margin-top: 24px; }
+  .potm .thumb { aspect-ratio: 16 / 9; }
+  .potm-body { padding: 18px 18px 20px; }
   .count { margin-left: 0; }
   .bar { position: static; }
 }
@@ -273,7 +294,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "Gallery", list: "Full list on GitHub", discuss: "Want to leave a comment?", h1: "What people build with LimX robots",
       lead: "ETH Zurich has TRON1 walking nimbly across sparse footholds, Shanghai University has a wheeled TRON1 climbing stairs blind, and a developer uses a local vision-language model to direct TRON2 to pick and place in simulation. Here are 100+ projects and papers built on LimX robots: filter by robot, and most come with demo videos.", disc: "Entries come from public sources and do not imply endorsement by LimX Dynamics.",
       all: "All robots", allCats: "All categories", real: "Real robot only", video: "With video",
-      search: "Search names, methods, authors", count: "{n} shown", clear: "Clear filters", featured: "Watch first",
+      search: "Search names, methods, authors", count: "{n} shown", clear: "Clear filters", featured: "Watch first", potm: "Project of the month", potmRead: "Read the story", potmPast: "Past picks",
       empty: "Nothing matches these filters.", play: "Play video", close: "Close", openOn: "Open on {p}",
       none: "No single robot", sim: "sim", illus: "Illustration",
       types: { code: "Code", tutorial: "Tutorial", paper: "Paper", news: "News" },
@@ -282,7 +303,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "图库", list: "GitHub 上的完整列表", discuss: "想要留言？", h1: "大家用 LimX 机器人做了什么",
       lead: "苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里汇编了 100+ 个基于 LimX 机器人的项目与论文，可按机型筛选，大多附演示视频。", disc: "收录内容均来自公开来源，不代表逐际动力的背书。",
       all: "全部机型", allCats: "全部分类", real: "只看实机", video: "有视频",
-      search: "搜索名称、方法、作者", count: "显示 {n} 项", clear: "清除筛选", featured: "先看这些",
+      search: "搜索名称、方法、作者", count: "显示 {n} 项", clear: "清除筛选", featured: "先看这些", potm: "本月精选", potmRead: "阅读全文", potmPast: "往期精选",
       empty: "没有符合这些条件的项目。", play: "播放视频", close: "关闭", openOn: "在 {p} 打开",
       none: "不针对具体机型", sim: "仿真", illus: "示意图",
       types: { code: "代码", tutorial: "教程", paper: "论文", news: "报道" },
@@ -291,7 +312,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "ギャラリー", list: "GitHub の全リスト", discuss: "コメントしたい方はこちら", h1: "LimX のロボットでみんなが作ったもの",
       lead: "チューリッヒ工科大学は TRON1 でまばらな足場を軽快に歩かせ、上海大学は車輪脚型 TRON1 に視覚なしで階段を登らせ、ある開発者はローカルの視覚言語モデルでシミュレーション内の TRON2 にピック＆プレースを指示しています。LimX のロボットを使ったプロジェクトと論文を 100 件以上集めました。機種で絞り込め、多くにデモ動画があります。", disc: "掲載内容はすべて公開情報に基づくもので、LimX Dynamics による推奨を意味するものではありません。",
       all: "すべての機種", allCats: "すべてのカテゴリ", real: "実機のみ", video: "動画あり",
-      search: "名前・手法・作者で検索", count: "{n} 件を表示", clear: "絞り込みを解除", featured: "まずはこちら",
+      search: "名前・手法・作者で検索", count: "{n} 件を表示", clear: "絞り込みを解除", featured: "まずはこちら", potm: "今月のプロジェクト", potmRead: "記事を読む", potmPast: "過去のピック",
       empty: "条件に合うプロジェクトはありません。", play: "動画を再生", close: "閉じる", openOn: "{p} で開く",
       none: "特定の機種なし", sim: "sim", illus: "イメージ図",
       types: { code: "コード", tutorial: "チュートリアル", paper: "論文", news: "報道" },
@@ -300,7 +321,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "갤러리", list: "GitHub 전체 목록", discuss: "의견을 남기고 싶으신가요?", h1: "사람들이 LimX 로봇으로 만든 것들",
       lead: "취리히 연방공대는 TRON1으로 드문드문한 발판 위를 민첩하게 걷게 했고, 상하이대학교는 바퀴 다리형 TRON1이 시각 없이 계단을 오르게 했으며, 한 개발자는 로컬 비전-언어 모델로 시뮬레이션 속 TRON2에 집기와 놓기를 지시합니다. LimX 로봇 기반 프로젝트와 논문 100건 이상을 모았습니다. 기종별로 거를 수 있고, 대부분 데모 영상이 있습니다.", disc: "수록 내용은 모두 공개 출처에서 가져온 것이며, LimX Dynamics의 보증을 의미하지 않습니다.",
       all: "전체 기종", allCats: "전체 분류", real: "실제 로봇만", video: "영상 있음",
-      search: "이름, 방법, 저자로 검색", count: "{n}건 표시", clear: "필터 지우기", featured: "먼저 볼 것",
+      search: "이름, 방법, 저자로 검색", count: "{n}건 표시", clear: "필터 지우기", featured: "먼저 볼 것", potm: "이달의 프로젝트", potmRead: "기사 읽기", potmPast: "지난 선정작",
       empty: "조건에 맞는 프로젝트가 없습니다.", play: "영상 재생", close: "닫기", openOn: "{p}에서 열기",
       none: "특정 기종 없음", sim: "sim", illus: "일러스트",
       types: { code: "코드", tutorial: "튜토리얼", paper: "논문", news: "보도" },
@@ -400,6 +421,31 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       '<div class="links"><span class="kind">' + esc(t.type || L.types[item.type]) + "</span>" + links + "</div></div></article>";
   }
 
+  // The project of the month: the newest folder in monthly/, written up on monthly/<month>.html.
+  function potm() {
+    var m = D.monthly, L = S[st.lang];
+    if (!m) return "";
+    var item = D.items.filter(function (x) { return x.id === m.id; })[0];
+    if (!item) return "";
+    var t = item.t[st.lang], w = m.t[st.lang] || m.t.en, story = "monthly/" + m.month + ".html";
+    var ph = '<span class="ph">' + window.illustrate(item, D) + '<span class="what">' + esc(t.sub || D.sections[st.lang][item.section]) + "</span>" +
+      '<span class="tag-illus">' + esc(L.illus) + "</span></span>";
+    var thumb = item.video
+      ? '<a class="thumb" data-k="video" href="' + esc(item.video.url) + '" target="_blank" rel="noopener" aria-label="' + esc(L.play + ": " + t.name) + '">' + ph + '<span class="play"></span></a>'
+      : '<a class="thumb" data-k="story" href="' + story + '" tabindex="-1" aria-hidden="true">' + ph + "</a>";
+    var tags = item.robots.length
+      ? item.robots.map(function (r) { return '<span class="tag" style="--rc:var(--' + r + ')">' + esc(r) + "</span>"; }).join("")
+      : '<span class="tag" style="--rc:var(--none)">' + esc(L.none) + "</span>";
+    return '<article class="card potm" data-id="' + esc(item.id) + '" style="--rc:' + rc(item) + '">' + thumb +
+      '<div class="potm-body"><p class="potm-kicker">' + esc(L.potm) + " <span>· " + esc(m.label[st.lang] || m.label.en) + "</span></p>" +
+      '<h2><a data-k="story" href="' + story + '">' + esc(w.headline) + "</a></h2>" +
+      '<p class="potm-proj"><b>' + esc(t.name) + "</b>" + tags + "<span>" + t.author + "</span></p>" +
+      '<p class="potm-sum">' + w.summary + "</p>" +
+      '<div class="potm-acts"><a class="btn primary" data-k="story" href="' + story + '">' + esc(L.potmRead) + "</a>" +
+      '<a class="btn" data-k="primary" href="' + esc(primaryUrl(item)) + '" target="_blank" rel="noopener">' + esc(t.name) + " ↗</a>" +
+      '<a class="past" data-k="past" href="monthly/">' + esc(L.potmPast) + " →</a></div></div></article>";
+  }
+
   function renderChrome() {
     var L = S[st.lang];
     document.documentElement.lang = { en: "en", cn: "zh-CN", ja: "ja", ko: "ko" }[st.lang];
@@ -444,6 +490,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     $("clear").hidden = !filtered();
 
     var html = "";
+    if (!filtered()) html += potm();
     if (!filtered() && D.featured.length) {
       var byId = {}; D.items.forEach(function (it) { byId[it.id] = it; });
       html += '<section class="group featured"><h2>' + esc(L.featured) + '</h2><div class="grid">' +
