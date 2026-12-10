@@ -33,6 +33,7 @@ jobs:
           python scripts/build_robot_pages.py
           python scripts/build_gallery.py
       - name: Commit if anything changed
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -41,7 +42,7 @@ jobs:
           git commit -m "chore: rebuild robot pages and gallery (auto)"
           # main may have moved while this ran: rebase onto it and rebuild, a few times if needed.
           for i in 1 2 3; do
-            git push && exit 0
+            git push && echo "pushed=1" >> "$GITHUB_OUTPUT" && exit 0
             git fetch origin main
             git reset --hard origin/main
             python scripts/build_robot_pages.py
@@ -51,3 +52,11 @@ jobs:
             git commit -m "chore: rebuild robot pages and gallery (auto)"
           done
           exit 1
+      # Its own push starts no workflow, so tell IndexNow about the rebuilt pages here.
+      - name: Submit changed pages to IndexNow
+        if: steps.commit.outputs.pushed == '1'
+        continue-on-error: true
+        run: |
+          sleep 120
+          git fetch -q --deepen=1 origin main || true
+          python scripts/indexnow.py HEAD~1 HEAD

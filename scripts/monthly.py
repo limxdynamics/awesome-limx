@@ -136,10 +136,20 @@ def load(root, ids, inline):
     return picks, problems
 
 
-def for_gallery(picks):
-    """What the gallery page needs: the newest pick, without the article bodies."""
+def for_gallery(picks, root=None):
+    """What the gallery page needs: the newest pick, without the article bodies.
+
+    With no pick yet, monthly/upcoming.json ({"month": "YYYY-MM"}) puts a
+    "coming soon" card on the gallery for that month instead.
+    """
     if not picks:
-        return None
+        try:
+            month = json.load(open(os.path.join(root, "monthly", "upcoming.json"), encoding="utf-8"))["month"]
+        except (OSError, ValueError, KeyError, TypeError):
+            return None
+        if not MONTH.match(str(month)):
+            return None
+        return {"soon": True, "month": month, "label": {lang: month_label(month, lang) for lang in LANGS}}
     p = picks[0]
     return {"month": p["month"], "id": p["id"],
             "label": {lang: month_label(p["month"], lang) for lang in LANGS},

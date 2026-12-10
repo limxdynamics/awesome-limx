@@ -186,6 +186,9 @@ main { padding: 8px 0 40px; }
 .potm-proj b { color: var(--ink); font-weight: 600; }
 .potm-sum { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
 .potm-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: auto; padding-top: 8px; }
+.potm-soon .thumb { display: grid; place-items: center; background: color-mix(in srgb, #e8352e 8%, var(--surface)); color: #e8352e; min-height: 220px; }
+.potm-soon .soon-mark { font-size: 88px; font-weight: 600; line-height: 1; opacity: .9; }
+.potm-soon .soon-mark small { display: block; margin-top: 12px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; text-align: center; }
 .potm-acts .past { font-size: 13.5px; color: var(--accent); text-decoration: none; }
 .potm-acts .past:hover { text-decoration: underline; }
 
@@ -294,7 +297,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "Gallery", list: "Full list on GitHub", discuss: "Want to leave a comment?", h1: "What people build with LimX robots",
       lead: "ETH Zurich has TRON1 walking nimbly across sparse footholds, Shanghai University has a wheeled TRON1 climbing stairs blind, and a developer uses a local vision-language model to direct TRON2 to pick and place in simulation. Here are 100+ projects and papers built on LimX robots: filter by robot, and most come with demo videos.", disc: "Entries come from public sources and do not imply endorsement by LimX Dynamics.",
       all: "All robots", allCats: "All categories", real: "Real robot only", video: "With video",
-      search: "Search names, methods, authors", count: "{n} shown", clear: "Clear filters", featured: "Watch first", potm: "Project of the month", potmRead: "Read the story", potmPast: "Past picks",
+      search: "Search names, methods, authors", count: "{n} shown", clear: "Clear filters", featured: "Watch first", potmSoon: "Coming soon", potmSoonSum: "Each month we pick one project built on a LimX robot and write it up in depth: the problem, what the team did, what came out of it and how to try it yourself. The first pick is on its way.", potmNominate: "Suggest a project", potm: "Project of the month", potmRead: "Read the story", potmPast: "Past picks",
       empty: "Nothing matches these filters.", play: "Play video", close: "Close", openOn: "Open on {p}",
       none: "No single robot", sim: "sim", illus: "Illustration",
       types: { code: "Code", tutorial: "Tutorial", paper: "Paper", news: "News" },
@@ -303,7 +306,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "图库", list: "GitHub 上的完整列表", discuss: "想要留言？", h1: "大家用 LimX 机器人做了什么",
       lead: "苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里汇编了 100+ 个基于 LimX 机器人的项目与论文，可按机型筛选，大多附演示视频。", disc: "收录内容均来自公开来源，不代表逐际动力的背书。",
       all: "全部机型", allCats: "全部分类", real: "只看实机", video: "有视频",
-      search: "搜索名称、方法、作者", count: "显示 {n} 项", clear: "清除筛选", featured: "先看这些", potm: "本月精选", potmRead: "阅读全文", potmPast: "往期精选",
+      search: "搜索名称、方法、作者", count: "显示 {n} 项", clear: "清除筛选", featured: "先看这些", potmSoon: "即将揭晓", potmSoonSum: "每个月我们会挑选一个基于 LimX 机器人的项目做深度介绍：它要解决什么问题、团队做了什么、效果如何，以及怎样自己动手复现。第一期正在准备中。", potmNominate: "推荐项目", potm: "本月精选", potmRead: "阅读全文", potmPast: "往期精选",
       empty: "没有符合这些条件的项目。", play: "播放视频", close: "关闭", openOn: "在 {p} 打开",
       none: "不针对具体机型", sim: "仿真", illus: "示意图",
       types: { code: "代码", tutorial: "教程", paper: "论文", news: "报道" },
@@ -312,7 +315,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "ギャラリー", list: "GitHub の全リスト", discuss: "コメントしたい方はこちら", h1: "LimX のロボットでみんなが作ったもの",
       lead: "チューリッヒ工科大学は TRON1 でまばらな足場を軽快に歩かせ、上海大学は車輪脚型 TRON1 に視覚なしで階段を登らせ、ある開発者はローカルの視覚言語モデルでシミュレーション内の TRON2 にピック＆プレースを指示しています。LimX のロボットを使ったプロジェクトと論文を 100 件以上集めました。機種で絞り込め、多くにデモ動画があります。", disc: "掲載内容はすべて公開情報に基づくもので、LimX Dynamics による推奨を意味するものではありません。",
       all: "すべての機種", allCats: "すべてのカテゴリ", real: "実機のみ", video: "動画あり",
-      search: "名前・手法・作者で検索", count: "{n} 件を表示", clear: "絞り込みを解除", featured: "まずはこちら", potm: "今月のプロジェクト", potmRead: "記事を読む", potmPast: "過去のピック",
+      search: "名前・手法・作者で検索", count: "{n} 件を表示", clear: "絞り込みを解除", featured: "まずはこちら", potmSoon: "近日公開", potmSoonSum: "毎月、LimX のロボットを使ったプロジェクトを一つ選んで詳しく紹介します。解こうとした課題、チームの取り組み、得られた結果、そして自分で試す方法まで。第一回を準備中です。", potmNominate: "プロジェクトを推薦", potm: "今月のプロジェクト", potmRead: "記事を読む", potmPast: "過去のピック",
       empty: "条件に合うプロジェクトはありません。", play: "動画を再生", close: "閉じる", openOn: "{p} で開く",
       none: "特定の機種なし", sim: "sim", illus: "イメージ図",
       types: { code: "コード", tutorial: "チュートリアル", paper: "論文", news: "報道" },
@@ -321,7 +324,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "갤러리", list: "GitHub 전체 목록", discuss: "의견을 남기고 싶으신가요?", h1: "사람들이 LimX 로봇으로 만든 것들",
       lead: "취리히 연방공대는 TRON1으로 드문드문한 발판 위를 민첩하게 걷게 했고, 상하이대학교는 바퀴 다리형 TRON1이 시각 없이 계단을 오르게 했으며, 한 개발자는 로컬 비전-언어 모델로 시뮬레이션 속 TRON2에 집기와 놓기를 지시합니다. LimX 로봇 기반 프로젝트와 논문 100건 이상을 모았습니다. 기종별로 거를 수 있고, 대부분 데모 영상이 있습니다.", disc: "수록 내용은 모두 공개 출처에서 가져온 것이며, LimX Dynamics의 보증을 의미하지 않습니다.",
       all: "전체 기종", allCats: "전체 분류", real: "실제 로봇만", video: "영상 있음",
-      search: "이름, 방법, 저자로 검색", count: "{n}건 표시", clear: "필터 지우기", featured: "먼저 볼 것", potm: "이달의 프로젝트", potmRead: "기사 읽기", potmPast: "지난 선정작",
+      search: "이름, 방법, 저자로 검색", count: "{n}건 표시", clear: "필터 지우기", featured: "먼저 볼 것", potmSoon: "곧 공개", potmSoonSum: "매달 LimX 로봇으로 만든 프로젝트 하나를 골라 깊이 있게 소개합니다. 풀려던 문제, 팀이 한 일, 결과, 그리고 직접 따라 해 보는 방법까지. 첫 번째 선정작을 준비하고 있습니다.", potmNominate: "프로젝트 추천", potm: "이달의 프로젝트", potmRead: "기사 읽기", potmPast: "지난 선정작",
       empty: "조건에 맞는 프로젝트가 없습니다.", play: "영상 재생", close: "닫기", openOn: "{p}에서 열기",
       none: "특정 기종 없음", sim: "sim", illus: "일러스트",
       types: { code: "코드", tutorial: "튜토리얼", paper: "논문", news: "보도" },
@@ -425,6 +428,14 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   function potm() {
     var m = D.monthly, L = S[st.lang];
     if (!m) return "";
+    if (m.soon) {
+      var mail = "mailto:opensource@limxdynamics.com?subject=" + encodeURIComponent("Project of the month: ");
+      return '<article class="card potm potm-soon"><div class="thumb" aria-hidden="true"><span class="soon-mark">?<small>' + esc(L.potmSoon) + "</small></span></div>" +
+        '<div class="potm-body"><p class="potm-kicker">' + esc(L.potm) + " <span>· " + esc(m.label[st.lang] || m.label.en) + "</span></p>" +
+        "<h2>" + esc(L.potmSoon) + "</h2>" +
+        '<p class="potm-sum">' + esc(L.potmSoonSum) + "</p>" +
+        '<div class="potm-acts"><a class="btn" data-track="nominate" href="' + mail + '">' + esc(L.potmNominate) + "</a></div></div></article>";
+    }
     var item = D.items.filter(function (x) { return x.id === m.id; })[0];
     if (!item) return "";
     var t = item.t[st.lang], w = m.t[st.lang] || m.t.en, story = "monthly/" + m.month + ".html";

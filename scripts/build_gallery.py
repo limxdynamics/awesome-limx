@@ -205,7 +205,7 @@ def build():
 
     data = {
         "robots": ROBOTS,
-        "monthly": monthly.for_gallery(picks),
+        "monthly": monthly.for_gallery(picks, ROOT),
         "sections": {lang: secs for lang, (_, secs) in editions.items()},
         "featured": [f for f in cfg.get("featured", []) if f in ids],
         "items": items,
