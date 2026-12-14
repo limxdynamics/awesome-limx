@@ -1,14 +1,5 @@
 {
-  "featured": [
-    "ame-2",
-    "faststair",
-    "cwi",
-    "ga-phl",
-    "where-to-learn",
-    "vaps",
-    "ctbc",
-    "steppingstonelocomotion"
-  ],
+  "featured": [],
   "media": {
     "3d-navigation-with-pct-planner": {
       "from": "https://raw.githubusercontent.com/81578823/3D_navigation_PCTplanner/HEAD/media/mapping"
