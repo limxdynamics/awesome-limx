@@ -495,3 +495,5 @@ gh:QTQT233/Vedio_TRON1
 gh:North-CHI/robot-deploy-snapshot-2026-11-23
 gh:limxdynamics-online-robotics/xbot-limx-dynamics
 gh:limxdynamics-online-robotics/limxdynamics-online-robotics
+gh:MyouKin/bipedal-rl-test
+gh:4workspace/self-balance-robot
