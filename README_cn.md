@@ -25,22 +25,22 @@
 
 | [**TRON1**](robots/TRON1_cn.md) | [**TRON2**](robots/TRON2_cn.md) | [**Oli**](robots/Oli_cn.md) | [**Luna**](robots/Luna_cn.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;条 | 32&nbsp;条 | 26&nbsp;条 | 3&nbsp;条 |
+| 91&nbsp;条 | 34&nbsp;条 | 27&nbsp;条 | 3&nbsp;条 |
 
 </div>
 
 ## 目录
 
 - [动手之前](#动手之前)
-- [运动控制](#运动控制) — 47
+- [运动控制](#运动控制) — 48
   - [地形与感知行走](#地形与感知行走)
   - [强化学习训练与部署](#强化学习训练与部署)
   - [基于模型的控制](#基于模型的控制)
   - [动作跟踪与重定向](#动作跟踪与重定向)
-- [感知与导航](#感知与导航) — 13
+- [感知与导航](#感知与导航) — 14
 - [操作](#操作) — 11
 - [具身智能](#具身智能) — 12
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 24
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 28
   - [训练框架](#训练框架)
   - [仿真与环境](#仿真与环境)
   - [部署与控制](#部署与控制)
@@ -72,7 +72,7 @@
 
 ## 运动控制
 
-_47 个条目，分 4 组：17 篇论文 · 30 个代码_
+_48 个条目，分 4 组：18 篇论文 · 30 个代码_
 
 ### 地形与感知行走
 
@@ -94,6 +94,7 @@ _47 个条目，分 4 组：17 篇论文 · 30 个代码_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-c3-lorm"></a>**C3-LoRM**：用指令条件低秩调制，让轮足机器人用一个策略完成轮滑、步行、跳跃和越障，零样本部署到真机 | `TRON1` | 哈工大（深圳）、中关村学院 | 2026 | 论文 | [论文](https://arxiv.org/abs/2612.11178) |
 | <a id="p-hu-d03-rl-kaggle"></a>**HU_D03 RL on a Free GPU**：上一代 Oli 机型在 mjlab 中的行走与动作跟踪策略，用 Kaggle 免费 GPU 训练 | `Oli`&nbsp;*仿真* | [nht-cyb](https://github.com/nht-cyb) | 2026 | 代码 | [代码](https://github.com/nht-cyb/hu_d03_rl) |
 | <a id="p-osram"></a>**OSRAM**：在线建模闭环系统，在实机上修正 sim2real 后残留的跟踪误差 | `TRON1` | [杜克大学](https://github.com/generalroboticslab) | 2026 | 代码 | [代码](https://github.com/generalroboticslab/OSRAM) |
 | <a id="p-rl-tron1"></a>**TRON1 Teacher-Student RL**：面向点足版本的 Isaac Lab 运动训练框架，采用师生结构 | `TRON1`&nbsp;*仿真* | [Jiakang Ma](https://github.com/Jiakang-Ma) | 2026 | 代码 | [代码](https://github.com/Jiakang-Ma/rl-tron1) |
@@ -143,10 +144,11 @@ _47 个条目，分 4 组：17 篇论文 · 30 个代码_
 
 ## 感知与导航
 
-_13 个条目：2 篇论文 · 11 个代码_
+_14 个条目：2 篇论文 · 12 个代码_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**：ROS Noetic 下的 3D 激光 SLAM、动态行人避障导航和轮足强化学习运控仿真 | `TRON1`&nbsp;*仿真* | [lilivid](https://github.com/lilivid)，重庆大学 | 2026 | 代码 | [代码](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**：在 Isaac Lab 中只用强化学习训练上层导航策略，底层沿用现有步态策略（韩语） | `TRON1`&nbsp;*仿真* | [jongbob1918](https://github.com/jongbob1918) | 2026 | 代码 | [代码](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**：把平地行驶、换层和上下楼梯合成一个任务（韩语） | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | 代码 | [代码](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
 | <a id="p-geometric-candidate-modes"></a>**Geometric Candidate Modes**：从多模态示范中学习导航，仿真训练的策略迁移到 TRON1 | `TRON1` | 俄亥俄州立大学 | 2026 | 论文 | [论文](https://arxiv.org/abs/2610.20241) |
@@ -200,7 +202,7 @@ _12 个条目：2 篇论文 · 10 个代码_
 
 ## 工具、仿真与 SDK
 
-_24 个工具，分 4 组_
+_28 个工具，分 4 组_
 
 ### 训练框架
 
@@ -229,6 +231,10 @@ _24 个工具，分 4 组_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
+| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**：双臂夹爪版的浏览器示教器，支持拖拽末端位姿、调关节和头部、多段预设，已在真机验收 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [代码](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**：ROS 2 数字孪生，通过底层 SDK 读取真机状态，在 RViz2 中同步显示并发布关节、IMU 和 TF | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [代码](https://github.com/t-spilker/limx-oli-digital-twin) |
+| <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**：同一套控制器在 MuJoCo 和轮足真机上运行，用来对比模型控制与强化学习策略 | `TRON1` | [比萨大学 Centro E. Piaggio](https://github.com/CentroEPiaggio) | 2026 | [代码](https://github.com/CentroEPiaggio/tron1_ws) |
+| <a id="p-tron2_monitor"></a>**TRON2 Monitor**：ROS 2 监控诊断框架，包括运动可视化、策略遥测、状态估计和外力监测 | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [代码](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**：封装机器人 WebSocket SDK 的 ROS 2 控制包 | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [代码](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**：机器人头部与腕部相机的标定工具 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**：Qt 与 ROS 结合的控制面板，从笔记本控制轮足实机运动 | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [代码](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
@@ -310,9 +316,9 @@ _15 个条目，分 2 组_
 
 | 机型 | 合计 | 运动控制 | 感知与导航 | 操作 | 具身智能 | 工具 | 教学与竞赛 | 行业应用 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [`TRON1`](robots/TRON1_cn.md) | **88** | 33 | 12 | 6 | 1 | 18 | 10 | 8 |
-| [`TRON2`](robots/TRON2_cn.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
-| [`Oli`](robots/Oli_cn.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
+| [`TRON1`](robots/TRON1_cn.md) | **91** | 34 | 13 | 6 | 1 | 19 | 10 | 8 |
+| [`TRON2`](robots/TRON2_cn.md) | **34** | 1 |  | 3 | 8 | 8 | 8 | 6 |
+| [`Oli`](robots/Oli_cn.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna_cn.md) | **3** | 2 | 1 |  |  |  |  |  |
 
 ## 参与贡献

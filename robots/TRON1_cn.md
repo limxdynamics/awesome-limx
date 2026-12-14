@@ -6,7 +6,7 @@
 
 # TRON1 · Awesome LimX
 
-> 基于 TRON1 的 **88** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 TRON1 的 **91** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -16,11 +16,11 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 
 ## 目录
 
-- [运动控制](#运动控制) — 33
-- [感知与导航](#感知与导航) — 12
+- [运动控制](#运动控制) — 34
+- [感知与导航](#感知与导航) — 13
 - [操作](#操作) — 6
 - [具身智能](#具身智能) — 1
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 18
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 19
 - [教学与竞赛](#教学与竞赛) — 10
 - [行业应用](#行业应用) — 8
 
@@ -45,6 +45,7 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-c3-lorm"></a>**C3-LoRM**：用指令条件低秩调制，让轮足机器人用一个策略完成轮滑、步行、跳跃和越障，零样本部署到真机 | `TRON1` | 哈工大（深圳）、中关村学院 | 2026 | 论文 | [论文](https://arxiv.org/abs/2612.11178) |
 | <a id="p-osram"></a>**OSRAM**：在线建模闭环系统，在实机上修正 sim2real 后残留的跟踪误差 | `TRON1` | [杜克大学](https://github.com/generalroboticslab) | 2026 | 代码 | [代码](https://github.com/generalroboticslab/OSRAM) |
 | <a id="p-rl-tron1"></a>**TRON1 Teacher-Student RL**：面向点足版本的 Isaac Lab 运动训练框架，采用师生结构 | `TRON1`&nbsp;*仿真* | [Jiakang Ma](https://github.com/Jiakang-Ma) | 2026 | 代码 | [代码](https://github.com/Jiakang-Ma/rl-tron1) |
 | <a id="p-tron1-sliding-analysis"></a>**TRON1 打滑分析**：分析轮足策略在哪些地面摩擦下开始侧滑，并在 Isaac 与 MuJoCo 中交叉验证 | `TRON1`&nbsp;*仿真* | [Shukashuki](https://github.com/Shukashuki) | 2026 | 代码 | [代码](https://github.com/Shukashuki/tron1-sliding-analysis) |
@@ -85,6 +86,7 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**：ROS Noetic 下的 3D 激光 SLAM、动态行人避障导航和轮足强化学习运控仿真 | `TRON1`&nbsp;*仿真* | [lilivid](https://github.com/lilivid)，重庆大学 | 2026 | 代码 | [代码](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**：在 Isaac Lab 中只用强化学习训练上层导航策略，底层沿用现有步态策略（韩语） | `TRON1`&nbsp;*仿真* | [jongbob1918](https://github.com/jongbob1918) | 2026 | 代码 | [代码](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**：把平地行驶、换层和上下楼梯合成一个任务（韩语） | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | 代码 | [代码](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
 | <a id="p-geometric-candidate-modes"></a>**Geometric Candidate Modes**：从多模态示范中学习导航，仿真训练的策略迁移到 TRON1 | `TRON1` | 俄亥俄州立大学 | 2026 | 论文 | [论文](https://arxiv.org/abs/2610.20241) |
@@ -141,6 +143,7 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
+| <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**：同一套控制器在 MuJoCo 和轮足真机上运行，用来对比模型控制与强化学习策略 | `TRON1` | [比萨大学 Centro E. Piaggio](https://github.com/CentroEPiaggio) | 2026 | [代码](https://github.com/CentroEPiaggio/tron1_ws) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**：封装机器人 WebSocket SDK 的 ROS 2 控制包 | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [代码](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**：Qt 与 ROS 结合的控制面板，从笔记本控制轮足实机运动 | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [代码](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
 | <a id="p-wf_tron1b_deploy"></a>**Wheel-Foot Depth Policy Deploy**：轮足深度感知与非感知策略的 sim2sim 测试，基于 Docker 和 ROS | `TRON1` | [Leixin Chang](https://github.com/Leixinjonaschang) | 2026 | [代码](https://github.com/Leixinjonaschang/wf_tron1b_deploy) |

@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> **32** projects built on TRON2, from the [Awesome LimX](../README.md) list.
+> **34** projects built on TRON2, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -19,7 +19,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 - [Locomotion & whole-body control](#locomotion--whole-body-control) — 1
 - [Manipulation](#manipulation) — 3
 - [Embodied AI](#embodied-ai) — 8
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 6
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 8
 - [Education & competitions](#education--competitions) — 8
 - [Industry deployments](#industry-deployments) — 6
 
@@ -67,6 +67,8 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**: browser teach pendant for the dual-arm gripper version, with TCP dragging, joint and head control and presets, checked on hardware | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [code](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-tron2_monitor"></a>**TRON2 Monitor**: ROS 2 monitoring and diagnostics with motion visualization, policy telemetry, state estimation and external-force monitoring | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [code](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**: calibration tools for the robot's head and wrist cameras | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-multi-robot-camera-collector"></a>**Multi-Robot Camera Collector**: switches between several robots' cameras and saves frames by task stage for data collection (Chinese) | `TRON1` `TRON2` | [oalaaCN](https://github.com/oalaaCN) | 2026 | [code](https://github.com/oalaaCN/multi_robot_camera_collector) |
 

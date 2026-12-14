@@ -25,22 +25,22 @@
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;projects | 32&nbsp;projects | 26&nbsp;projects | 3&nbsp;projects |
+| 91&nbsp;projects | 34&nbsp;projects | 27&nbsp;projects | 3&nbsp;projects |
 
 </div>
 
 ## Contents
 
 - [Before you start](#before-you-start)
-- [Locomotion & whole-body control](#locomotion--whole-body-control) — 47
+- [Locomotion & whole-body control](#locomotion--whole-body-control) — 48
   - [Terrain & perceptive locomotion](#terrain--perceptive-locomotion)
   - [RL training & sim-to-real](#rl-training--sim-to-real)
   - [Model-based control](#model-based-control)
   - [Motion tracking & retargeting](#motion-tracking--retargeting)
-- [Perception & navigation](#perception--navigation) — 13
+- [Perception & navigation](#perception--navigation) — 14
 - [Manipulation](#manipulation) — 11
 - [Embodied AI](#embodied-ai) — 12
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 24
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 28
   - [Training frameworks](#training-frameworks)
   - [Simulation & environments](#simulation--environments)
   - [Deployment & control](#deployment--control)
@@ -73,7 +73,7 @@ order - these are LimX's official repositories, not community projects.
 
 ## Locomotion & whole-body control
 
-_47 entries in 4 groups: 17 papers · 30 code_
+_48 entries in 4 groups: 18 papers · 30 code_
 
 ### Terrain & perceptive locomotion
 
@@ -95,6 +95,7 @@ _47 entries in 4 groups: 17 papers · 30 code_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-c3-lorm"></a>**C3-LoRM**: one policy for rolling, walking, jumping and rough terrain on a wheel-legged robot, via command-conditioned low-rank modulation, deployed zero-shot on hardware | `TRON1` | HIT Shenzhen, Zhongguancun Academy | 2026 | Paper | [paper](https://arxiv.org/abs/2612.11178) |
 | <a id="p-hu-d03-rl-kaggle"></a>**HU_D03 RL on a Free GPU**: locomotion and motion-tracking policies for the earlier-generation Oli model in mjlab, trained on a free Kaggle GPU | `Oli`&nbsp;*sim* | [nht-cyb](https://github.com/nht-cyb) | 2026 | Code | [code](https://github.com/nht-cyb/hu_d03_rl) |
 | <a id="p-biped-rl-with-pathfinding"></a>**Biped RL with Pathfinding**: Isaac Lab training environment with custom goals and pathfinding toward them | `TRON1`&nbsp;*sim* | [shandilya1998](https://github.com/shandilya1998) | 2026 | Code | [code](https://github.com/singhaman1750/biped-rl-isaaclab-iisc) |
 | <a id="p-osram"></a>**OSRAM**: corrects residual tracking error on hardware online by modeling the closed-loop system | `TRON1` | [Duke University](https://github.com/generalroboticslab) | 2026 | Code | [code](https://github.com/generalroboticslab/OSRAM) |
@@ -144,10 +145,11 @@ _47 entries in 4 groups: 17 papers · 30 code_
 
 ## Perception & navigation
 
-_13 entries: 2 papers · 11 code_
+_14 entries: 2 papers · 12 code_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**: 3D LiDAR SLAM, dynamic pedestrian avoidance and wheel-foot RL locomotion in one ROS Noetic project | `TRON1`&nbsp;*sim* | [lilivid](https://github.com/lilivid), Chongqing University | 2026 | Code | [code](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**: trains only a high-level navigation policy with RL in Isaac Lab, reusing existing gait policies (Korean) | `TRON1`&nbsp;*sim* | [jongbob1918](https://github.com/jongbob1918) | 2026 | Code | [code](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**: flat driving, floor changes and stairs as one mission (Korean) | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | Code | [code](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
 | <a id="p-geometric-candidate-modes"></a>**Geometric Candidate Modes**: learning navigation from multimodal demonstrations, sim-trained policy transferred to TRON1 | `TRON1` | Ohio State University | 2026 | Paper | [paper](https://arxiv.org/abs/2610.20241) |
@@ -201,7 +203,7 @@ _12 entries: 2 papers · 10 code_
 
 ## Tools, simulation & SDK
 
-_24 tools in 4 groups_
+_28 tools in 4 groups_
 
 ### Training frameworks
 
@@ -230,6 +232,10 @@ _24 tools in 4 groups_
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**: browser teach pendant for the dual-arm gripper version, with TCP dragging, joint and head control and presets, checked on hardware | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [code](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**: ROS 2 node that mirrors the real robot in RViz2 and publishes joint states, IMU and TF from the low-level SDK | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [code](https://github.com/t-spilker/limx-oli-digital-twin) |
+| <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**: runs the same controllers in MuJoCo and on the wheel-foot robot to compare model-based control with RL policies | `TRON1` | [Centro E. Piaggio, University of Pisa](https://github.com/CentroEPiaggio) | 2026 | [code](https://github.com/CentroEPiaggio/tron1_ws) |
+| <a id="p-tron2_monitor"></a>**TRON2 Monitor**: ROS 2 monitoring and diagnostics with motion visualization, policy telemetry, state estimation and external-force monitoring | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [code](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**: ROS 2 control package that wraps the robot's WebSocket SDK | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [code](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**: calibration tools for the robot's head and wrist cameras | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**: Qt and ROS control panel that drives a real wheel-foot robot from a laptop | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [code](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
@@ -311,9 +317,9 @@ Entries per robot and section:
 
 | Robot | Total | Locomotion | Perception | Manipulation | Embodied AI | Tools | Education | Industry |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [`TRON1`](robots/TRON1.md) | **88** | 33 | 12 | 6 | 1 | 18 | 10 | 8 |
-| [`TRON2`](robots/TRON2.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
-| [`Oli`](robots/Oli.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
+| [`TRON1`](robots/TRON1.md) | **91** | 34 | 13 | 6 | 1 | 19 | 10 | 8 |
+| [`TRON2`](robots/TRON2.md) | **34** | 1 |  | 3 | 8 | 8 | 8 | 6 |
+| [`Oli`](robots/Oli.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna.md) | **3** | 2 | 1 |  |  |  |  |  |
 
 ## Contributing

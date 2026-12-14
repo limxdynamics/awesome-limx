@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> TRON2 を使った **32** プロジェクト（[Awesome LimX](../README_ja.md) より）。
+> TRON2 を使った **34** プロジェクト（[Awesome LimX](../README_ja.md) より）。
 >
 > 公開情報を出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証や商業上の関係の表明ではありません。第三者のプロジェクトには各自のライセンスが適用され、権利は各権利者に帰属します。訂正や取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) まで。
 
@@ -19,7 +19,7 @@ TRON2 公式リポジトリ：[tron2-robot-description](https://github.com/limxd
 - [移動と全身制御](#移動と全身制御) — 1
 - [マニピュレーション](#マニピュレーション) — 3
 - [エンボディドAI](#エンボディドai) — 8
-- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 6
+- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 8
 - [教育と競技会](#教育と競技会) — 8
 - [産業応用](#産業応用) — 6
 
@@ -67,6 +67,8 @@ TRON2 公式リポジトリ：[tron2-robot-description](https://github.com/limxd
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
+| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**：双腕グリッパー版のブラウザ用ティーチングペンダント。TCP のドラッグ、関節・頭部の操作、プリセットに対応し、実機で検証済み | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [コード](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-tron2_monitor"></a>**TRON2 Monitor**：動作の可視化、方策テレメトリ、状態推定、外力監視を備えた ROS 2 監視・診断フレームワーク | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [コード](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**：頭部と手首カメラのキャリブレーションツール | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-multi-robot-camera-collector"></a>**Multi-Robot Camera Collector**：複数ロボットのカメラを切り替え、タスク段階ごとに画像を保存してデータ収集（中国語） | `TRON1` `TRON2` | [oalaaCN](https://github.com/oalaaCN) | 2026 | [コード](https://github.com/oalaaCN/multi_robot_camera_collector) |
 

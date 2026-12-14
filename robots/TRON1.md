@@ -6,7 +6,7 @@
 
 # TRON1 · Awesome LimX
 
-> **88** projects built on TRON1, from the [Awesome LimX](../README.md) list.
+> **91** projects built on TRON1, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -16,11 +16,11 @@ Official TRON1 repositories: [tron1-robot-description](https://github.com/limxdy
 
 ## Contents
 
-- [Locomotion & whole-body control](#locomotion--whole-body-control) — 33
-- [Perception & navigation](#perception--navigation) — 12
+- [Locomotion & whole-body control](#locomotion--whole-body-control) — 34
+- [Perception & navigation](#perception--navigation) — 13
 - [Manipulation](#manipulation) — 6
 - [Embodied AI](#embodied-ai) — 1
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 18
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 19
 - [Education & competitions](#education--competitions) — 10
 - [Industry deployments](#industry-deployments) — 8
 
@@ -45,6 +45,7 @@ Official TRON1 repositories: [tron1-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-c3-lorm"></a>**C3-LoRM**: one policy for rolling, walking, jumping and rough terrain on a wheel-legged robot, via command-conditioned low-rank modulation, deployed zero-shot on hardware | `TRON1` | HIT Shenzhen, Zhongguancun Academy | 2026 | Paper | [paper](https://arxiv.org/abs/2612.11178) |
 | <a id="p-biped-rl-with-pathfinding"></a>**Biped RL with Pathfinding**: Isaac Lab training environment with custom goals and pathfinding toward them | `TRON1`&nbsp;*sim* | [shandilya1998](https://github.com/shandilya1998) | 2026 | Code | [code](https://github.com/singhaman1750/biped-rl-isaaclab-iisc) |
 | <a id="p-osram"></a>**OSRAM**: corrects residual tracking error on hardware online by modeling the closed-loop system | `TRON1` | [Duke University](https://github.com/generalroboticslab) | 2026 | Code | [code](https://github.com/generalroboticslab/OSRAM) |
 | <a id="p-rl-tron1"></a>**TRON1 Teacher-Student RL**: Isaac Lab locomotion training for the point-foot version, with a teacher-student setup | `TRON1`&nbsp;*sim* | [Jiakang Ma](https://github.com/Jiakang-Ma) | 2026 | Code | [code](https://github.com/Jiakang-Ma/rl-tron1) |
@@ -85,6 +86,7 @@ Official TRON1 repositories: [tron1-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**: 3D LiDAR SLAM, dynamic pedestrian avoidance and wheel-foot RL locomotion in one ROS Noetic project | `TRON1`&nbsp;*sim* | [lilivid](https://github.com/lilivid), Chongqing University | 2026 | Code | [code](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**: trains only a high-level navigation policy with RL in Isaac Lab, reusing existing gait policies (Korean) | `TRON1`&nbsp;*sim* | [jongbob1918](https://github.com/jongbob1918) | 2026 | Code | [code](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**: flat driving, floor changes and stairs as one mission (Korean) | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | Code | [code](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
 | <a id="p-geometric-candidate-modes"></a>**Geometric Candidate Modes**: learning navigation from multimodal demonstrations, sim-trained policy transferred to TRON1 | `TRON1` | Ohio State University | 2026 | Paper | [paper](https://arxiv.org/abs/2610.20241) |
@@ -141,6 +143,7 @@ Official TRON1 repositories: [tron1-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**: runs the same controllers in MuJoCo and on the wheel-foot robot to compare model-based control with RL policies | `TRON1` | [Centro E. Piaggio, University of Pisa](https://github.com/CentroEPiaggio) | 2026 | [code](https://github.com/CentroEPiaggio/tron1_ws) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**: ROS 2 control package that wraps the robot's WebSocket SDK | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [code](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**: Qt and ROS control panel that drives a real wheel-foot robot from a laptop | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [code](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
 | <a id="p-wf_tron1b_deploy"></a>**Wheel-Foot Depth Policy Deploy**: sim-to-sim tests for depth-perceptive and blind wheel-foot policies, with Docker and ROS | `TRON1` | [Leixin Chang](https://github.com/Leixinjonaschang) | 2026 | [code](https://github.com/Leixinjonaschang/wf_tron1b_deploy) |

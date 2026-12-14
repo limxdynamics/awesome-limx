@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> 基于 Oli 的 **26** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 Oli 的 **27** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -19,7 +19,7 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 - [运动控制](#运动控制) — 14
 - [操作](#操作) — 3
 - [具身智能](#具身智能) — 3
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 3
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 4
 - [教学与竞赛](#教学与竞赛) — 2
 - [行业应用](#行业应用) — 1
 
@@ -90,6 +90,12 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
 | <a id="p-limx-robotics-mcp"></a>**LimX Robotics MCP Server**：MCP 服务器，让 AI 智能体加载 MuJoCo 模型、控制关节并运行策略 | `TRON1` `Oli` | [sandraschi](https://github.com/sandraschi) | 2026 | [代码](https://github.com/sandraschi/limx-robotics-mcp) |
+
+### 部署与控制
+
+| 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
+|---|---|---|---|---|
+| <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**：ROS 2 数字孪生，通过底层 SDK 读取真机状态，在 RViz2 中同步显示并发布关节、IMU 和 TF | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [代码](https://github.com/t-spilker/limx-oli-digital-twin) |
 
 ### 模型与动作数据
 

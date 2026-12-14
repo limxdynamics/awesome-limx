@@ -25,22 +25,22 @@
 
 | [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;件 | 32&nbsp;件 | 26&nbsp;件 | 3&nbsp;件 |
+| 91&nbsp;件 | 34&nbsp;件 | 27&nbsp;件 | 3&nbsp;件 |
 
 </div>
 
 ## 目次
 
 - [はじめる前に](#はじめる前に)
-- [移動と全身制御](#移動と全身制御) — 47
+- [移動と全身制御](#移動と全身制御) — 48
   - [地形と知覚ロコモーション](#地形と知覚ロコモーション)
   - [強化学習の訓練と実機転移](#強化学習の訓練と実機転移)
   - [モデルベース制御](#モデルベース制御)
   - [モーショントラッキングとリターゲティング](#モーショントラッキングとリターゲティング)
-- [知覚とナビゲーション](#知覚とナビゲーション) — 13
+- [知覚とナビゲーション](#知覚とナビゲーション) — 14
 - [マニピュレーション](#マニピュレーション) — 11
 - [エンボディドAI](#エンボディドai) — 12
-- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 24
+- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 28
   - [学習フレームワーク](#学習フレームワーク)
   - [シミュレーションと環境](#シミュレーションと環境)
   - [デプロイと制御](#デプロイと制御)
@@ -72,7 +72,7 @@
 
 ## 移動と全身制御
 
-_47 件（4 グループ）：論文 17 · コード 30_
+_48 件（4 グループ）：論文 18 · コード 30_
 
 ### 地形と知覚ロコモーション
 
@@ -94,6 +94,7 @@ _47 件（4 グループ）：論文 17 · コード 30_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-c3-lorm"></a>**C3-LoRM**：指令条件付き低ランク変調により、ホイール脚ロボットの走行・歩行・跳躍・不整地を一つの方策で実現、実機へゼロショット展開 | `TRON1` | HIT Shenzhen, Zhongguancun Academy | 2026 | 論文 | [論文](https://arxiv.org/abs/2612.11178) |
 | <a id="p-hu-d03-rl-kaggle"></a>**HU_D03 RL on a Free GPU**：前世代 Oli モデル向けの歩行とモーショントラッキングのポリシー、Kaggle の無料 GPU を使い mjlab で学習 | `Oli`&nbsp;*sim* | [nht-cyb](https://github.com/nht-cyb) | 2026 | コード | [コード](https://github.com/nht-cyb/hu_d03_rl) |
 | <a id="p-biped-rl-with-pathfinding"></a>**Biped RL with Pathfinding**：独自のゴールとそこへの経路探索を備えた Isaac Lab 学習環境 | `TRON1`&nbsp;*sim* | [shandilya1998](https://github.com/shandilya1998) | 2026 | コード | [コード](https://github.com/singhaman1750/biped-rl-isaaclab-iisc) |
 | <a id="p-osram"></a>**OSRAM**：閉ループ系をオンラインでモデル化し、実機に残る追従誤差を補正 | `TRON1` | [Duke University](https://github.com/generalroboticslab) | 2026 | コード | [コード](https://github.com/generalroboticslab/OSRAM) |
@@ -143,10 +144,11 @@ _47 件（4 グループ）：論文 17 · コード 30_
 
 ## 知覚とナビゲーション
 
-_13 件：論文 2 · コード 11_
+_14 件：論文 2 · コード 12_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**：ROS Noetic での 3D LiDAR SLAM、動的な歩行者回避ナビゲーション、ホイールフット強化学習ロコモーションのシミュレーション | `TRON1`&nbsp;*sim* | [lilivid](https://github.com/lilivid), Chongqing University | 2026 | コード | [コード](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**：Isaac Lab で上位のナビゲーションポリシーだけを RL で学習し、既存の歩容ポリシーを再利用（韓国語） | `TRON1`&nbsp;*sim* | [jongbob1918](https://github.com/jongbob1918) | 2026 | コード | [コード](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**：平地走行、フロア切り替え、階段走行を一つのミッションに統合（韓国語） | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | コード | [コード](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
 | <a id="p-geometric-candidate-modes"></a>**Geometric Candidate Modes**：マルチモーダルなデモからナビゲーションを学習、シミュレーションで学習したポリシーを TRON1 に転移 | `TRON1` | オハイオ州立大学 | 2026 | 論文 | [論文](https://arxiv.org/abs/2610.20241) |
@@ -229,6 +231,10 @@ _ツール 24 件（4 グループ）_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
+| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**：双腕グリッパー版のブラウザ用ティーチングペンダント。TCP のドラッグ、関節・頭部の操作、プリセットに対応し、実機で検証済み | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [コード](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**：低レベル SDK から実機の状態を読み取り、RViz2 に表示して関節状態・IMU・TF を配信する ROS 2 デジタルツイン | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [コード](https://github.com/t-spilker/limx-oli-digital-twin) |
+| <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**：同じ制御器を MuJoCo とホイールフット実機で動かし、モデルベース制御と強化学習方策を比較 | `TRON1` | [Centro E. Piaggio, University of Pisa](https://github.com/CentroEPiaggio) | 2026 | [コード](https://github.com/CentroEPiaggio/tron1_ws) |
+| <a id="p-tron2_monitor"></a>**TRON2 Monitor**：動作の可視化、方策テレメトリ、状態推定、外力監視を備えた ROS 2 監視・診断フレームワーク | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [コード](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**：ロボットの WebSocket SDK をラップした ROS 2 制御パッケージ | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [コード](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**：頭部と手首カメラのキャリブレーションツール | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**：Qt と ROS を組み合わせた操作パネルで、ノート PC からホイールフット実機を動かす | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [コード](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
@@ -310,9 +316,9 @@ LimX のロボットが関わる企業のオープンソースと公開された
 
 | 機種 | 合計 | 移動 | 知覚 | マニピュレーション | エンボディドAI | ツール | 教育 | 産業 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [`TRON1`](robots/TRON1_ja.md) | **88** | 33 | 12 | 6 | 1 | 18 | 10 | 8 |
-| [`TRON2`](robots/TRON2_ja.md) | **32** | 1 |  | 3 | 8 | 6 | 8 | 6 |
-| [`Oli`](robots/Oli_ja.md) | **26** | 14 |  | 3 | 3 | 3 | 2 | 1 |
+| [`TRON1`](robots/TRON1_ja.md) | **91** | 34 | 13 | 6 | 1 | 19 | 10 | 8 |
+| [`TRON2`](robots/TRON2_ja.md) | **34** | 1 |  | 3 | 8 | 8 | 8 | 6 |
+| [`Oli`](robots/Oli_ja.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna_ja.md) | **3** | 2 | 1 |  |  |  |  |  |
 
 ## コントリビュート

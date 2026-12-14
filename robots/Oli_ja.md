@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> Oli を使った **26** プロジェクト（[Awesome LimX](../README_ja.md) より）。
+> Oli を使った **27** プロジェクト（[Awesome LimX](../README_ja.md) より）。
 >
 > 公開情報を出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証や商業上の関係の表明ではありません。第三者のプロジェクトには各自のライセンスが適用され、権利は各権利者に帰属します。訂正や取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) まで。
 
@@ -19,7 +19,7 @@ Oli 公式リポジトリ：[humanoid-description](https://github.com/limxdynami
 - [移動と全身制御](#移動と全身制御) — 14
 - [マニピュレーション](#マニピュレーション) — 3
 - [エンボディドAI](#エンボディドai) — 3
-- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 3
+- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 4
 - [教育と競技会](#教育と競技会) — 2
 - [産業応用](#産業応用) — 1
 
@@ -90,6 +90,12 @@ Oli 公式リポジトリ：[humanoid-description](https://github.com/limxdynami
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
 | <a id="p-limx-robotics-mcp"></a>**LimX Robotics MCP Server**：AI エージェントが MuJoCo モデルの読み込み、関節制御、ポリシー実行を行える MCP サーバー | `TRON1` `Oli` | [sandraschi](https://github.com/sandraschi) | 2026 | [コード](https://github.com/sandraschi/limx-robotics-mcp) |
+
+### デプロイと制御
+
+| プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
+|---|---|---|---|---|
+| <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**：低レベル SDK から実機の状態を読み取り、RViz2 に表示して関節状態・IMU・TF を配信する ROS 2 デジタルツイン | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [コード](https://github.com/t-spilker/limx-oli-digital-twin) |
 
 ### モデルとモーションデータ
 

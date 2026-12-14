@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> **26** projects built on Oli, from the [Awesome LimX](../README.md) list.
+> **27** projects built on Oli, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -19,7 +19,7 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 - [Locomotion & whole-body control](#locomotion--whole-body-control) — 14
 - [Manipulation](#manipulation) — 3
 - [Embodied AI](#embodied-ai) — 3
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 3
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 4
 - [Education & competitions](#education--competitions) — 2
 - [Industry deployments](#industry-deployments) — 1
 
@@ -90,6 +90,12 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
 | <a id="p-limx-robotics-mcp"></a>**LimX Robotics MCP Server**: MCP server that lets AI agents load MuJoCo models, control joints and run policies | `TRON1` `Oli` | [sandraschi](https://github.com/sandraschi) | 2026 | [code](https://github.com/sandraschi/limx-robotics-mcp) |
+
+### Deployment & control
+
+| Project | Robot | Author / Org | Year | Links |
+|---|---|---|---|---|
+| <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**: ROS 2 node that mirrors the real robot in RViz2 and publishes joint states, IMU and TF from the low-level SDK | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [code](https://github.com/t-spilker/limx-oli-digital-twin) |
 
 ### Models & motion data
 

@@ -12,6 +12,7 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/ctbc.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/ga-phl.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/lipm-guided-rl.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/c3-lorm.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/hu-d03-rl-kaggle.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/biped-rl-with-pathfinding.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/osram.html</loc></url>
@@ -48,6 +49,7 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/timo.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/hu-d03-rl-mjlab.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/multi-embodiment-retargeting.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-ros-noetic-nav-locomotion-sim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1_navrl.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-multi-floor-navigation.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/geometric-candidate-modes.html</loc></url>
@@ -97,6 +99,10 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron_docker_sim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/gewu-unity-rl-playground.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/arc-bridge.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-pose-studio.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/limx-oli-digital-twin.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1_ws.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2_monitor.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1_ctrl_ros2.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2_camera_calibration.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1_wheel_gui.html</loc></url>
