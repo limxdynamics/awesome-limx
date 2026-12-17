@@ -18,7 +18,7 @@ Official Luna repositories: [luna-description](https://github.com/limxdynamics/l
 
 - [Locomotion & whole-body control](#locomotion--whole-body-control) — 2
 
-<sub>**Code** something to run · **Tutorial** something to follow · **Paper** something to read · **News** a media report or announcement · *sim* shown only in simulation, everything else ran on a real robot</sub>
+<sub>**Code** something to run · **Tutorial** something to follow · **Paper** something to read · **News** a media report or announcement · *sim* shown only in simulation, everything else ran on a real robot · **multi-robot** a general project: LimX robots are one of several it supports</sub>
 
 ## Locomotion & whole-body control
 

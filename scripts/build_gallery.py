@@ -138,6 +138,7 @@ def parse(path):
             "desc": inline(desc),
             "robots": [r for r in re.findall(r"`([^`]+)`", robot)],
             "sim": bool(re.search(r"\*[^*`]+\*", robot)),
+            "multi": "<sub>" in robot,
             "simLabel": (re.search(r"\*([^*`]+)\*", robot) or [None, ""])[1],
             "author": inline(author),
             "year": int(year) if year.isdigit() else 0,
@@ -160,7 +161,7 @@ def build():
     for eid, e in base.items():
         item = {
             "id": eid, "robots": e["robots"], "sim": e["sim"], "year": e["year"],
-            "multi": eid in set(cfg.get("multi", [])),
+            "multi": e["multi"],
             "section": e["section"], "urls": [l["url"] for l in e["links"]],
             "t": {},
         }
