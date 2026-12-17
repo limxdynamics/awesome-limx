@@ -497,3 +497,7 @@ gh:limxdynamics-online-robotics/xbot-limx-dynamics
 gh:limxdynamics-online-robotics/limxdynamics-online-robotics
 gh:MyouKin/bipedal-rl-test
 gh:4workspace/self-balance-robot
+gh:wlxing1901/eroam
+arxiv:2411.11004
+gh:vigorlee/wave-go
+arxiv:2609.18193

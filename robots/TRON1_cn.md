@@ -6,7 +6,7 @@
 
 # TRON1 · Awesome LimX
 
-> 基于 TRON1 的 **91** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 TRON1 的 **88** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -17,11 +17,11 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 ## 目录
 
 - [运动控制](#运动控制) — 34
-- [感知与导航](#感知与导航) — 13
+- [感知与导航](#感知与导航) — 12
 - [操作](#操作) — 6
 - [具身智能](#具身智能) — 1
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 19
-- [教学与竞赛](#教学与竞赛) — 10
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 18
+- [教学与竞赛](#教学与竞赛) — 9
 - [行业应用](#行业应用) — 8
 
 <sub>**代码** 可以直接跑 · **教程** 可以跟着学 · **论文** 可以阅读 · **报道** 媒体报道或公告 · *仿真* 只在仿真中展示过，其余都在实机上运行过</sub>
@@ -98,7 +98,6 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 | <a id="p-neupan-on-tron1"></a>**TRON1 上的 NeuPAN**：ROS 导航：A* 全局规划，NeuPAN 端到端局部避障 | `TRON1` | [WikHClean](https://github.com/WikHClean) | 2025 | 代码 | [代码](https://github.com/WikHClean/-ROS1-NeuPAN-TRON1-) |
 | <a id="p-3d-navigation-with-pct-planner"></a>**PCT 规划器 3D 导航**：用 Mid360 激光雷达和 PCT 规划器在室内和楼梯上做三维导航，实机验证 | `TRON1` | [81578823](https://github.com/81578823) | 2025 | 代码 | [代码](https://github.com/81578823/3D_navigation_PCTplanner) |
 | <a id="p-terrain-aware-lio-legged-wheel"></a>**Terrain-Aware LiDAR-Inertial Odometry**：面向轮足机器人的地形感知激光惯性里程计，在轮足 TRON1 上做室外实验 | `TRON1` | 上海交通大学 | 2025 | 论文 | [论文](https://arxiv.org/abs/2509.26222) |
-| <a id="p-eroam"></a>**EROAM**：事件相机旋转里程计，数据集含在 TRON1 上采集的序列 | `TRON1` | [wlxing1901](https://github.com/wlxing1901) | 2024 | 代码 | [主页](https://wlxing1901.github.io/eroam/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2411.11004)&nbsp;·&nbsp;[代码](https://github.com/wlxing1901/eroam)&nbsp;·&nbsp;[视频](https://youtu.be/8tF6b2VuvSM) |
 
 ## 操作
 
@@ -123,7 +122,6 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
-| <a id="p-tron1-isaac-lab-tasks"></a>**TRON1 Isaac Lab 任务集**：三种足型的 Isaac Lab 任务，含跳跃 | `TRON1` | [HughWang-wzy](https://github.com/HughWang-wzy) | 2026 | [代码](https://github.com/HughWang-wzy/tron1-rl-isaaclab) |
 | <a id="p-tron1-rl-mjlab"></a>**TRON1 RL on mjlab**：在 mjlab 上训练轮足运动策略并导出 ONNX | `TRON1` | [Xinchen Yao](https://github.com/hoscy) | 2025 | [代码](https://github.com/hoscy/tron1-rl-mjlab) |
 | <a id="p-leggedgym-ex"></a>**LeggedGym-Ex**：支持 Genesis、Isaac Gym、Isaac Sim 的 legged_gym | `TRON1` | [Yasen Jia](https://github.com/lupinjia) | 2024 | [代码](https://github.com/lupinjia/LeggedGym-Ex) |
 | <a id="p-bipedal_locomotion_isaaclab"></a>**Bipedal Locomotion on Isaac Lab**：在 Isaac Lab 中训练平地、崎岖和楼梯地形行走，并部署到实机 | `TRON1` | [Andy-xiong6（南方科大）](https://github.com/Andy-xiong6) | 2024 | [代码](https://github.com/Andy-xiong6/bipedal_locomotion_isaaclab) |
@@ -163,7 +161,6 @@ TRON1 官方仓库：[tron1-robot-description](https://github.com/limxdynamics/t
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
 | <a id="p-atec-2026-simulation-challenge"></a>**ATEC 2026 仿真挑战赛**：ATEC 2026 机器人仿真挑战赛官方入门代码，各机型分设赛道 | `TRON1` `TRON2`&nbsp;*仿真* | [ATEC](https://github.com/atecup) | 2026 | 代码 | [代码](https://github.com/atecup/ATEC2026_Simulation_Challenge) |
-| <a id="p-study_tron1"></a>**TRON1 Study Notes**：在不装机器人 SDK 的情况下用 Isaac Lab 训练的环境搭建笔记与学习日志 | `TRON1`&nbsp;*仿真* | [beamkeerati](https://github.com/beamkeerati) | 2026 | 代码 | [代码](https://github.com/beamkeerati/study_tron1) |
 | <a id="p-openarm-mobile-manipulation-lab"></a>**OpenArm 移动操作实训**：两天的 MuJoCo 与 ROS 2 课程：把 OpenArm 装在双足或轮式底盘上，按自然语言任务执行（韩语） | `TRON1`&nbsp;*仿真* | [aha645](https://github.com/aha645) | 2026 | 代码 | [代码](https://github.com/aha645/openarms_llm_ex) |
 | <a id="p-limx-tron1-learning"></a>**LimX Tron1 Learning**：交互式教程，一步步讲解 Isaac Lab 训练流程 | `TRON1`&nbsp;*仿真* | [jessiezhg](https://huggingface.co/jessiezhg) | 2026 | 教程 | [教程](https://huggingface.co/spaces/jessiezhg/LimX-Tron1-Learning) |
 | <a id="p-zetin-robocup-2026"></a>**Zetin RoboCup 2026**：在 Isaac Lab 中训练双足 TRON1 足球机器人的行走、追球和射门（韩语） | `TRON1`&nbsp;*仿真* | [tae2yi](https://github.com/tae2yi) | 2026 | 代码 | [代码](https://github.com/tae2yi/Zetin_Robocup2026) |

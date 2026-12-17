@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) |
 |:---:|:---:|:---:|:---:|
-| 91&nbsp;projects | 34&nbsp;projects | 27&nbsp;projects | 3&nbsp;projects |
+| 88&nbsp;projects | 33&nbsp;projects | 27&nbsp;projects | 2&nbsp;projects |
 
 </div>
 
@@ -37,15 +37,15 @@
   - [RL training & sim-to-real](#rl-training--sim-to-real)
   - [Model-based control](#model-based-control)
   - [Motion tracking & retargeting](#motion-tracking--retargeting)
-- [Perception & navigation](#perception--navigation) — 14
+- [Perception & navigation](#perception--navigation) — 12
 - [Manipulation](#manipulation) — 11
-- [Embodied AI](#embodied-ai) — 12
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 28
+- [Embodied AI](#embodied-ai) — 11
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 27
   - [Training frameworks](#training-frameworks)
   - [Simulation & environments](#simulation--environments)
   - [Deployment & control](#deployment--control)
   - [Models & motion data](#models--motion-data)
-- [Education & competitions](#education--competitions) — 18
+- [Education & competitions](#education--competitions) — 17
 - [Industry deployments](#industry-deployments) — 15
   - [Open source from companies](#open-source-from-companies)
   - [Awards & recognition](#awards--recognition)
@@ -145,7 +145,7 @@ _48 entries in 4 groups: 18 papers · 30 code_
 
 ## Perception & navigation
 
-_14 entries: 2 papers · 12 code_
+_12 entries: 2 papers · 10 code_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
@@ -157,12 +157,10 @@ _14 entries: 2 papers · 12 code_
 | <a id="p-lightnav-0"></a>**LightNav-0**: VLM navigation stack with MPC tracking and a web panel, adapters for Go2 and TRON1 | `TRON1` | [Light Origins](https://github.com/lightorigins) | 2026 | Code | [paper](https://arxiv.org/abs/2608.30935)&nbsp;·&nbsp;[code](https://github.com/lightorigins/LightNav-0)&nbsp;·&nbsp;[model](https://huggingface.co/LightOriginsHQ/LightNav-0) |
 | <a id="p-gps-tron1"></a>**GPS-TRON1**: outdoor waypoint navigation with GNSS and FAST-LIO localization, plus local collision safety | `TRON1` | [potatoHu-a](https://github.com/potatoHu-a) | 2026 | Code | [code](https://github.com/potatoHu-a/GPS-TRON1) |
 | <a id="p-wf_tron1a-lidar-navigation"></a>**Wheel-Foot TRON1 LiDAR Odometry**: adds 2D LiDAR odometry (RF2O) to correct wheel odometry when a wheel slips or sticks | `TRON1` | [F-Morry](https://github.com/F-Morry) | 2026 | Code | [code](https://github.com/F-Morry/limx_ws) |
-| <a id="p-wave-go"></a>**WAVE-Go**: world-model action adaptation for long-range navigation, real Go2-W plus a Luna rollout in MuJoCo | `Luna`&nbsp;*sim* | BIT, HKU, GAC R&D, LimX et al. | 2026 | Code | [paper](https://arxiv.org/abs/2609.18193)&nbsp;·&nbsp;[code](https://github.com/vigorlee/wave-go) |
 | <a id="p-tron-1-struzzo"></a>**TRON-1 Struzzo**: Gazebo and ROS 2 setup for autonomous navigation with an onboard Jetson | `TRON1` | [enfff](https://github.com/enfff) | 2025 | Code | [code](https://github.com/enfff/tron1-gazebo-ros2) |
 | <a id="p-neupan-on-tron1"></a>**NeuPAN on TRON1**: ROS navigation with A* global planning and NeuPAN end-to-end local obstacle avoidance | `TRON1` | [WikHClean](https://github.com/WikHClean) | 2025 | Code | [code](https://github.com/WikHClean/-ROS1-NeuPAN-TRON1-) |
 | <a id="p-3d-navigation-with-pct-planner"></a>**3D Navigation with PCT Planner**: PCT planner 3D navigation through rooms and up stairs with a Mid360 LiDAR, on the real robot | `TRON1` | [81578823](https://github.com/81578823) | 2025 | Code | [code](https://github.com/81578823/3D_navigation_PCTplanner) |
 | <a id="p-terrain-aware-lio-legged-wheel"></a>**Terrain-Aware LiDAR-Inertial Odometry**: LiDAR-inertial odometry with terrain modeling for legged-wheel robots, tested outdoors on wheel-foot TRON1 | `TRON1` | Shanghai Jiao Tong University | 2025 | Paper | [paper](https://arxiv.org/abs/2509.26222) |
-| <a id="p-eroam"></a>**EROAM**: event-camera rotational odometry, with sequences recorded on TRON1 | `TRON1` | [wlxing1901](https://github.com/wlxing1901) | 2024 | Code | [project](https://wlxing1901.github.io/eroam/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2411.11004)&nbsp;·&nbsp;[code](https://github.com/wlxing1901/eroam)&nbsp;·&nbsp;[video](https://youtu.be/8tF6b2VuvSM) |
 
 ## Manipulation
 
@@ -184,7 +182,7 @@ _11 entries: 5 papers · 6 code_
 
 ## Embodied AI
 
-_12 entries: 2 papers · 10 code_
+_11 entries: 2 papers · 9 code_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
@@ -192,7 +190,6 @@ _12 entries: 2 papers · 10 code_
 | <a id="p-tron1-hermes-agent"></a>**Tron 1 Hermes Agent**: self-improving local AI agent that drives the robot in MuJoCo on a Mac | `TRON1`&nbsp;*sim* | [justinsuo](https://github.com/justinsuo) | 2026 | Code | [code](https://github.com/justinsuo/tron1-hermes-agent) |
 | <a id="p-agentic-locomanip"></a>**Agentic Loco-Manipulation**: a local vision-language model plans navigation and pick-and-place by calling robot tools, with the official WF_TRON2A policy on the legs; runs in a free Kaggle notebook | `TRON2`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | Code | [code](https://github.com/supat-roong/agentic-locomanip)&nbsp;·&nbsp;[notebook](https://www.kaggle.com/code/supatroongpraiwan/agentic-loco-manipulation-with-a-local-vlm) |
 | <a id="p-cap-x-tron2"></a>**CaP-X-Tron2**: code-as-policy for the DACH_TRON2A gripper, where an LLM writes Python for cube lift and pick-and-place, with a web evaluation UI | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | Code | [code](https://github.com/zengxiong111/CaP-X-Tron2) |
-| <a id="p-fluxvla-on-tron2"></a>**FluxVLA on TRON2**: train and deploy the FluxVLA vision-language-action model on your own robot | `TRON2` | [emoPointer](https://github.com/emoPointer) | 2026 | Code | [code](https://github.com/emoPointer/FluxVLA) |
 | <a id="p-oli-voice-interaction"></a>**Oli Voice Interaction**: ROS 2 voice system with offline and online speech recognition, LLM dialogue and action commands | `Oli` | [zhilin2025](https://github.com/zhilin2025) | 2026 | Code | [code](https://github.com/zhilin2025/oli_audio) |
 | <a id="p-hwam"></a>**HWAM**: humanoid world action model that generates future states and actions jointly | `Oli` | LimX | 2026 | Paper | [project](https://hwam.vercel.app/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2610.12026) |
 | <a id="p-acg-wam"></a>**ACG-WAM**: world-action model predicting action-conditioned geometric latents, tested with dexterous hands | `TRON2` | BIT, LimX | 2026 | Code | [project](https://RoboOpus.github.io/ACG-WAM)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2610.06965)&nbsp;·&nbsp;[code](https://github.com/RoboOpus/ACG-WAM) |
@@ -203,14 +200,13 @@ _12 entries: 2 papers · 10 code_
 
 ## Tools, simulation & SDK
 
-_28 tools in 4 groups_
+_27 tools in 4 groups_
 
 ### Training frameworks
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
 | <a id="p-eden"></a>**Eden**: agent-native robot learning framework with Oli training tasks, a locomotion policy, retargeting and real-robot deployment through the LimX SDK | `Oli` | [embodied-ai-nexus](https://github.com/embodied-ai-nexus) | 2026 | [code](https://github.com/embodied-ai-nexus/Eden)&nbsp;·&nbsp;[dataset](https://huggingface.co/datasets/Kashu7100/eden_assets/tree/main/humanoids/limx_oli) |
-| <a id="p-tron1-isaac-lab-tasks"></a>**TRON1 Isaac Lab Tasks**: Isaac Lab tasks for all three feet, incl. jumping | `TRON1` | [HughWang-wzy](https://github.com/HughWang-wzy) | 2026 | [code](https://github.com/HughWang-wzy/tron1-rl-isaaclab) |
 | <a id="p-tron1-rl-mjlab"></a>**TRON1 RL on mjlab**: wheel-foot locomotion training and ONNX export on mjlab | `TRON1` | [Xinchen Yao](https://github.com/hoscy) | 2025 | [code](https://github.com/hoscy/tron1-rl-mjlab) |
 | <a id="p-leggedgym-ex"></a>**LeggedGym-Ex**: legged_gym on Genesis, Isaac Gym and Isaac Sim | `TRON1` | [Yasen Jia](https://github.com/lupinjia) | 2024 | [code](https://github.com/lupinjia/LeggedGym-Ex) |
 | <a id="p-bipedal_locomotion_isaaclab"></a>**Bipedal Locomotion on Isaac Lab**: Isaac Lab training on flat, rough and stair terrain, with sim-to-real | `TRON1` | [Andy-xiong6 (SUSTech)](https://github.com/Andy-xiong6) | 2024 | [code](https://github.com/Andy-xiong6/bipedal_locomotion_isaaclab) |
@@ -255,14 +251,13 @@ _28 tools in 4 groups_
 
 ## Education & competitions
 
-_18 entries: 2 papers · 15 code · 1 tutorial_
+_17 entries: 2 papers · 14 code · 1 tutorial_
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
 | <a id="p-atec-2026-simulation-challenge"></a>**ATEC 2026 Simulation Challenge**: official starter code for the ATEC 2026 robot simulation challenge, with separate tracks per robot | `TRON1` `TRON2`&nbsp;*sim* | [ATEC](https://github.com/atecup) | 2026 | Code | [code](https://github.com/atecup/ATEC2026_Simulation_Challenge) |
 | <a id="p-troncamp-2026-mani-solution"></a>**TRONCamp 2026 Mani Solution**: ACT policies for the four dual-arm tasks, with released checkpoints and demonstration data | `TRON2`&nbsp;*sim* | [han-xudong](https://github.com/han-xudong) | 2026 | Code | [code](https://github.com/han-xudong/troncamp-mani)&nbsp;·&nbsp;[model](https://huggingface.co/han-xudong/troncamp-mani-act)&nbsp;·&nbsp;[dataset](https://huggingface.co/datasets/han-xudong/troncamp-mani-dataset) |
 | <a id="p-troncamp-2026-locomotion-solution"></a>**TRONCamp 2026 Locomotion Solution**: RL locomotion policy for the sole-foot TRON2 with locked arms, with released checkpoints | `TRON2`&nbsp;*sim* | [han-xudong](https://github.com/han-xudong) | 2026 | Code | [code](https://github.com/han-xudong/troncamp-locomotion)&nbsp;·&nbsp;[model](https://huggingface.co/han-xudong/troncamp-locomotion-rl) |
-| <a id="p-study_tron1"></a>**TRON1 Study Notes**: setup notes and a learning log for training in Isaac Lab without the robot SDK | `TRON1`&nbsp;*sim* | [beamkeerati](https://github.com/beamkeerati) | 2026 | Code | [code](https://github.com/beamkeerati/study_tron1) |
 | <a id="p-openarm-mobile-manipulation-lab"></a>**OpenArm Mobile Manipulation Lab**: two-day MuJoCo and ROS 2 course: OpenArm on a biped or wheeled base, driven by language missions (Korean) | `TRON1`&nbsp;*sim* | [aha645](https://github.com/aha645) | 2026 | Code | [code](https://github.com/aha645/openarms_llm_ex) |
 | <a id="p-limx-tron1-learning"></a>**LimX Tron1 Learning**: interactive guide that walks through Isaac Lab training step by step | `TRON1`&nbsp;*sim* | [jessiezhg](https://huggingface.co/jessiezhg) | 2026 | Tutorial | [tutorial](https://huggingface.co/spaces/jessiezhg/LimX-Tron1-Learning) |
 | <a id="p-zetin-robocup-2026"></a>**Zetin RoboCup 2026**: walking, ball tracking and shooting for a sole-foot TRON1 soccer robot in Isaac Lab (Korean) | `TRON1`&nbsp;*sim* | [tae2yi](https://github.com/tae2yi) | 2026 | Code | [code](https://github.com/tae2yi/Zetin_Robocup2026) |
@@ -317,10 +312,10 @@ Entries per robot and section:
 
 | Robot | Total | Locomotion | Perception | Manipulation | Embodied AI | Tools | Education | Industry |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [`TRON1`](robots/TRON1.md) | **91** | 34 | 13 | 6 | 1 | 19 | 10 | 8 |
-| [`TRON2`](robots/TRON2.md) | **34** | 1 |  | 3 | 8 | 8 | 8 | 6 |
+| [`TRON1`](robots/TRON1.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
+| [`TRON2`](robots/TRON2.md) | **33** | 1 |  | 3 | 7 | 8 | 8 | 6 |
 | [`Oli`](robots/Oli.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
-| [`Luna`](robots/Luna.md) | **3** | 2 | 1 |  |  |  |  |  |
+| [`Luna`](robots/Luna.md) | **2** | 2 |  |  |  |  |  |  |
 
 ## Contributing
 

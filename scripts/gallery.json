@@ -1,5 +1,7 @@
 {
   "featured": [],
+  "_multi_help": "Entries where a LimX robot is one of several robots the project supports. The gallery marks them with a Multi-robot tag.",
+  "multi": ["shape-your-body", "rimkit", "gewu-unity-rl-playground", "leggedgym-ex", "metalsim", "crl-humanoid-ros", "leggedrobotslab", "robot-retargeter", "openmind-om1-sim", "openmind-brainpack", "lightnav-0", "anima-ros2-sim-net", "anima-ros2-bridge", "phanthy-motus-driver", "cmriat-citadel", "ptrl", "eden", "ame-2", "vaps", "power-bounded-inverted-pendulum", "multi-loco"],
   "media": {
     "3d-navigation-with-pct-planner": {
       "from": "https://raw.githubusercontent.com/81578823/3D_navigation_PCTplanner/HEAD/media/mapping"

@@ -6,7 +6,7 @@
 
 # Luna · Awesome LimX
 
-> **3** projects built on Luna, from the [Awesome LimX](../README.md) list.
+> **2** projects built on Luna, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -17,7 +17,6 @@ Official Luna repositories: [luna-description](https://github.com/limxdynamics/l
 ## Contents
 
 - [Locomotion & whole-body control](#locomotion--whole-body-control) — 2
-- [Perception & navigation](#perception--navigation) — 1
 
 <sub>**Code** something to run · **Tutorial** something to follow · **Paper** something to read · **News** a media report or announcement · *sim* shown only in simulation, everything else ran on a real robot</sub>
 
@@ -29,11 +28,5 @@ Official Luna repositories: [luna-description](https://github.com/limxdynamics/l
 |---|---|---|---|---|---|
 | <a id="p-any2any"></a>**Any2Any**: transfers a pretrained whole-body tracking model to new humanoids with little adaptation | `Oli` `Luna` | LimX | 2026 | Code | [paper](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[code](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-timo"></a>**Timo**: kinematics-aware multimodal diffusion transformer for text-to-motion; generated motions are retargeted and run on Oli and Luna | `Oli` `Luna` | LimX | 2026 | Paper | [project](https://kyfafyd.wang/projects/timo)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2609.30761) |
-
-## Perception & navigation
-
-| Project | Robot | Author / Org | Year | Type | Links |
-|---|---|---|---|---|---|
-| <a id="p-wave-go"></a>**WAVE-Go**: world-model action adaptation for long-range navigation, real Go2-W plus a Luna rollout in MuJoCo | `Luna`&nbsp;*sim* | BIT, HKU, GAC R&D, LimX et al. | 2026 | Code | [paper](https://arxiv.org/abs/2609.18193)&nbsp;·&nbsp;[code](https://github.com/vigorlee/wave-go) |
 
 Built something on Luna? [Submit it](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml).

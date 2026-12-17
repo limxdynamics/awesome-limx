@@ -160,6 +160,7 @@ def build():
     for eid, e in base.items():
         item = {
             "id": eid, "robots": e["robots"], "sim": e["sim"], "year": e["year"],
+            "multi": eid in set(cfg.get("multi", [])),
             "section": e["section"], "urls": [l["url"] for l in e["links"]],
             "t": {},
         }
