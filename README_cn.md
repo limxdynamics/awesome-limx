@@ -1,4 +1,10 @@
-<p align="center"><img src="assets/banner_cn.png" alt="Awesome LimX" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner_cn_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_cn.png">
+    <img src="assets/banner_cn.png" alt="Awesome LimX" width="720">
+  </picture>
+</p>
 
 <p align="center">
   <a href="README.md">English</a> | <b>中文</b> | <a href="README_ja.md">日本語</a> | <a href="README_ko.md">한국어</a>
