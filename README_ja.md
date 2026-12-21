@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;件 | 33&nbsp;件 | 27&nbsp;件 | 2&nbsp;件 |
+| 88&nbsp;件 | 36&nbsp;件 | 27&nbsp;件 | 2&nbsp;件 |
 
 </div>
 
@@ -40,7 +40,7 @@
 - [知覚とナビゲーション](#知覚とナビゲーション) — 12
 - [マニピュレーション](#マニピュレーション) — 11
 - [エンボディドAI](#エンボディドai) — 11
-- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 27
+- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 30
   - [学習フレームワーク](#学習フレームワーク)
   - [シミュレーションと環境](#シミュレーションと環境)
   - [デプロイと制御](#デプロイと制御)
@@ -199,7 +199,7 @@ _11 件：論文 2 · コード 9_
 
 ## ツール、シミュレーション、SDK
 
-_ツール 27 件（4 グループ）_
+_ツール 30 件（4 グループ）_
 
 ### 学習フレームワーク
 
@@ -214,6 +214,8 @@ _ツール 27 件（4 グループ）_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
+| <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**：公式の双腕マニピュレーション制御器を QEMU 上で動かし、MoveJ・MoveL・Servo 指令で MuJoCo や Isaac Sim を駆動するシミュレーションブリッジ | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/tron2-mani-sim) |
+| <a id="p-revobench-tron2"></a>**RevoBench-TRON2**：RevoBench 向けの TRON2 双腕 Revo3 ハンド構成。触覚センシングに対応し、Isaac Sim で 32 シーンを網羅 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**：公式の TRON2A 双腕マニピュレーション制御器を Isaac Sim のモーターシミュレーターで動かし、MuJoCo 版と比較検証 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/tron2_manipulation_isaac) |
 | <a id="p-tron2-wuji-bag-replay"></a>**TRON2 Wuji Hand Replay**：記録したロボットと Wuji ハンドの軌道を Isaac Sim で再生 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/tron2-wuji-bag-replay) |
 | <a id="p-metalsim"></a>**MetalSim**：Apple シリコン向けシミュレーション・学習基盤、TRON1 専用モジュール付き：シミュレータ、制御器、実機ブリッジ | `TRON1`&nbsp;<sub>複数機種</sub> | [Aditya Pulipaka](https://github.com/pulipakaa24) | 2026 | [コード](https://github.com/pulipakaa24/MetalSim) |
@@ -244,6 +246,7 @@ _ツール 27 件（4 グループ）_
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
+| <a id="p-tron2-wuji-urdf"></a>**TRON2 with Wuji Hand 2 URDF**：Wuji Hand 2.2 両手と手首アダプターを組み付けた単体のロボット全体 URDF、メッシュ同梱 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [コード](https://github.com/zengxiong111/tron2-wuji-urdf) |
 | <a id="p-rimkit"></a>**RIMKit**：接触を考慮した人の動作のリターゲット、17 機種に対応しこの機種のモデルを同梱 | `Oli`&nbsp;<sub>複数機種</sub> | [Taemoon Jeong](https://github.com/tmjeong1103) | 2026 | [コード](https://github.com/tmjeong1103/RIMKit) |
 | <a id="p-tron2_revo3_description"></a>**TRON2 with Revo3 Hands**：BrainCo Revo3 ハンドを装着した組立モデル、学習にそのまま使える | `TRON2` | [ENDLESS0321](https://github.com/ENDLESS0321) | 2026 | [コード](https://github.com/ENDLESS0321/tron2_revo3_description) |
 | <a id="p-limx-3d-measurement-workbench"></a>**LimX 3D Measurement Workbench**：TRON 製品モデルを閲覧し、部品を探して寸法を測る Web ツール | `TRON1` `TRON2` | [voniu](https://github.com/voniu) | 2026 | [コード](https://github.com/voniu/limx-3d-measurement-workbench) |
@@ -312,7 +315,7 @@ LimX のロボットが関わる企業のオープンソースと公開された
 | 機種 | 合計 | 移動 | 知覚 | マニピュレーション | エンボディドAI | ツール | 教育 | 産業 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1_ja.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
-| [`TRON2`](robots/TRON2_ja.md) | **33** | 1 |  | 3 | 7 | 8 | 8 | 6 |
+| [`TRON2`](robots/TRON2_ja.md) | **36** | 1 |  | 3 | 7 | 11 | 8 | 6 |
 | [`Oli`](robots/Oli_ja.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna_ja.md) | **2** | 2 |  |  |  |  |  |  |
 

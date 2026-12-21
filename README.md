@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;projects | 33&nbsp;projects | 27&nbsp;projects | 2&nbsp;projects |
+| 88&nbsp;projects | 36&nbsp;projects | 27&nbsp;projects | 2&nbsp;projects |
 
 </div>
 
@@ -40,7 +40,7 @@
 - [Perception & navigation](#perception--navigation) — 12
 - [Manipulation](#manipulation) — 11
 - [Embodied AI](#embodied-ai) — 11
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 27
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 30
   - [Training frameworks](#training-frameworks)
   - [Simulation & environments](#simulation--environments)
   - [Deployment & control](#deployment--control)
@@ -200,7 +200,7 @@ _11 entries: 2 papers · 9 code_
 
 ## Tools, simulation & SDK
 
-_27 tools in 4 groups_
+_30 tools in 4 groups_
 
 ### Training frameworks
 
@@ -215,6 +215,8 @@ _27 tools in 4 groups_
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**: simulation bridge for the official dual-arm controller, exposing MoveJ, MoveL and Servo commands over MuJoCo or Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-mani-sim) |
+| <a id="p-revobench-tron2"></a>**RevoBench-TRON2**: RevoBench adapter with dual Revo3 hands and tactile sensing, covering 32 scenes in Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**: runs the official TRON2A dual-arm manipulation controller against an Isaac Sim motor simulator, checked against the MuJoCo version | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2_manipulation_isaac) |
 | <a id="p-tron2-wuji-bag-replay"></a>**TRON2 Wuji Hand Replay**: replays recorded robot and Wuji hand trajectories in Isaac Sim | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-wuji-bag-replay) |
 | <a id="p-metalsim"></a>**MetalSim**: Apple-silicon simulation and learning stack with a dedicated TRON1 module: simulator, controllers and robot bridge | `TRON1`&nbsp;<sub>multi-robot</sub> | [Aditya Pulipaka](https://github.com/pulipakaa24) | 2026 | [code](https://github.com/pulipakaa24/MetalSim) |
@@ -245,6 +247,7 @@ _27 tools in 4 groups_
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-wuji-urdf"></a>**TRON2 with Wuji Hand 2 URDF**: standalone whole-robot URDF fitted with dual Wuji Hand 2.2 hands and wrist adapters, meshes included | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-wuji-urdf) |
 | <a id="p-rimkit"></a>**RIMKit**: contact-aware retargeting of human motion to 17 humanoid models, with this robot's model included | `Oli`&nbsp;<sub>multi-robot</sub> | [Taemoon Jeong](https://github.com/tmjeong1103) | 2026 | [code](https://github.com/tmjeong1103/RIMKit) |
 | <a id="p-tron2_revo3_description"></a>**TRON2 with Revo3 Hands**: assembly models fitted with BrainCo Revo3 dexterous hands, ready for training | `TRON2` | [ENDLESS0321](https://github.com/ENDLESS0321) | 2026 | [code](https://github.com/ENDLESS0321/tron2_revo3_description) |
 | <a id="p-limx-3d-measurement-workbench"></a>**LimX 3D Measurement Workbench**: web tool to browse TRON product models, locate parts and measure dimensions | `TRON1` `TRON2` | [voniu](https://github.com/voniu) | 2026 | [code](https://github.com/voniu/limx-3d-measurement-workbench) |
@@ -313,7 +316,7 @@ Entries per robot and section:
 | Robot | Total | Locomotion | Perception | Manipulation | Embodied AI | Tools | Education | Industry |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
-| [`TRON2`](robots/TRON2.md) | **33** | 1 |  | 3 | 7 | 8 | 8 | 6 |
+| [`TRON2`](robots/TRON2.md) | **36** | 1 |  | 3 | 7 | 11 | 8 | 6 |
 | [`Oli`](robots/Oli.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna.md) | **2** | 2 |  |  |  |  |  |  |
 

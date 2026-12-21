@@ -25,7 +25,7 @@
 
 | [**TRON1**](robots/TRON1_cn.md) | [**TRON2**](robots/TRON2_cn.md) | [**Oli**](robots/Oli_cn.md) | [**Luna**](robots/Luna_cn.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;条 | 33&nbsp;条 | 27&nbsp;条 | 2&nbsp;条 |
+| 88&nbsp;条 | 36&nbsp;条 | 27&nbsp;条 | 2&nbsp;条 |
 
 </div>
 
@@ -40,7 +40,7 @@
 - [感知与导航](#感知与导航) — 12
 - [操作](#操作) — 11
 - [具身智能](#具身智能) — 11
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 27
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 30
   - [训练框架](#训练框架)
   - [仿真与环境](#仿真与环境)
   - [部署与控制](#部署与控制)
@@ -199,7 +199,7 @@ _11 个条目：2 篇论文 · 9 个代码_
 
 ## 工具、仿真与 SDK
 
-_27 个工具，分 4 组_
+_30 个工具，分 4 组_
 
 ### 训练框架
 
@@ -214,6 +214,8 @@ _27 个工具，分 4 组_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
+| <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**：在 QEMU 中运行官方双臂操作控制器的仿真桥，通过 MoveJ、MoveL 与 Servo 指令驱动 MuJoCo 或 Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2-mani-sim) |
+| <a id="p-revobench-tron2"></a>**RevoBench-TRON2**：适配 RevoBench 的 TRON2 双臂 Revo3 灵巧手方案，支持触觉感知并在 Isaac Sim 中覆盖 32 个场景 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**：在 Isaac Sim 电机仿真中运行官方 TRON2A 双臂操作控制器，并与 MuJoCo 版本对比验证 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2_manipulation_isaac) |
 | <a id="p-tron2-wuji-bag-replay"></a>**TRON2 Wuji Hand Replay**：在 Isaac Sim 中回放机器人与 Wuji 灵巧手的录制轨迹 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2-wuji-bag-replay) |
 | <a id="p-metalsim"></a>**MetalSim**：面向 Apple 芯片的仿真与学习框架，带 TRON1 专用模块：仿真器、控制器和实机桥接 | `TRON1`&nbsp;<sub>多机型</sub> | [Aditya Pulipaka](https://github.com/pulipakaa24) | 2026 | [代码](https://github.com/pulipakaa24/MetalSim) |
@@ -244,6 +246,7 @@ _27 个工具，分 4 组_
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
+| <a id="p-tron2-wuji-urdf"></a>**TRON2 with Wuji Hand 2 URDF**：装配双 Wuji Hand 2.2 灵巧手与腕部转接件的整机独立 URDF，随仓库附带网格 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2-wuji-urdf) |
 | <a id="p-rimkit"></a>**RIMKit**：接触感知的人体动作重定向，支持 17 款人形机器人，含该机型模型 | `Oli`&nbsp;<sub>多机型</sub> | [Taemoon Jeong](https://github.com/tmjeong1103) | 2026 | [代码](https://github.com/tmjeong1103/RIMKit) |
 | <a id="p-tron2_revo3_description"></a>**TRON2 with Revo3 Hands**：装配 BrainCo Revo3 灵巧手的整机模型，可直接用于训练 | `TRON2` | [ENDLESS0321](https://github.com/ENDLESS0321) | 2026 | [代码](https://github.com/ENDLESS0321/tron2_revo3_description) |
 | <a id="p-limx-3d-measurement-workbench"></a>**LimX 3D Measurement Workbench**：网页工具：浏览 TRON 产品模型、定位零件并测量尺寸 | `TRON1` `TRON2` | [voniu](https://github.com/voniu) | 2026 | [代码](https://github.com/voniu/limx-3d-measurement-workbench) |
@@ -312,7 +315,7 @@ _15 个条目，分 2 组_
 | 机型 | 合计 | 运动控制 | 感知与导航 | 操作 | 具身智能 | 工具 | 教学与竞赛 | 行业应用 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1_cn.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
-| [`TRON2`](robots/TRON2_cn.md) | **33** | 1 |  | 3 | 7 | 8 | 8 | 6 |
+| [`TRON2`](robots/TRON2_cn.md) | **36** | 1 |  | 3 | 7 | 11 | 8 | 6 |
 | [`Oli`](robots/Oli_cn.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna_cn.md) | **2** | 2 |  |  |  |  |  |  |
 
