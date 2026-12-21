@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner_ja_dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner_ja_dark_v2.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner_ja.png">
     <img src="assets/banner_ja.png" alt="Awesome LimX" width="720">
   </picture>
