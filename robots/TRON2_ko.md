@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> TRON2로 만든 **33**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
+> TRON2로 만든 **36**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
 >
 > 공개 출처에서 정리했으며 각 항목에 원출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아닙니다. 제3자 프로젝트에는 각자의 라이선스가 적용되며 권리는 각 권리자에게 있습니다. 정정이나 삭제는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
@@ -19,7 +19,7 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 - [보행 및 전신 제어](#보행-및-전신-제어) — 1
 - [매니퓰레이션](#매니퓰레이션) — 3
 - [임바디드 AI](#임바디드-ai) — 7
-- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 8
+- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 11
 - [교육 및 대회](#교육-및-대회) — 8
 - [산업 적용](#산업-적용) — 6
 
@@ -59,6 +59,8 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**: 공식 양팔 매니퓰레이션 컨트롤러를 QEMU에서 실행하고 MoveJ, MoveL, Servo 명령으로 MuJoCo나 Isaac Sim을 구동하는 시뮬레이션 브리지 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2-mani-sim) |
+| <a id="p-revobench-tron2"></a>**RevoBench-TRON2**: RevoBench용 TRON2 양팔 Revo3 손 구성. 촉각 센싱을 지원하며 Isaac Sim에서 32개 장면을 모두 다룸 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**: 공식 TRON2A 양팔 매니퓰레이션 컨트롤러를 Isaac Sim 모터 시뮬레이터에서 실행하고 MuJoCo 버전과 비교 검증 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2_manipulation_isaac) |
 | <a id="p-tron2-wuji-bag-replay"></a>**TRON2 Wuji Hand Replay**: 녹화한 로봇과 Wuji 핸드 궤적을 Isaac Sim에서 재생 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2-wuji-bag-replay) |
 
@@ -75,6 +77,7 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-tron2-wuji-urdf"></a>**TRON2 with Wuji Hand 2 URDF**: Wuji Hand 2.2 양손과 손목 어댑터를 장착한 독립형 전체 로봇 URDF, 메시 포함 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2-wuji-urdf) |
 | <a id="p-tron2_revo3_description"></a>**TRON2 with Revo3 Hands**: BrainCo Revo3 손을 단 조립 모델, 바로 학습에 사용 가능 | `TRON2` | [ENDLESS0321](https://github.com/ENDLESS0321) | 2026 | [코드](https://github.com/ENDLESS0321/tron2_revo3_description) |
 | <a id="p-limx-3d-measurement-workbench"></a>**LimX 3D Measurement Workbench**: TRON 제품 모델을 보고 부품을 찾아 치수를 재는 웹 도구 | `TRON1` `TRON2` | [voniu](https://github.com/voniu) | 2026 | [코드](https://github.com/voniu/limx-3d-measurement-workbench) |
 

@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> **33** projects built on TRON2, from the [Awesome LimX](../README.md) list.
+> **36** projects built on TRON2, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -19,7 +19,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 - [Locomotion & whole-body control](#locomotion--whole-body-control) — 1
 - [Manipulation](#manipulation) — 3
 - [Embodied AI](#embodied-ai) — 7
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 8
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 11
 - [Education & competitions](#education--competitions) — 8
 - [Industry deployments](#industry-deployments) — 6
 
@@ -59,6 +59,8 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**: simulation bridge for the official dual-arm controller, exposing MoveJ, MoveL and Servo commands over MuJoCo or Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-mani-sim) |
+| <a id="p-revobench-tron2"></a>**RevoBench-TRON2**: RevoBench adapter with dual Revo3 hands and tactile sensing, covering 32 scenes in Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**: runs the official TRON2A dual-arm manipulation controller against an Isaac Sim motor simulator, checked against the MuJoCo version | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2_manipulation_isaac) |
 | <a id="p-tron2-wuji-bag-replay"></a>**TRON2 Wuji Hand Replay**: replays recorded robot and Wuji hand trajectories in Isaac Sim | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-wuji-bag-replay) |
 
@@ -75,6 +77,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-wuji-urdf"></a>**TRON2 with Wuji Hand 2 URDF**: standalone whole-robot URDF fitted with dual Wuji Hand 2.2 hands and wrist adapters, meshes included | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-wuji-urdf) |
 | <a id="p-tron2_revo3_description"></a>**TRON2 with Revo3 Hands**: assembly models fitted with BrainCo Revo3 dexterous hands, ready for training | `TRON2` | [ENDLESS0321](https://github.com/ENDLESS0321) | 2026 | [code](https://github.com/ENDLESS0321/tron2_revo3_description) |
 | <a id="p-limx-3d-measurement-workbench"></a>**LimX 3D Measurement Workbench**: web tool to browse TRON product models, locate parts and measure dimensions | `TRON1` `TRON2` | [voniu](https://github.com/voniu) | 2026 | [code](https://github.com/voniu/limx-3d-measurement-workbench) |
 
