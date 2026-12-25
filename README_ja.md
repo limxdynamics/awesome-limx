@@ -31,7 +31,7 @@
 
 | [**TRON1**](robots/TRON1_ja.md) | [**TRON2**](robots/TRON2_ja.md) | [**Oli**](robots/Oli_ja.md) | [**Luna**](robots/Luna_ja.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;件 | 36&nbsp;件 | 27&nbsp;件 | 2&nbsp;件 |
+| 88&nbsp;件 | 37&nbsp;件 | 27&nbsp;件 | 2&nbsp;件 |
 
 </div>
 
@@ -52,7 +52,7 @@
   - [デプロイと制御](#デプロイと制御)
   - [モデルとモーションデータ](#モデルとモーションデータ)
 - [教育と競技会](#教育と競技会) — 17
-- [産業応用](#産業応用) — 15
+- [産業応用](#産業応用) — 16
   - [企業のオープンソース](#企業のオープンソース)
   - [受賞と評価](#受賞と評価)
 - [機種別](#機種別)
@@ -283,7 +283,7 @@ _17 件：論文 2 · コード 14 · チュートリアル 1_
 
 ## 産業応用
 
-_15 件（2 グループ）_
+_16 件（2 グループ）_
 
 LimX のロボットが関わる企業のオープンソースと公開された受賞を、出典リンクとともに収録しています。説明はリンク先の内容を要約したもので、商業上の関係についての LimX Dynamics の表明ではありません。掲載は LimX がその企業や製品を推奨することを意味しません。
 
@@ -291,6 +291,7 @@ LimX のロボットが関わる企業のオープンソースと公開された
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-versal"></a>**Versal**：ロボットの機種をまたいで使える操作モデル、実機 22 タスクをゼロショット評価 | `TRON2`&nbsp;<sub>複数機種</sub> | [LatentVerse](https://latentversetech.com) | 2026 | コード | [コード](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[レポート](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**：双腕操作向けの Pi0.5 学習設定とリアルタイム推論 | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | コード | [コード](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**：SFYG アームの手首カメラマウントに合わせて調整したロボットモデル | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | コード | [コード](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-artefacts-tron1-nav2-newton"></a>**TRON1 Nav2 in Newton**：Newton 物理シミュレータでの Nav2 経路追従テスト | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | コード | [コード](https://github.com/art-e-fact/tron-navigation-demo) |
@@ -321,7 +322,7 @@ LimX のロボットが関わる企業のオープンソースと公開された
 | 機種 | 合計 | 移動 | 知覚 | マニピュレーション | エンボディドAI | ツール | 教育 | 産業 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1_ja.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
-| [`TRON2`](robots/TRON2_ja.md) | **36** | 1 |  | 3 | 7 | 11 | 8 | 6 |
+| [`TRON2`](robots/TRON2_ja.md) | **37** | 1 |  | 3 | 7 | 11 | 8 | 7 |
 | [`Oli`](robots/Oli_ja.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna_ja.md) | **2** | 2 |  |  |  |  |  |  |
 

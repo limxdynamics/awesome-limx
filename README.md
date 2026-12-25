@@ -31,7 +31,7 @@
 
 | [**TRON1**](robots/TRON1.md) | [**TRON2**](robots/TRON2.md) | [**Oli**](robots/Oli.md) | [**Luna**](robots/Luna.md) |
 |:---:|:---:|:---:|:---:|
-| 88&nbsp;projects | 36&nbsp;projects | 27&nbsp;projects | 2&nbsp;projects |
+| 88&nbsp;projects | 37&nbsp;projects | 27&nbsp;projects | 2&nbsp;projects |
 
 </div>
 
@@ -52,7 +52,7 @@
   - [Deployment & control](#deployment--control)
   - [Models & motion data](#models--motion-data)
 - [Education & competitions](#education--competitions) — 17
-- [Industry deployments](#industry-deployments) — 15
+- [Industry deployments](#industry-deployments) — 16
   - [Open source from companies](#open-source-from-companies)
   - [Awards & recognition](#awards--recognition)
 - [By robot](#by-robot)
@@ -284,7 +284,7 @@ _17 entries: 2 papers · 14 code · 1 tutorial_
 
 ## Industry deployments
 
-_15 entries in 2 groups_
+_16 entries in 2 groups_
 
 Company open source and public recognition that involve LimX robots, each with a link to its source. Each description summarizes what the linked source says. It is not a statement by LimX Dynamics about a commercial relationship, and a listing does not mean that LimX endorses the company or product.
 
@@ -292,6 +292,7 @@ Company open source and public recognition that involve LimX robots, each with a
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-versal"></a>**Versal**: cross-embodiment manipulation model, evaluated zero-shot on 22 real-world tasks | `TRON2`&nbsp;<sub>multi-robot</sub> | [LatentVerse](https://latentversetech.com) | 2026 | Code | [code](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[report](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**: Pi0.5 training configs and real-time inference for dual-arm manipulation | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | Code | [code](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**: robot models adjusted for a wrist camera mount on the SFYG arm | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | Code | [code](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-artefacts-tron1-nav2-newton"></a>**TRON1 Nav2 in Newton**: Nav2 route-following tests in the Newton physics simulator | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | Code | [code](https://github.com/art-e-fact/tron-navigation-demo) |
@@ -322,7 +323,7 @@ Entries per robot and section:
 | Robot | Total | Locomotion | Perception | Manipulation | Embodied AI | Tools | Education | Industry |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [`TRON1`](robots/TRON1.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
-| [`TRON2`](robots/TRON2.md) | **36** | 1 |  | 3 | 7 | 11 | 8 | 6 |
+| [`TRON2`](robots/TRON2.md) | **37** | 1 |  | 3 | 7 | 11 | 8 | 7 |
 | [`Oli`](robots/Oli.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
 | [`Luna`](robots/Luna.md) | **2** | 2 |  |  |  |  |  |  |
 

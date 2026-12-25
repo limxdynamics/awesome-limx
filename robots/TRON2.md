@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> **36** projects built on TRON2, from the [Awesome LimX](../README.md) list.
+> **37** projects built on TRON2, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -21,7 +21,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 - [Embodied AI](#embodied-ai) — 7
 - [Tools, simulation & SDK](#tools-simulation--sdk) — 11
 - [Education & competitions](#education--competitions) — 8
-- [Industry deployments](#industry-deployments) — 6
+- [Industry deployments](#industry-deployments) — 7
 
 <sub>**Code** something to run · **Tutorial** something to follow · **Paper** something to read · **News** a media report or announcement · *sim* shown only in simulation, everything else ran on a real robot · **multi-robot** a general project: LimX robots are one of several it supports</sub>
 
@@ -100,6 +100,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-versal"></a>**Versal**: cross-embodiment manipulation model, evaluated zero-shot on 22 real-world tasks | `TRON2`&nbsp;<sub>multi-robot</sub> | [LatentVerse](https://latentversetech.com) | 2026 | Code | [code](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[report](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**: Pi0.5 training configs and real-time inference for dual-arm manipulation | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | Code | [code](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**: robot models adjusted for a wrist camera mount on the SFYG arm | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | Code | [code](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-xense-pico4-teleoperator"></a>**LeRobot Pico4 Teleoperator**: PICO 4 bimanual teleoperation plugin for LeRobot, with TRON2 support | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | Code | [code](https://github.com/XenseRobotics-AI/lerobot-teleoperator-pico4) |
