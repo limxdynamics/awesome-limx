@@ -16,6 +16,7 @@ const sameIds = (query, expected) => assert.deepEqual(new Set(ids(query)), new S
 
 // The generated page must actually use the shared search module.
 assert.ok(html.includes("window.AwesomeSearch.matches"), "gallery must call the search module");
+assert.ok(html.includes("window.AwesomeSearch.score(b, st.q, D)"), "gallery must rank matches by relevance");
 assert.ok(html.includes("function parseQuery(query)"), "gallery must inline gallery_search.js");
 assert.ok(!html.includes("/*GALLERY_SEARCH*/"), "search placeholder must be replaced");
 
@@ -50,5 +51,30 @@ assert.equal(ids("").length, data.items.length);
 // A project name containing "stair" as a substring must not hang or be
 // swallowed by the word-level synonym expansion.
 assert.ok(ids("faststair").includes("faststair"));
+
+// Curated concepts should make Chinese and English wording agree.
+for (const [zh, en] of [
+  ["轮足", "wheel-foot"], ["人形", "humanoid"], ["遥操作", "teleop"], ["抓取", "grasp"],
+  ["强化学习", "reinforcement learning"], ["模仿学习", "imitation learning"],
+  ["动作重定向", "retargeting"], ["全身控制", "whole-body control"],
+  ["仿真", "simulation"], ["数据集", "dataset"],
+]) {
+  assert.ok(ids(zh).length > 0, `${zh} should have results`);
+  sameIds(en, ids(zh));
+}
+
+// One-character typos recover stair aliases and ordinary words.
+sameIds("stiar", stairs);
+sameIds("stairss", stairs);
+assert.ok(ids("robto").length > 0);
+assert.ok(ids("navgation").length > 0);
+
+// ASCII terms match whole words, not substrings: sim != simple.
+const sample = { t: { en: { name: "Simple", desc: "", author: "", sub: "", type: "", sim: "" } }, robots: [], year: 0 };
+assert.equal(Search.matches(sample, "sim", { sections: { en: [] } }), false);
+
+// A title match outranks a description-only match.
+assert.ok(Search.score(data.items.find((item) => item.id === "reference-guided-stair-climbing"), "楼梯", data) >
+  Search.score(data.items.find((item) => item.id === "ctbc"), "楼梯", data));
 
 console.log(`search tests passed (${data.items.length} items, ${stairs.length} stair projects)`);

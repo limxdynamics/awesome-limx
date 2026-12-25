@@ -47,6 +47,8 @@ jobs:
         run: python scripts/build_gallery.py --strict
       - name: Check gallery search regressions
         run: node scripts/test_search.mjs
+      - name: Check gallery accessibility and payload regressions
+        run: python scripts/test_site.py
 
   links:
     name: External links

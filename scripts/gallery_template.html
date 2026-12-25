@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome LimX Gallery</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="Papers, code, competition results and company open source built on LimX robots (TRON1, TRON2, Oli, Luna), with filters by robot and links to demo videos.">
 <link rel="canonical" href="https://limxdynamics.github.io/awesome-limx/">
 <!-- Share preview (LinkedIn, X, Slack, Feishu, WeChat). The image is docs/og.png, drawn by assets/share-src/share.html. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome LimX">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Awesome LimX Gallery: what people build with LimX robots">
 <meta property="og:description" content="Papers, code, competition results and company open source built on LimX robots (TRON1, TRON2, Oli, Luna), with filters by robot and links to demo videos.">
 <meta property="og:url" content="https://limxdynamics.github.io/awesome-limx/">
@@ -21,36 +23,36 @@
 <meta name="twitter:description" content="Papers, code, competition results and company open source built on LimX robots (TRON1, TRON2, Oli, Luna), with filters by robot and links to demo videos.">
 <meta name="twitter:image" content="https://limxdynamics.github.io/awesome-limx/og.png">
 <meta itemprop="image" content="https://limxdynamics.github.io/awesome-limx/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #f5f7fa; --surface: #ffffff; --ink: #14181d; --muted: #59616c; --faint: #8a93a0;
+  --bg: #f5f7fa; --surface: #ffffff; --ink: #14181d; --muted: #59616c; --faint: #626b77;
   --line: #e6e9ee; --accent: #2f6feb; --accent-ink: #ffffff;
-  --TRON1: #2f6feb; --TRON2: #0e8f80; --Oli: #7357e8; --Luna: #c4307a; --none: #59616c;
+  --TRON1: #285fcc; --TRON2: #0a6f63; --Oli: #6248d3; --Luna: #b0286c; --none: #59616c;
+  --red: #cc2b24;
   --tint: 11%;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0b0d10; --surface: #14181d; --ink: #e6e9ee; --muted: #a3abb6; --faint: #737c88;
+    --bg: #0b0d10; --surface: #14181d; --ink: #e6e9ee; --muted: #a3abb6; --faint: #7d8794;
     --line: #262c34; --accent: #6a9bff; --accent-ink: #0b0d10;
     --TRON1: #6a9bff; --TRON2: #3cc3b0; --Oli: #a28fff; --Luna: #f06aa8; --none: #8a93a0;
+    --red: #f05a50;
     --tint: 16%; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0b0d10; --surface: #14181d; --ink: #e6e9ee; --muted: #a3abb6; --faint: #737c88;
+  --bg: #0b0d10; --surface: #14181d; --ink: #e6e9ee; --muted: #a3abb6; --faint: #7d8794;
   --line: #262c34; --accent: #6a9bff; --accent-ink: #0b0d10;
   --TRON1: #6a9bff; --TRON2: #3cc3b0; --Oli: #a28fff; --Luna: #f06aa8; --none: #8a93a0;
+  --red: #f05a50;
   --tint: 16%; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
-  font: 400 15px/1.55 Poppins, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Noto Sans CJK SC", "Microsoft YaHei", "Malgun Gothic", system-ui, sans-serif;
+  font: 400 15px/1.55 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", "Noto Sans CJK SC", "Microsoft YaHei", "Malgun Gothic", sans-serif;
 }
 a { color: inherit; }
 button, input, select { font: inherit; color: inherit; }
@@ -133,7 +135,7 @@ main { padding: 8px 0 40px; }
 .ph { position: absolute; inset: 0; }
 .ph .illus { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--rc); }
 .ph .tag-illus {
-  position: absolute; right: 10px; bottom: 8px; font-size: 11px; color: var(--rc); opacity: .8;
+  position: absolute; right: 10px; bottom: 8px; font-size: 11px; color: var(--rc);
 }
 .ph .big {
   position: absolute; left: -0.04em; bottom: -0.2em; font-weight: 600; line-height: 1; letter-spacing: -0.04em;
@@ -173,8 +175,8 @@ main { padding: 8px 0 40px; }
 .potm .thumb { aspect-ratio: auto; min-height: 100%; }
 .potm .thumb .ph .big { font-size: 140px; }
 .potm-body { padding: 26px 28px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.potm-kicker { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #e8352e; }
-.potm-kicker::before { content: ""; width: 18px; height: 3px; background: #e8352e; }
+.potm-kicker { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--red); }
+.potm-kicker::before { content: ""; width: 18px; height: 3px; background: var(--red); }
 .potm-kicker span { color: var(--faint); font-weight: 500; }
 .potm h2 { margin: 0; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.22; font-weight: 600; letter-spacing: -0.01em; text-wrap: balance; }
 .potm h2 a { text-decoration: none; }
@@ -183,7 +185,7 @@ main { padding: 8px 0 40px; }
 .potm-proj b { color: var(--ink); font-weight: 600; }
 .potm-sum { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
 .potm-acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: auto; padding-top: 8px; }
-.potm-soon .thumb { display: grid; place-items: center; background: color-mix(in srgb, #e8352e 8%, var(--surface)); color: #e8352e; min-height: 220px; }
+.potm-soon .thumb { display: grid; place-items: center; background: color-mix(in srgb, var(--red) 8%, var(--surface)); color: var(--red); min-height: 220px; }
 .potm-soon .soon-mark { font-size: 88px; font-weight: 600; line-height: 1; opacity: .9; }
 .potm-soon .soon-mark small { display: block; margin-top: 12px; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; text-align: center; }
 .potm-acts .past { font-size: 13.5px; color: var(--accent); text-decoration: none; }
@@ -221,7 +223,6 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
 </head>
 <body>
 <!--GALLERY_FALLBACK-->
-<div hidden><img src="og.png" alt="" width="1200" height="630"></div>
 <header class="wrap top">
   <a class="mark" href="https://github.com/limxdynamics/awesome-limx">Awesome LimX <span data-i="gallery"></span></a>
   <div class="spacer"></div>
@@ -315,6 +316,18 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       multi: "다기종", multiTip: "범용 프로젝트: LimX 로봇은 지원 기종 중 하나입니다", none: "특정 기종 없음", sim: "sim", illus: "일러스트",
       types: { code: "코드", tutorial: "튜토리얼", paper: "논문", news: "보도" },
       foot: "<a href=\"{readme}\">README 목록</a>에서 생성되며, 목록이 기준입니다. 공개 정보를 정리한 것으로 각 항목에 출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아니며, 제3자 프로젝트와 자료의 권리는 각 권리자에게 있고 각자의 라이선스가 적용됩니다. 카드의 그림은 이 페이지가 그린 일러스트이며, 영상은 원래 사이트에서 열립니다. 정정이나 삭제는 <a href=\"mailto:opensource@limxdynamics.com\">opensource@limxdynamics.com</a>으로 연락해 주세요. 방문 수는 쿠키를 사용하지 않는 Cloudflare Web Analytics로 집계합니다." }
+  };
+  var CHROME_LABELS = {
+    en: { language: "Language", robot: "Robot", category: "Category", type: "Type", video: "Video" },
+    cn: { language: "语言", robot: "机器人", category: "分类", type: "类型", video: "视频" },
+    ja: { language: "言語", robot: "ロボット", category: "カテゴリ", type: "種類", video: "動画" },
+    ko: { language: "언어", robot: "로봇", category: "카테고리", type: "유형", video: "영상" }
+  };
+  var META = {
+    en: { title: "Awesome LimX Gallery: what people build with LimX robots", description: "Papers, code, competition results and company open source built on LimX robots (TRON1, TRON2, Oli, Luna), with filters by robot and links to demo videos.", imageAlt: "Awesome LimX Gallery: TRON1, TRON2, Oli and Luna", locale: "en_US" },
+    cn: { title: "Awesome LimX 图库：大家用 LimX 机器人做了什么", description: "基于 LimX 机器人（TRON1、TRON2、Oli、Luna）的论文、代码、比赛成果与企业开源项目；可按机型筛选，并附演示视频链接。", imageAlt: "Awesome LimX 图库：TRON1、TRON2、Oli、Luna", locale: "zh_CN" },
+    ja: { title: "Awesome LimX ギャラリー：LimX のロボットでみんなが作ったもの", description: "LimX のロボット（TRON1、TRON2、Oli、Luna）を使った論文、コード、競技結果、企業のオープンソースを、機種で絞り込めるギャラリーです。デモ動画のリンクも掲載しています。", imageAlt: "Awesome LimX ギャラリー：TRON1、TRON2、Oli、Luna", locale: "ja_JP" },
+    ko: { title: "Awesome LimX 갤러리: 사람들이 LimX 로봇으로 만든 것들", description: "LimX 로봇(TRON1, TRON2, Oli, Luna)을 활용한 논문, 코드, 대회 결과, 기업 오픈소스를 모은 갤러리입니다. 기종별로 필터링할 수 있고 일부는 데모 영상 링크가 있습니다.", imageAlt: "Awesome LimX 갤러리: TRON1, TRON2, Oli, Luna", locale: "ko_KR" }
   };
   var TYPE_ORDER = ["code", "tutorial", "paper", "news"];
   var PRIMARY = ["code", "project", "paper", "model", "dataset", "tutorial", "news", "result", "announcement", "video"];
@@ -438,8 +451,21 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
 
   function renderChrome() {
     var L = S[st.lang];
+    var M = META[st.lang], C = CHROME_LABELS[st.lang];
     document.documentElement.lang = { en: "en", cn: "zh-CN", ja: "ja", ko: "ko" }[st.lang];
-    document.title = "Awesome LimX " + L.gallery;
+    document.title = M.title;
+    [["meta[name=\"description\"]", M.description], ["meta[property=\"og:title\"]", M.title],
+      ["meta[property=\"og:description\"]", M.description], ["meta[property=\"og:locale\"]", M.locale],
+      ["meta[property=\"og:image:alt\"]", M.imageAlt], ["meta[name=\"twitter:title\"]", M.title],
+      ["meta[name=\"twitter:description\"]", M.description]].forEach(function (pair) {
+      var el = document.querySelector(pair[0]);
+      if (el) el.setAttribute("content", pair[1]);
+    });
+    document.querySelector(".langs").setAttribute("aria-label", C.language);
+    $("lineup").setAttribute("aria-label", C.robot);
+    $("cat").setAttribute("aria-label", C.category);
+    $("types").setAttribute("aria-label", C.type);
+    $("dlg").setAttribute("aria-label", C.video);
     [].forEach.call(document.querySelectorAll("[data-i]"), function (el) { el.textContent = L[el.getAttribute("data-i")]; });
     $("lead").textContent = fmt(L.lead, { n: D.items.length });
     $("q").placeholder = L.search; $("q").setAttribute("aria-label", L.search);
@@ -475,6 +501,9 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     [].forEach.call(document.querySelectorAll("#types .chip"), function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-type") === st.type); });
 
     var shown = D.items.filter(function (it) { return matches(it); });
+    if (st.q) shown.sort(function (a, b) {
+      return window.AwesomeSearch.score(b, st.q, D) - window.AwesomeSearch.score(a, st.q, D);
+    });
     $("count").textContent = fmt(L.count, { n: shown.length });
     $("clear").hidden = !filtered();
 
@@ -487,7 +516,9 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     }
     var groups = {};
     shown.forEach(function (it) { (groups[it.section] = groups[it.section] || []).push(it); });
-    Object.keys(groups).sort(function (a, b) { return a - b; }).forEach(function (s) {
+    var groupKeys = Object.keys(groups);
+    if (!st.q) groupKeys.sort(function (a, b) { return a - b; });
+    groupKeys.forEach(function (s) {
       html += '<section class="group"><h2>' + esc(D.sections[st.lang][s]) + "<span>" + groups[s].length + "</span></h2>" +
         '<div class="grid">' + groups[s].map(card).join("") + "</div></section>";
     });
@@ -519,6 +550,12 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     var vp = $("vplayer"); vp.pause(); vp.removeAttribute("src"); vp.load();
   }
   function closeVideo() { stopVideo(); if ($("dlg").open) $("dlg").close(); }
+  function focusChoice(attr, value) {
+    var choices = document.querySelectorAll("[" + attr + "]");
+    for (var i = 0; i < choices.length; i++) {
+      if (choices[i].getAttribute(attr) === value) { choices[i].focus({ preventScroll: true }); break; }
+    }
+  }
 
   document.addEventListener("click", function (e) {
     var t = e.target.closest ? e.target.closest("button") : null;
@@ -527,11 +564,13 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       st.lang = t.getAttribute("data-lang");
       try { localStorage.setItem("awesome-limx-lang", st.lang); } catch (err) {}
       renderChrome(); render();
-    } else if (t.hasAttribute("data-robot")) { st.robot = t.getAttribute("data-robot"); render(); }
+      focusChoice("data-lang", st.lang);
+    } else if (t.hasAttribute("data-robot")) { st.robot = t.getAttribute("data-robot"); render(); focusChoice("data-robot", st.robot); }
     else if (t.hasAttribute("data-type")) { var k = t.getAttribute("data-type"); st.type = st.type === k ? "" : k; render(); }
     else if (t.id === "real") { st.real = !st.real; render(); }
     else if (t.id === "vid") { st.vid = !st.vid; render(); }
     else if (t.id === "clear" || t.id === "clear2") {
+      clearTimeout(timer);
       st.robot = ""; st.cat = ""; st.type = ""; st.real = false; st.vid = false; st.q = "";
       $("q").value = ""; $("cat").value = ""; render();
     }

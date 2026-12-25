@@ -157,11 +157,11 @@ def for_gallery(picks, root=None):
 
 
 CSS = """*{box-sizing:border-box}
-:root{--bg:#fff;--surface:#f5f7fa;--ink:#14181d;--muted:#59616c;--faint:#8a93a0;--line:#e6e9ee;--accent:#2f6feb;--red:#e8352e;
---TRON1:#2f6feb;--TRON2:#0e8f80;--Oli:#7357e8;--Luna:#c4307a;--none:#59616c}
-@media(prefers-color-scheme:dark){:root{--bg:#0b0d10;--surface:#14181d;--ink:#e6e9ee;--muted:#a3abb6;--faint:#737c88;--line:#262c34;--accent:#6a9bff;
+:root{--bg:#fff;--surface:#f5f7fa;--ink:#14181d;--muted:#59616c;--faint:#626b77;--line:#e6e9ee;--accent:#2f6feb;--red:#cc2b24;
+--TRON1:#285fcc;--TRON2:#0a6f63;--Oli:#6248d3;--Luna:#b0286c;--none:#59616c}
+@media(prefers-color-scheme:dark){:root{--bg:#0b0d10;--surface:#14181d;--ink:#e6e9ee;--muted:#a3abb6;--faint:#7d8794;--line:#262c34;--accent:#6a9bff;--red:#f05a50;
 --TRON1:#6a9bff;--TRON2:#3cc3b0;--Oli:#a28fff;--Luna:#f06aa8;--none:#8a93a0}}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.75 Poppins,-apple-system,"PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Microsoft YaHei",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.75 system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Microsoft YaHei",sans-serif}
 .wrap{max-width:740px;margin:0 auto;padding:0 20px}
 nav{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);font-size:14px}
 nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--accent)}
@@ -180,7 +180,7 @@ h1{font-size:clamp(28px,4.6vw,40px);line-height:1.18;margin:0 0 14px;font-weight
 .summary{font-size:19px;line-height:1.65;margin:0 0 30px;color:var(--ink)}
 .cover{display:block;position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0 0 36px;color:var(--rc);background:color-mix(in srgb,var(--rc) 11%,var(--surface))}
 .cover svg{position:absolute;inset:0;width:100%;height:100%}
-.cover .cap{position:absolute;right:12px;bottom:10px;font-size:12px;opacity:.8}
+.cover .cap{position:absolute;right:12px;bottom:10px;font-size:12px}
 .cover .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(10,12,16,.72)}
 .cover .play::after{content:"";position:absolute;left:25px;top:20px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
 .body h2{font-size:21px;line-height:1.35;margin:40px 0 12px;font-weight:600}
@@ -238,7 +238,8 @@ def _footer(langs):
 # Shows the edition the reader picked in the gallery (same site, same storage key), else the browser language.
 LANG_JS = """<script>(function(){var b=document.querySelectorAll('.langs button'),a=[].map.call(b,function(x){return x.dataset.l});
 function set(l){if(a.indexOf(l)<0)l='en';[].forEach.call(document.querySelectorAll('[data-lang]'),function(e){e.hidden=e.dataset.lang!==l});
-[].forEach.call(b,function(x){x.setAttribute('aria-pressed',x.dataset.l===l)});document.documentElement.lang={en:'en',cn:'zh-CN',ja:'ja',ko:'ko'}[l]}
+[].forEach.call(b,function(x){x.setAttribute('aria-pressed',x.dataset.l===l)});document.documentElement.lang={en:'en',cn:'zh-CN',ja:'ja',ko:'ko'}[l];
+var g=document.querySelector('.langs');if(g)g.setAttribute('aria-label',{en:'Language',cn:'语言',ja:'言語',ko:'언어'}[l])}
 var s=null;try{s=localStorage.getItem('awesome-limx-lang')}catch(e){}var n=(navigator.language||'en').toLowerCase();
 set(s||(n.indexOf('zh')===0?'cn':n.indexOf('ja')===0?'ja':n.indexOf('ko')===0?'ko':'en'));
 [].forEach.call(b,function(x){x.onclick=function(){set(x.dataset.l);try{localStorage.setItem('awesome-limx-lang',x.dataset.l)}catch(e){}}})})();</script>"""
@@ -252,6 +253,7 @@ def _head(title, desc, url, site, image=None):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <title>%s</title>
 <meta name="description" content="%s">
 <link rel="canonical" href="%s">
@@ -262,7 +264,6 @@ def _head(title, desc, url, site, image=None):
 <meta property="og:url" content="%s">
 <meta property="og:image" content="%s/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>%s</style>
 </head>
 <body>
