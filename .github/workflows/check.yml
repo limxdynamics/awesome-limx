@@ -45,6 +45,8 @@ jobs:
         run: python scripts/check_list.py
       - name: Check that the gallery builds (videos, thumbnails, featured ids)
         run: python scripts/build_gallery.py --strict
+      - name: Check gallery search regressions
+        run: node scripts/test_search.mjs
 
   links:
     name: External links

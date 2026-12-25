@@ -826,6 +826,132 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
   };
 })();
 </script>
+<script>/*
+ * Client-side search for the generated Awesome LimX gallery.
+ *
+ * This file is inlined into docs/index.html by scripts/build_gallery.py and
+ * is also imported by scripts/test_search.mjs.
+ *
+ * Search runs entirely in the browser. Instead of matching the raw query as
+ * a literal substring, normalize both sides (case, width, punctuation) and
+ * expand known concepts (e.g. stair / stairs / staircase / 楼梯 / 台阶).
+ * A query is the AND of its concept groups and remaining literal terms.
+ */
+(function (root, factory) {
+  "use strict";
+  if (typeof module === "object" && module.exports) module.exports = factory();
+  else root.AwesomeSearch = factory();
+})(typeof globalThis !== "undefined" ? globalThis : this, function () {
+  "use strict";
+
+  // One inner array is one concept. Any alias in a query satisfies the same
+  // concept in an item's searchable text. Keep variants here rather than
+  // special-casing entry IDs so new stair projects inherit the behaviour.
+  var CONCEPTS = [
+    [
+      "楼梯", "楼梯间", "台阶", "阶梯", "梯级", "階梯", "階段",
+      "爬楼", "爬楼梯", "上楼梯", "下楼梯", "上下楼", "上下楼梯",
+      "登塔", "登高",
+      "stair", "stairs", "staircase", "staircases", "stairway", "stairways",
+      "stair climbing", "stair-climbing", "stair climb", "stairs climb",
+      "stairs climbing", "climbing stairs", "climb stairs", "climbed stairs",
+      "climbing the stairs", "climb the stairs", "upstairs", "downstairs",
+      "climb", "climbs", "climbed", "climbing",
+      "계단"
+    ]
+  ];
+
+  function normalize(value) {
+    return String(value == null ? "" : value)
+      .replace(/<[^>]+>/g, " ")
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}+#]+/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  var GROUP_FORMS = CONCEPTS.map(function (group) {
+    return group.map(normalize).filter(Boolean);
+  });
+  var ALIASES = [];
+  GROUP_FORMS.forEach(function (group, index) {
+    group.forEach(function (alias) {
+      ALIASES.push({ index: index, text: alias });
+    });
+  });
+  // Longest first so "staircase" and "climbing stairs" are consumed before
+  // their shorter alternatives.
+  ALIASES.sort(function (a, b) { return b.text.length - a.text.length; });
+
+  function isWordBoundary(text, start, end) {
+    return (start === 0 || text.charAt(start - 1) === " ") &&
+      (end === text.length || text.charAt(end) === " ");
+  }
+
+  function parseQuery(query) {
+    var rest = normalize(query);
+    var groups = [];
+    ALIASES.forEach(function (alias) {
+      var start = rest.indexOf(alias.text);
+      while (start >= 0) {
+        var end = start + alias.text.length;
+        // Do not pull aliases out of the middle of English words: "faststair"
+        // is a project name, not the words "fast stair".
+        if (!/^[\x00-\x7F]+$/.test(alias.text) || isWordBoundary(rest, start, end)) {
+          rest = rest.slice(0, start) + " " + rest.slice(end);
+          if (groups.indexOf(alias.index) < 0) groups.push(alias.index);
+          start = rest.indexOf(alias.text);
+        } else {
+          start = rest.indexOf(alias.text, start + 1);
+        }
+      }
+    });
+    return { groups: groups, terms: rest.split(/\s+/).filter(Boolean) };
+  }
+
+  // Index every localization, not just the current one. A Chinese visitor
+  // can search an English paper title and vice versa. Also index the section,
+  // type and feature labels so "楼梯 视频" and "楼梯 导航" behave as expected.
+  function hay(item, data) {
+    var parts = [];
+    Object.keys(item.t || {}).forEach(function (lang) {
+      var t = item.t[lang] || {};
+      parts.push(t.name, t.desc, t.author, t.sub, t.type, t.sim);
+    });
+    var sections = data && data.sections;
+    if (sections) {
+      Object.keys(sections).forEach(function (lang) {
+        if (sections[lang] && sections[lang][item.section]) parts.push(sections[lang][item.section]);
+      });
+    }
+    parts.push((item.robots || []).join(" "), item.year || "", item.type || "");
+    if (item.video) parts.push("video", "视频", "動画", "영상", "With video", "有视频", "動画あり", "영상 있음");
+    if (item.sim) parts.push("sim", "simulation", "仿真", "シミュレーション", "시뮬레이션");
+    return normalize(parts.join(" "));
+  }
+
+  function matches(item, query, data) {
+    var parsed = parseQuery(query);
+    if (!parsed.groups.length && !parsed.terms.length) return true;
+    var h = hay(item, data);
+    for (var i = 0; i < parsed.groups.length; i++) {
+      var forms = GROUP_FORMS[parsed.groups[i]];
+      var found = false;
+      for (var j = 0; j < forms.length; j++) {
+        if (h.indexOf(forms[j]) >= 0) { found = true; break; }
+      }
+      if (!found) return false;
+    }
+    for (var k = 0; k < parsed.terms.length; k++) {
+      if (h.indexOf(parsed.terms[k]) < 0) return false;
+    }
+    return true;
+  }
+
+  return { concepts: CONCEPTS, normalize: normalize, parseQuery: parseQuery, hay: hay, matches: matches };
+});
+</script>
 <script>
 (function () {
   "use strict";
@@ -839,7 +965,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "Gallery", list: "Full list on GitHub", discuss: "Want to leave a comment?", community: "Join the community", h1: "What people build with LimX robots",
       lead: "ETH Zurich has TRON1 walking nimbly across sparse footholds, Shanghai University has a wheeled TRON1 climbing stairs blind, and a developer uses a local vision-language model to direct TRON2 to pick and place in simulation. Here are 100+ projects and papers built on LimX robots: filter by robot, and some come with demo videos.", disc: "Entries come from public sources and do not imply endorsement by LimX Dynamics.",
       all: "All robots", allCats: "All categories", real: "Real robot only", video: "With video",
-      search: "Search names, methods, authors", count: "{n} shown", clear: "Clear filters", featured: "Watch first", potmSoon: "Coming soon", potmSoonSum: "Each month we pick one project built on a LimX robot and write it up in depth: the problem, what the team did, what came out of it and how to try it yourself. The first pick is on its way.", potmNominate: "Suggest a project", potm: "Project of the month", potmRead: "Read the story", potmPast: "Past picks",
+      search: "Search names, methods, authors, keywords", count: "{n} shown", clear: "Clear filters", featured: "Watch first", potmSoon: "Coming soon", potmSoonSum: "Each month we pick one project built on a LimX robot and write it up in depth: the problem, what the team did, what came out of it and how to try it yourself. The first pick is on its way.", potmNominate: "Suggest a project", potm: "Project of the month", potmRead: "Read the story", potmPast: "Past picks",
       empty: "Nothing matches these filters.", play: "Play video", close: "Close", openOn: "Open on {p}",
       multi: "Multi-robot", multiTip: "A general project: LimX robots are one of several it supports", none: "No single robot", sim: "sim", illus: "Illustration",
       types: { code: "Code", tutorial: "Tutorial", paper: "Paper", news: "News" },
@@ -848,7 +974,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "图库", list: "GitHub 上的完整列表", discuss: "想要留言？", community: "加入社群", h1: "大家用 LimX 机器人做了什么",
       lead: "苏黎世联邦理工让 TRON1 在稀疏落脚点上敏捷行走，上海大学让轮足 TRON1 盲爬楼梯，还有开发者用本地视觉语言模型在仿真里指挥 TRON2 抓放……这里汇编了 100+ 个基于 LimX 机器人的项目与论文，可按机型筛选，部分附演示视频。", disc: "收录内容均来自公开来源，不代表逐际动力的背书。",
       all: "全部机型", allCats: "全部分类", real: "只看实机", video: "有视频",
-      search: "搜索名称、方法、作者", count: "显示 {n} 项", clear: "清除筛选", featured: "先看这些", potmSoon: "即将揭晓", potmSoonSum: "每个月我们会挑选一个基于 LimX 机器人的项目做深度介绍：它要解决什么问题、团队做了什么、效果如何，以及怎样自己动手复现。第一期正在准备中。", potmNominate: "推荐项目", potm: "本月精选", potmRead: "阅读全文", potmPast: "往期精选",
+      search: "搜索名称、方法、作者、关键词", count: "显示 {n} 项", clear: "清除筛选", featured: "先看这些", potmSoon: "即将揭晓", potmSoonSum: "每个月我们会挑选一个基于 LimX 机器人的项目做深度介绍：它要解决什么问题、团队做了什么、效果如何，以及怎样自己动手复现。第一期正在准备中。", potmNominate: "推荐项目", potm: "本月精选", potmRead: "阅读全文", potmPast: "往期精选",
       empty: "没有符合这些条件的项目。", play: "播放视频", close: "关闭", openOn: "在 {p} 打开",
       multi: "多机型", multiTip: "通用项目：LimX 机型是它支持的多款机器人之一", none: "不针对具体机型", sim: "仿真", illus: "示意图",
       types: { code: "代码", tutorial: "教程", paper: "论文", news: "报道" },
@@ -857,7 +983,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "ギャラリー", list: "GitHub の全リスト", discuss: "コメントしたい方はこちら", community: "コミュニティに参加", h1: "LimX のロボットでみんなが作ったもの",
       lead: "チューリッヒ工科大学は TRON1 でまばらな足場を軽快に歩かせ、上海大学は車輪脚型 TRON1 に視覚なしで階段を登らせ、ある開発者はローカルの視覚言語モデルでシミュレーション内の TRON2 にピック＆プレースを指示しています。LimX のロボットを使ったプロジェクトと論文を 100 件以上集めました。機種で絞り込め、一部にはデモ動画があります。", disc: "掲載内容はすべて公開情報に基づくもので、LimX Dynamics による推奨を意味するものではありません。",
       all: "すべての機種", allCats: "すべてのカテゴリ", real: "実機のみ", video: "動画あり",
-      search: "名前・手法・作者で検索", count: "{n} 件を表示", clear: "絞り込みを解除", featured: "まずはこちら", potmSoon: "近日公開", potmSoonSum: "毎月、LimX のロボットを使ったプロジェクトを一つ選んで詳しく紹介します。解こうとした課題、チームの取り組み、得られた結果、そして自分で試す方法まで。第一回を準備中です。", potmNominate: "プロジェクトを推薦", potm: "今月のプロジェクト", potmRead: "記事を読む", potmPast: "過去のピック",
+      search: "名前・手法・作者・キーワードで検索", count: "{n} 件を表示", clear: "絞り込みを解除", featured: "まずはこちら", potmSoon: "近日公開", potmSoonSum: "毎月、LimX のロボットを使ったプロジェクトを一つ選んで詳しく紹介します。解こうとした課題、チームの取り組み、得られた結果、そして自分で試す方法まで。第一回を準備中です。", potmNominate: "プロジェクトを推薦", potm: "今月のプロジェクト", potmRead: "記事を読む", potmPast: "過去のピック",
       empty: "条件に合うプロジェクトはありません。", play: "動画を再生", close: "閉じる", openOn: "{p} で開く",
       multi: "複数機種", multiTip: "汎用プロジェクト：LimX のロボットは対応機種の一つです", none: "特定の機種なし", sim: "sim", illus: "イメージ図",
       types: { code: "コード", tutorial: "チュートリアル", paper: "論文", news: "報道" },
@@ -866,7 +992,7 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
       gallery: "갤러리", list: "GitHub 전체 목록", discuss: "의견을 남기고 싶으신가요?", community: "커뮤니티 참여", h1: "사람들이 LimX 로봇으로 만든 것들",
       lead: "취리히 연방공대는 TRON1으로 드문드문한 발판 위를 민첩하게 걷게 했고, 상하이대학교는 바퀴 다리형 TRON1이 시각 없이 계단을 오르게 했으며, 한 개발자는 로컬 비전-언어 모델로 시뮬레이션 속 TRON2에 집기와 놓기를 지시합니다. LimX 로봇 기반 프로젝트와 논문 100건 이상을 모았습니다. 기종별로 거를 수 있고, 일부는 데모 영상이 있습니다.", disc: "수록 내용은 모두 공개 출처에서 가져온 것이며, LimX Dynamics의 보증을 의미하지 않습니다.",
       all: "전체 기종", allCats: "전체 분류", real: "실제 로봇만", video: "영상 있음",
-      search: "이름, 방법, 저자로 검색", count: "{n}건 표시", clear: "필터 지우기", featured: "먼저 볼 것", potmSoon: "곧 공개", potmSoonSum: "매달 LimX 로봇으로 만든 프로젝트 하나를 골라 깊이 있게 소개합니다. 풀려던 문제, 팀이 한 일, 결과, 그리고 직접 따라 해 보는 방법까지. 첫 번째 선정작을 준비하고 있습니다.", potmNominate: "프로젝트 추천", potm: "이달의 프로젝트", potmRead: "기사 읽기", potmPast: "지난 선정작",
+      search: "이름, 방법, 저자, 키워드로 검색", count: "{n}건 표시", clear: "필터 지우기", featured: "먼저 볼 것", potmSoon: "곧 공개", potmSoonSum: "매달 LimX 로봇으로 만든 프로젝트 하나를 골라 깊이 있게 소개합니다. 풀려던 문제, 팀이 한 일, 결과, 그리고 직접 따라 해 보는 방법까지. 첫 번째 선정작을 준비하고 있습니다.", potmNominate: "프로젝트 추천", potm: "이달의 프로젝트", potmRead: "기사 읽기", potmPast: "지난 선정작",
       empty: "조건에 맞는 프로젝트가 없습니다.", play: "영상 재생", close: "닫기", openOn: "{p}에서 열기",
       multi: "다기종", multiTip: "범용 프로젝트: LimX 로봇은 지원 기종 중 하나입니다", none: "특정 기종 없음", sim: "sim", illus: "일러스트",
       types: { code: "코드", tutorial: "튜토리얼", paper: "논문", news: "보도" },
@@ -916,21 +1042,13 @@ dialog::backdrop { background: rgba(5, 7, 10, .82); }
     return item.urls[0] || REPO;
   }
   function kindOf(label) { return String(label || "").replace(/\s*\(.*$/, "").toLowerCase(); }
-  function hay(item) {
-    var t = item.t[st.lang], e = item.t.en;
-    return (t.name + " " + t.desc + " " + t.author + " " + t.sub + " " + e.desc + " " + e.sub + " " + item.robots.join(" ") + " " + item.year)
-      .replace(/<[^>]+>/g, " ").toLowerCase();
-  }
   function matches(item, skip) {
     if (skip !== "robot" && st.robot && item.robots.indexOf(st.robot) < 0) return false;
     if (st.cat !== "" && String(item.section) !== st.cat) return false;
     if (st.type && item.type !== st.type) return false;
     if (st.real && item.sim) return false;
     if (st.vid && !item.video) return false;
-    if (st.q) {
-      var h = hay(item), words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
-      for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) < 0) return false;
-    }
+    if (st.q && !window.AwesomeSearch.matches(item, st.q, D)) return false;
     return true;
   }
   function filtered() { return !!(st.robot || st.cat !== "" || st.type || st.real || st.vid || st.q); }
