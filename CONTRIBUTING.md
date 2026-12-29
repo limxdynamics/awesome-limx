@@ -1,6 +1,6 @@
 # Contributing
 
-[中文](CONTRIBUTING_cn.md)
+[中文](CONTRIBUTING_cn.md) | [日本語](CONTRIBUTING_ja.md)
 
 Thanks for sharing your work. This list is useful only if every entry points to something real that people can check.
 
