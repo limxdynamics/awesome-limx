@@ -31,28 +31,28 @@
 
 | [**TRON1**](robots/TRON1_ko.md) | [**TRON2**](robots/TRON2_ko.md) | [**Oli**](robots/Oli_ko.md) | [**Luna**](robots/Luna_ko.md) |
 |:---:|:---:|:---:|:---:|
-| 88개 | 37개 | 27개 | 2개 |
+| 93개 | 46개 | 36개 | 4개 |
 
 </div>
 
 ## 목차
 
 - [시작하기 전에](#시작하기-전에)
-- [보행 및 전신 제어](#보행-및-전신-제어) — 48
+- [보행 및 전신 제어](#보행-및-전신-제어) — 57
   - [지형 및 인지 기반 보행](#지형-및-인지-기반-보행)
   - [강화학습 훈련 및 실기 전이](#강화학습-훈련-및-실기-전이)
   - [모델 기반 제어](#모델-기반-제어)
   - [모션 트래킹 및 리타게팅](#모션-트래킹-및-리타게팅)
-- [인지 및 내비게이션](#인지-및-내비게이션) — 12
+- [인지 및 내비게이션](#인지-및-내비게이션) — 13
 - [매니퓰레이션](#매니퓰레이션) — 11
-- [임바디드 AI](#임바디드-ai) — 11
-- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 30
+- [임바디드 AI](#임바디드-ai) — 15
+- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 36
   - [학습 프레임워크](#학습-프레임워크)
   - [시뮬레이션 및 환경](#시뮬레이션-및-환경)
   - [배포 및 제어](#배포-및-제어)
   - [모델 및 모션 데이터](#모델-및-모션-데이터)
 - [교육 및 대회](#교육-및-대회) — 17
-- [산업 적용](#산업-적용) — 16
+- [산업 적용](#산업-적용) — 17
   - [기업 오픈소스](#기업-오픈소스)
   - [수상 및 인정](#수상-및-인정)
 - [기종별](#기종별)
@@ -78,12 +78,15 @@
 
 ## 보행 및 전신 제어
 
-_48개 (4개 그룹): 논문 18 · 코드 30_
+_57개 (4개 그룹): 논문 20 · 코드 37_
 
 ### 지형 및 인지 기반 보행
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tgi-on-eden"></a>**TGI on Eden**: Terrain-Grounded Imagination을 Eden과 Genesis로 이식해 AMD GPU에서 계단과 험지 보행을 구현 | `Oli`&nbsp;*sim* | [MertEcevit-ops](https://github.com/MertEcevit-ops) | 2026 | 코드 | [코드](https://github.com/MertEcevit-ops/terrain-grounded-imagination) |
+| <a id="p-ga-phl-reproduction"></a>**GA-PHL Reproduction**: GA-PHL의 지형 U-Net과 보행 정책을 재현하고 2초 지형 기억 확장을 추가 | `Oli`&nbsp;*sim* | [oimran99](https://github.com/oimran99) | 2026 | 코드 | [코드](https://github.com/oimran99/reproduction-locomotion) |
+| <a id="p-tron2a-perceptive-deploy"></a>**TRON2A Perceptive Deploy**: 공식 배포 스택에 휠풋용 깊이 카메라 지형 컨트롤러를 추가해 MuJoCo에서 계단, 틈과 막대를 통과 | `TRON2`&nbsp;*sim* | [Lkaho](https://github.com/Lkaho) | 2026 | 코드 | [코드](https://github.com/Lkaho/tron2a-perceptive-deploy) |
 | <a id="p-ame-2"></a>**AME-2**: 어텐션 기반 지도 인코딩으로 드문 발판에서도 민첩하고 일반화된 인지 보행 | `TRON1`&nbsp;<sub>다기종</sub> | [ETH Zurich RSL](https://rsl.ethz.ch) | 2026 | 논문 | [프로젝트](https://sites.google.com/leggedrobotics.com/ame-2)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2601.08485) |
 | <a id="p-faststair"></a>**FastStair**: 모델 기반 발판 계획과 강화학습을 결합해 계단을 달려 오름 | `Oli` | HIT, LimX et al. | 2026 | 논문 | [프로젝트](https://npcliu.github.io/FastStair)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2601.10365)&nbsp;·&nbsp;[영상](https://youtu.be/SoLBK7VEGDo) |
 | <a id="p-steppingstonelocomotion"></a>**SteppingStoneLocomotion**: 3단계 PPO 커리큘럼으로 징검돌 건너기: 블라인드, 깊이 시각, 상태 추정기 순서 | `TRON1`&nbsp;*sim* | [Yiyou6](https://github.com/Yiyou6) | 2026 | 코드 | [코드](https://github.com/Yiyou6/SteppingStoneLocomotion)&nbsp;·&nbsp;[영상](https://www.youtube.com/watch?v=vs608-L7kl0) |
@@ -100,6 +103,7 @@ _48개 (4개 그룹): 논문 18 · 코드 30_
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tron1-rl-getup"></a>**TRON1 RL Get-Up**: 교사-학생 강화학습으로 휠풋 넘어짐 회복 정책을 학습하고 ONNX로 내보내 MuJoCo에서 검증 | `TRON1`&nbsp;*sim* | [shanzhetong](https://github.com/shanzhetong) | 2026 | 코드 | [코드](https://github.com/shanzhetong/tron1-rl-getup) |
 | <a id="p-c3-lorm"></a>**C3-LoRM**: 명령 조건부 저랭크 변조로 휠-레그 로봇의 주행·보행·점프·험지 주파를 하나의 정책으로 구현, 실기에 제로샷 배포 | `TRON1` | HIT Shenzhen, Zhongguancun Academy | 2026 | 논문 | [논문](https://arxiv.org/abs/2612.11178) |
 | <a id="p-hu-d03-rl-kaggle"></a>**HU_D03 RL on a Free GPU**: 이전 세대 Oli 모델용 보행·모션 트래킹 정책, Kaggle 무료 GPU로 mjlab에서 학습 | `Oli`&nbsp;*sim* | [nht-cyb](https://github.com/nht-cyb) | 2026 | 코드 | [코드](https://github.com/nht-cyb/hu_d03_rl) |
 | <a id="p-biped-rl-with-pathfinding"></a>**Biped RL with Pathfinding**: 사용자 정의 목표와 경로 탐색을 갖춘 Isaac Lab 학습 환경 | `TRON1`&nbsp;*sim* | [shandilya1998](https://github.com/shandilya1998) | 2026 | 코드 | [코드](https://github.com/singhaman1750/biped-rl-isaaclab-iisc) |
@@ -137,6 +141,11 @@ _48개 (4개 그룹): 논문 18 · 코드 30_
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-emr"></a>**EMR**: CPU에서 인체 동작을 14종 휴머노이드와 8종 로봇 손으로 리타게팅하며 스트리밍 원격조작 지원 | `Oli`&nbsp;*sim*&nbsp;<sub>다기종</sub> | Southeast University, MBZUAI | 2026 | 코드 | [프로젝트](https://rcl-robotics.github.io/emr-project/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.03948)&nbsp;·&nbsp;[코드](https://github.com/Beat-in-our-hearts/EMR) |
+| <a id="p-canonmimic"></a>**CanonMimic**: 15종 휴머노이드로 학습하고 본 적 없는 8종 로봇에서 제로샷 평가한 범용 모션 트래커 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [seerier](https://github.com/seerier) | 2026 | 코드 | [프로젝트](https://canonmimic.github.io)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[코드](https://github.com/seerier/CanonMimic) |
+| <a id="p-ura"></a>**URA**: 몇 분의 실기 롤아웃으로 휴머노이드 모션 트래커를 개선하고 다섯 로봇 플랫폼에서 검증 | `Oli` | Galbot, Shandong University, HKU et al. | 2026 | 논문 | [프로젝트](https://ura-humanoid.github.io/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.29055) |
+| <a id="p-xretarget"></a>**XRetarget**: 기하 제약 아래 링크 방향과 발바닥 접촉 타이밍을 전이해 여섯 휴머노이드 간 동작을 리타게팅 | `Oli`&nbsp;*sim* | NUDT, HKU et al. | 2026 | 논문 | [프로젝트](https://sakuborder.github.io/XRetarget/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.23821) |
+| <a id="p-oli-ramwong"></a>**Oli Ramwong**: 태국 람웡 춤 영상을 GVHMR과 GMR로 31관절 휴머노이드에 리타게팅하며 Kaggle 노트북 포함 | `Oli`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | 코드 | [코드](https://github.com/supat-roong/oli-ramwong-public) |
 | <a id="p-tron1-learning-from-human"></a>**TRON1 Learning from Human**: CMU 모션 캡처로 Isaac Sim에서 휠풋 점프를 학습하고, 같은 정책을 재학습 없이 MuJoCo에서 실행 | `TRON1`&nbsp;*sim* | [Shukashuki](https://github.com/Shukashuki) | 2026 | 코드 | [코드](https://github.com/Shukashuki/tron1-learning-from-human) |
 | <a id="p-any2any"></a>**Any2Any**: 사전학습된 전신 모션 트래킹 모델을 적은 적응으로 새 휴머노이드에 이전 | `Oli` `Luna` | LimX | 2026 | 코드 | [논문](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[코드](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-chip-for-oli"></a>**CHIP for Oli**: 적응형 컴플라이언스 모션 트래킹 CHIP 이식판, mjlab에서 학습 | `Oli`&nbsp;*sim* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | 코드 | [코드](https://github.com/Matt14-mander/chip-oli) |
@@ -150,10 +159,11 @@ _48개 (4개 그룹): 논문 18 · 코드 30_
 
 ## 인지 및 내비게이션
 
-_12개: 논문 2 · 코드 10_
+_13개: 논문 3 · 코드 10_
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-robot-friendly-building-retrofit"></a>**Robot-Friendly Building Retrofit**: 5층 사무실을 개조해 TRON1, T300, Go2가 순차적으로 지도 작성과 운용을 할 수 있게 함 | `TRON1` | M3 Systems, Kyung Hee University | 2026 | 논문 | [논문](https://doi.org/10.7315/cde.2026.476) |
 | <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**: ROS Noetic 기반 3D LiDAR SLAM, 동적 보행자 회피 내비게이션, 휠풋 강화학습 보행 시뮬레이션 | `TRON1`&nbsp;*sim* | [lilivid](https://github.com/lilivid), Chongqing University | 2026 | 코드 | [코드](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**: Isaac Lab에서 상위 내비게이션 정책만 RL로 학습하고 기존 보행 정책을 재사용 | `TRON1`&nbsp;*sim* | [jongbob1918](https://github.com/jongbob1918) | 2026 | 코드 | [코드](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**: 평면 주행, 층 전환, 계단 주행을 하나의 미션으로 운영 (한국어) | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | 코드 | [코드](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
@@ -187,10 +197,14 @@ _11개: 논문 5 · 코드 6_
 
 ## 임바디드 AI
 
-_11개: 논문 2 · 코드 9_
+_15개: 논문 2 · 코드 13_
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tron2-blue-box-qr-scan-policy"></a>**TRON2 Blue-Box QR Scan Policy**: 물품을 분류하고 QR 코드를 스캔해 컨베이어에 올려놓는 OpenPI Pi0.5 체크포인트 | `TRON2` | [voniu](https://huggingface.co/voniu) | 2026 | 코드 | [모델](https://huggingface.co/voniu/tron2-blue-box-qr-scan-pi05) |
+| <a id="p-fast-rua-tron2"></a>**Fast-RUA for TRON2**: Fast-RUA를 양팔 로봇에 연결해 RGB-D 인식, SAM3 세그멘테이션, 동작 브리지, 에피소드 재생을 추가 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | 코드 | [코드](https://github.com/bcTiann/Fast-RUA-TRON2) |
+| <a id="p-fast-rua-duplex-on-tron2"></a>**Fast-RUA Duplex on TRON2**: 양팔 시뮬레이션 파지 작업에서 모델 출력과 로봇 동작을 겹쳐 실행 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | 코드 | [코드](https://github.com/zengxiong111/Fast-RUA-Duplex-TRON2) |
+| <a id="p-parallax"></a>**Parallax**: 동결된 VLM을 쓰는 학습 없는 시각 선택 조작 하네스, MuJoCo에서 양팔 로봇으로 평가 | `TRON2`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [trantor2nd](https://github.com/trantor2nd) | 2026 | 코드 | [코드](https://github.com/trantor2nd/Parallax) |
 | <a id="p-oli-via"></a>**Oli Voice Interaction App**: 탑재된 Jetson Orin NX에서 오프라인 음성 대화, SDK 오디오 API로 Whisper·로컬 LLM·Piper TTS 연결 | `Oli` | [VonBoltStudios](https://github.com/VonBoltStudios) | 2026 | 코드 | [코드](https://github.com/VonBoltStudios/oli-via) |
 | <a id="p-tron1-hermes-agent"></a>**Tron 1 Hermes Agent**: Mac에서 도는 자기 개선형 로컬 AI 에이전트가 MuJoCo에서 로봇을 조종 | `TRON1`&nbsp;*sim* | [justinsuo](https://github.com/justinsuo) | 2026 | 코드 | [코드](https://github.com/justinsuo/tron1-hermes-agent) |
 | <a id="p-agentic-locomanip"></a>**Agentic Loco-Manipulation**: 로컬 비전-언어 모델이 로봇 도구를 호출해 이동과 픽앤플레이스를 계획하고, 다리는 공식 WF_TRON2A 정책으로 제어. 무료 Kaggle 노트북에서 실행 가능 | `TRON2`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | 코드 | [코드](https://github.com/supat-roong/agentic-locomanip)&nbsp;·&nbsp;[노트북](https://www.kaggle.com/code/supatroongpraiwan/agentic-loco-manipulation-with-a-local-vlm) |
@@ -205,12 +219,14 @@ _11개: 논문 2 · 코드 9_
 
 ## 도구, 시뮬레이션 및 SDK
 
-_도구 30개 (4개 그룹)_
+_도구 36개 (4개 그룹)_
 
 ### 학습 프레임워크
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-rl-robot-lab"></a>**RL Robot Lab**: 8자유도 이족 보행 커리큘럼, 보상 도구, 실험 추적을 갖춘 다로봇 RL 랩 | `TRON1`&nbsp;<sub>다기종</sub> | [frenb](https://github.com/frenb) | 2026 | [코드](https://github.com/frenb/rl-robotlab) |
+| <a id="p-rapidwm-wheel-legged-rl"></a>**RapidWM Wheel-Legged RL**: 로봇마다 설정 파일 하나로 동작하는 월드 모델 RL 프레임워크, 휠레그 9종에서 검증 (중국어) | `TRON1` `TRON2`&nbsp;<sub>다기종</sub> | [RadiantForever](https://github.com/RadiantForever) | 2026 | [프로젝트](https://radiantforever.github.io/RapidWM_WheelLeg_RL/)&nbsp;·&nbsp;[코드](https://github.com/RadiantForever/RapidWM_WheelLeg_RL) |
 | <a id="p-eden"></a>**Eden**: 에이전트 네이티브 로봇 학습 프레임워크로, Oli 학습 태스크·보행 정책·리타기팅과 LimX SDK를 통한 실기 배포를 제공 | `Oli`&nbsp;<sub>다기종</sub> | [embodied-ai-nexus](https://github.com/embodied-ai-nexus) | 2026 | [코드](https://github.com/embodied-ai-nexus/Eden)&nbsp;·&nbsp;[데이터셋](https://huggingface.co/datasets/Kashu7100/eden_assets/tree/main/humanoids/limx_oli) |
 | <a id="p-tron1-rl-mjlab"></a>**TRON1 RL on mjlab**: mjlab에서 휠풋 보행을 학습하고 ONNX로 내보내기 | `TRON1` | [Xinchen Yao](https://github.com/hoscy) | 2025 | [코드](https://github.com/hoscy/tron1-rl-mjlab) |
 | <a id="p-leggedgym-ex"></a>**LeggedGym-Ex**: Genesis, Isaac Gym, Isaac Sim에서 돌아가는 legged_gym | `TRON1`&nbsp;<sub>다기종</sub> | [Yasen Jia](https://github.com/lupinjia) | 2024 | [코드](https://github.com/lupinjia/LeggedGym-Ex) |
@@ -220,6 +236,8 @@ _도구 30개 (4개 그룹)_
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-tron2-dual-arm-sim-lab"></a>**TRON2 Dual-Arm Sim Lab**: MuJoCo에서 DACH 양팔과 머리 궤적 추종을 실행하고 SDK 관절 상태 순서와 타이밍을 검증 (중국어) | `TRON2`&nbsp;*sim* | [wtgst1122](https://github.com/wtgst1122) | 2026 | [코드](https://github.com/wtgst1122/tron2-sim-lab) |
+| <a id="p-roqsim"></a>**roqsim**: 플러그인 기반 MuJoCo 시뮬레이터, 다른 로봇 외에 Oli 전용 보행 플러그인·정책·장면 내장 | `Oli`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [cps-test-lab](https://github.com/cps-test-lab) | 2026 | [코드](https://github.com/cps-test-lab/roqsim) |
 | <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**: 공식 양팔 매니퓰레이션 컨트롤러를 QEMU에서 실행하고 MoveJ, MoveL, Servo 명령으로 MuJoCo나 Isaac Sim을 구동하는 시뮬레이션 브리지 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2-mani-sim) |
 | <a id="p-revobench-tron2"></a>**RevoBench-TRON2**: RevoBench용 TRON2 양팔 Revo3 손 구성. 촉각 센싱을 지원하며 Isaac Sim에서 32개 장면을 모두 다룸 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**: 공식 TRON2A 양팔 매니퓰레이션 컨트롤러를 Isaac Sim 모터 시뮬레이터에서 실행하고 MuJoCo 버전과 비교 검증 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2_manipulation_isaac) |
@@ -235,7 +253,9 @@ _도구 30개 (4개 그룹)_
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
-| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**: 양팔 그리퍼 버전용 브라우저 티칭 펜던트. TCP 드래그, 관절·머리 제어, 프리셋 지원, 실기에서 검증 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [코드](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-tenstorrent-p150-ports"></a>**Tenstorrent P150 Ports**: 공식 PF_TRON1A와 SF_TRON2A 보행 정책을 Blackhole P150B 오프라인 추론용으로 이식 | `TRON1` `TRON2` | [Haverbex](https://huggingface.co/Haverbex) | 2026 | [모델 (TRON1)](https://huggingface.co/Haverbex/TRON1-PointFoot-P150)&nbsp;·&nbsp;[모델 (TRON2)](https://huggingface.co/Haverbex/TRON2-SoleFoot-P150) |
+| <a id="p-stator-teleop"></a>**Stator Teleop**: PICO와 Manus 프로파일을 갖춘 원격조작 콘솔 및 리타게팅 계층, Wuji Hand 2를 장착한 양팔 로봇 지원 | `TRON2` | [YAnG-0419](https://github.com/YAnG-0419) | 2026 | [코드](https://github.com/YAnG-0419/skydivo-teleop) |
+| <a id="p-tron2-pose-studio"></a>**Tron2 GUI**: 양팔 경로 계획, 고정식·이동식 로봇 제어, Isaac Lab 작업을 한곳에 모은 브라우저 작업 공간 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [코드](https://github.com/bcTiann/tron2-gui) |
 | <a id="p-limx-oli-digital-twin"></a>**Oli Digital Twin**: 저수준 SDK로 실기 상태를 읽어 RViz2에 표시하고 관절 상태·IMU·TF를 발행하는 ROS 2 디지털 트윈 | `Oli` | [t-spilker](https://github.com/t-spilker) | 2026 | [코드](https://github.com/t-spilker/limx-oli-digital-twin) |
 | <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**: 같은 제어기를 MuJoCo와 휠풋 실기에서 실행해 모델 기반 제어와 강화학습 정책을 비교 | `TRON1` | [Centro E. Piaggio, University of Pisa](https://github.com/CentroEPiaggio) | 2026 | [코드](https://github.com/CentroEPiaggio/tron1_ws) |
 | <a id="p-tron2_monitor"></a>**TRON2 Monitor**: 동작 시각화, 정책 텔레메트리, 상태 추정, 외력 모니터링을 갖춘 ROS 2 모니터링·진단 프레임워크 | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [코드](https://github.com/Matt14-mander/TRON2_Monitor) |
@@ -283,7 +303,7 @@ _17개: 논문 2 · 코드 14 · 튜토리얼 1_
 
 ## 산업 적용
 
-_16개 (2개 그룹)_
+_17개 (2개 그룹)_
 
 LimX 로봇이 관련된 기업 오픈소스와 공개 수상 내역을 출처 링크와 함께 수록합니다. 설명은 링크된 출처의 내용을 요약한 것으로, 상업적 관계에 대한 LimX Dynamics의 표명이 아닙니다. 수록은 LimX가 해당 기업이나 제품을 보증한다는 뜻이 아닙니다.
 
@@ -291,7 +311,8 @@ LimX 로봇이 관련된 기업 오픈소스와 공개 수상 내역을 출처 �
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
-| <a id="p-versal"></a>**Versal**: 로봇 기종을 가리지 않는 범용 조작 모델, 실기 22개 태스크 제로샷 평가 | `TRON2`&nbsp;<sub>다기종</sub> | [LatentVerse](https://latentversetech.com) | 2026 | 코드 | [코드](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[보고서](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
+| <a id="p-asimov-sim"></a>**Asimov Sim**: 오픈소스 브라우저 시뮬레이터, Oli·Luna와 다른 네 휴머노이드의 보행 정책 제공 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | 코드 | [프로젝트](https://AsimovSim.com)&nbsp;·&nbsp;[코드](https://github.com/robot-ltd/asimov-sim) |
+| <a id="p-versal"></a>**Versal**: 로봇 기종을 가리지 않는 범용 조작 모델, 실기 22개 태스크 제로샷 평가 | `TRON2`&nbsp;<sub>다기종</sub> | [LatentVerse](https://latentversetech.com) | 2026 | 코드 | [코드](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[모델](https://huggingface.co/LatentVerseTech/versal9b)&nbsp;·&nbsp;[보고서](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**: 양팔 조작용 Pi0.5 학습 설정과 실시간 추론 | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | 코드 | [코드](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**: SFYG 팔 손목 카메라 마운트에 맞춰 조정한 로봇 모델 | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | 코드 | [코드](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-artefacts-tron1-nav2-newton"></a>**TRON1 Nav2 in Newton**: Newton 물리 시뮬레이터에서 Nav2 경로 추종 테스트 | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | 코드 | [코드](https://github.com/art-e-fact/tron-navigation-demo) |
@@ -299,7 +320,7 @@ LimX 로봇이 관련된 기업 오픈소스와 공개 수상 내역을 출처 �
 | <a id="p-safesentinel-sonic-for-oli"></a>**SONIC Training for Oli**: 31자유도 모델에서 GEAR-SONIC 전신 제어 학습, PICO VR 원격 조작 지원 | `Oli`&nbsp;*sim* | [SafeSentinel](https://github.com/safe-sentinel-co) | 2026 | 코드 | [코드](https://github.com/safe-sentinel-co/hu_d04_sonic_setup) |
 | <a id="p-anima-ros2-sim-net"></a>**ANIMA ROS 2 Simulation Network**: TRON1 이족 모델을 포함한 ROS 2·Gazebo 시뮬레이션 스택 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [RobotFlow Labs](https://github.com/RobotFlow-Labs) | 2026 | 코드 | [코드](https://github.com/RobotFlow-Labs/anima-ros2-sim-net) |
 | <a id="p-artefacts-tron1-workspace"></a>**TRON1 Artefacts Workspace**: Artefacts 로봇 테스트 플랫폼 기반 ROS 2·Gazebo 데모 | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | 코드 | [코드](https://github.com/art-e-fact/tron1-artefacts) |
-| <a id="p-openmind-om1-sim"></a>**OM1-sim**: 로봇 OS OM1용 Isaac Sim 환경, 휠풋 TRON1·Go2·G1 지원 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [OpenMind](https://github.com/OpenMind) | 2026 | 코드 | [코드](https://github.com/OpenMind/OM1-sim) |
+| <a id="p-openmind-om1-sim"></a>**OM-sim**: 로봇 OS OM1용 Isaac Sim 환경, 휠풋 TRON1·Go2·G1 지원 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [OpenMind](https://github.com/OpenMind) | 2026 | 코드 | [코드](https://github.com/OpenMind/OM-sim) |
 | <a id="p-phanthy-motus-driver"></a>**Phanthy Motus Drivers**: 4Paradigm 임바디드 AI 플랫폼 Phanthy Motus의 하드웨어 드라이버, TRON2 양팔 및 휠-레그 형태 지원 | `TRON2`&nbsp;<sub>다기종</sub> | [4Paradigm](https://github.com/4paradigm) | 2026 | 코드 | [코드](https://github.com/4paradigm/phanthymotus-driver) |
 | <a id="p-xense-tron2-pnp-dataset"></a>**Xense TRON2 Pick-and-Place Dataset**: 촉각 영상 포함 원격 조작 115 에피소드, Voxel51이 FiftyOne 형식으로도 공개 | `TRON2` | [Xense Robotics](https://huggingface.co/Xense) | 2026 | 코드 | [데이터셋](https://huggingface.co/datasets/Xense/tron2rt-pnp-0918)&nbsp;·&nbsp;[데이터셋 (Voxel51)](https://huggingface.co/datasets/Voxel51/xense-tron2rt-pnp-115ep) |
 | <a id="p-anima-ros2-bridge"></a>**ANIMA ROS 2 Bridge**: AI 에이전트와 ROS 2 로봇을 잇는 DDS / WebSocket 브리지, LimX 로봇을 자동 인식하고 TRON1 모델 포함 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [RobotFlow Labs](https://github.com/RobotFlow-Labs) | 2026 | 코드 | [코드](https://github.com/RobotFlow-Labs/anima-ros2-bridge) |
@@ -321,10 +342,10 @@ LimX 로봇이 관련된 기업 오픈소스와 공개 수상 내역을 출처 �
 
 | 기종 | 합계 | 보행 | 인지 | 매니퓰레이션 | 임바디드 AI | 도구 | 교육 | 산업 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [`TRON1`](robots/TRON1_ko.md) | **88** | 34 | 12 | 6 | 1 | 18 | 9 | 8 |
-| [`TRON2`](robots/TRON2_ko.md) | **37** | 1 |  | 3 | 7 | 11 | 8 | 7 |
-| [`Oli`](robots/Oli_ko.md) | **27** | 14 |  | 3 | 3 | 4 | 2 | 1 |
-| [`Luna`](robots/Luna_ko.md) | **2** | 2 |  |  |  |  |  |  |
+| [`TRON1`](robots/TRON1_ko.md) | **93** | 35 | 13 | 6 | 1 | 21 | 9 | 8 |
+| [`TRON2`](robots/TRON2_ko.md) | **46** | 2 |  | 3 | 11 | 15 | 8 | 7 |
+| [`Oli`](robots/Oli_ko.md) | **36** | 21 |  | 3 | 3 | 5 | 2 | 2 |
+| [`Luna`](robots/Luna_ko.md) | **4** | 3 |  |  |  |  |  | 1 |
 
 ## 기여하기
 

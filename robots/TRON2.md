@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> **37** projects built on TRON2, from the [Awesome LimX](../README.md) list.
+> **46** projects built on TRON2, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -16,10 +16,10 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 ## Contents
 
-- [Locomotion & whole-body control](#locomotion--whole-body-control) — 1
+- [Locomotion & whole-body control](#locomotion--whole-body-control) — 2
 - [Manipulation](#manipulation) — 3
-- [Embodied AI](#embodied-ai) — 7
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 11
+- [Embodied AI](#embodied-ai) — 11
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 15
 - [Education & competitions](#education--competitions) — 8
 - [Industry deployments](#industry-deployments) — 7
 
@@ -31,6 +31,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-tron2a-perceptive-deploy"></a>**TRON2A Perceptive Deploy**: adds a wheel-foot depth-camera terrain controller to the official deployment stack, crossing stairs, gaps and bars in MuJoCo | `TRON2`&nbsp;*sim* | [Lkaho](https://github.com/Lkaho) | 2026 | Code | [code](https://github.com/Lkaho/tron2a-perceptive-deploy) |
 | <a id="p-ame-locomotion-tron2a"></a>**AME Locomotion for TRON2A**: AME reproduction in Isaac Lab, extended with a TRON2A legged environment | `TRON2`&nbsp;*sim* | [possibleustc](https://github.com/possibleustc) | 2026 | Code | [code](https://github.com/possibleustc/AME_Locomotion) |
 
 ## Manipulation
@@ -45,6 +46,10 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-tron2-blue-box-qr-scan-policy"></a>**TRON2 Blue-Box QR Scan Policy**: OpenPI Pi0.5 checkpoint for sorting items, scanning QR codes and placing them on a conveyor | `TRON2` | [voniu](https://huggingface.co/voniu) | 2026 | Code | [model](https://huggingface.co/voniu/tron2-blue-box-qr-scan-pi05) |
+| <a id="p-fast-rua-tron2"></a>**Fast-RUA for TRON2**: adapts Fast-RUA to the dual-arm robot with RGB-D perception, SAM3 segmentation, a motion bridge and episode replay | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | Code | [code](https://github.com/bcTiann/Fast-RUA-TRON2) |
+| <a id="p-fast-rua-duplex-on-tron2"></a>**Fast-RUA Duplex on TRON2**: overlaps model output with robot motion in a dual-arm simulation grasp task | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | Code | [code](https://github.com/zengxiong111/Fast-RUA-Duplex-TRON2) |
+| <a id="p-parallax"></a>**Parallax**: training-free visual-choice manipulation harness for frozen VLMs, evaluated on the dual-arm robot in MuJoCo | `TRON2`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | [trantor2nd](https://github.com/trantor2nd) | 2026 | Code | [code](https://github.com/trantor2nd/Parallax) |
 | <a id="p-agentic-locomanip"></a>**Agentic Loco-Manipulation**: a local vision-language model plans navigation and pick-and-place by calling robot tools, with the official WF_TRON2A policy on the legs; runs in a free Kaggle notebook | `TRON2`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | Code | [code](https://github.com/supat-roong/agentic-locomanip)&nbsp;·&nbsp;[notebook](https://www.kaggle.com/code/supatroongpraiwan/agentic-loco-manipulation-with-a-local-vlm) |
 | <a id="p-cap-x-tron2"></a>**CaP-X-Tron2**: code-as-policy for the DACH_TRON2A gripper, where an LLM writes Python for cube lift and pick-and-place, with a web evaluation UI | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | Code | [code](https://github.com/zengxiong111/CaP-X-Tron2) |
 | <a id="p-acg-wam"></a>**ACG-WAM**: world-action model predicting action-conditioned geometric latents, tested with dexterous hands | `TRON2` | BIT, LimX | 2026 | Code | [project](https://RoboOpus.github.io/ACG-WAM)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2610.06965)&nbsp;·&nbsp;[code](https://github.com/RoboOpus/ACG-WAM) |
@@ -55,10 +60,17 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 ## Tools, simulation & SDK
 
+### Training frameworks
+
+| Project | Robot | Author / Org | Year | Links |
+|---|---|---|---|---|
+| <a id="p-rapidwm-wheel-legged-rl"></a>**RapidWM Wheel-Legged RL**: world-model RL framework with a config per robot, validated on nine wheel-legged platforms (Chinese) | `TRON1` `TRON2`&nbsp;<sub>multi-robot</sub> | [RadiantForever](https://github.com/RadiantForever) | 2026 | [project](https://radiantforever.github.io/RapidWM_WheelLeg_RL/)&nbsp;·&nbsp;[code](https://github.com/RadiantForever/RapidWM_WheelLeg_RL) |
+
 ### Simulation & environments
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-tron2-dual-arm-sim-lab"></a>**TRON2 Dual-Arm Sim Lab**: runs DACH dual-arm and head trajectory tracking in MuJoCo, and verifies SDK joint-state ordering and timing (Chinese) | `TRON2`&nbsp;*sim* | [wtgst1122](https://github.com/wtgst1122) | 2026 | [code](https://github.com/wtgst1122/tron2-sim-lab) |
 | <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**: simulation bridge for the official dual-arm controller, exposing MoveJ, MoveL and Servo commands over MuJoCo or Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2-mani-sim) |
 | <a id="p-revobench-tron2"></a>**RevoBench-TRON2**: RevoBench adapter with dual Revo3 hands and tactile sensing, covering 32 scenes in Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**: runs the official TRON2A dual-arm manipulation controller against an Isaac Sim motor simulator, checked against the MuJoCo version | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2_manipulation_isaac) |
@@ -68,7 +80,9 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
-| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**: browser teach pendant for the dual-arm gripper version, with TCP dragging, joint and head control and presets, checked on hardware | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [code](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-tenstorrent-p150-ports"></a>**Tenstorrent P150 Ports**: ports the official PF_TRON1A and SF_TRON2A locomotion policies to offline inference on Blackhole P150B | `TRON1` `TRON2` | [Haverbex](https://huggingface.co/Haverbex) | 2026 | [model (TRON1)](https://huggingface.co/Haverbex/TRON1-PointFoot-P150)&nbsp;·&nbsp;[model (TRON2)](https://huggingface.co/Haverbex/TRON2-SoleFoot-P150) |
+| <a id="p-stator-teleop"></a>**Stator Teleop**: teleoperation console and retargeting layer with a PICO and Manus profile for dual-arm robots with Wuji Hand 2 | `TRON2` | [YAnG-0419](https://github.com/YAnG-0419) | 2026 | [code](https://github.com/YAnG-0419/skydivo-teleop) |
+| <a id="p-tron2-pose-studio"></a>**Tron2 GUI**: browser workspace for dual-arm path planning, fixed and mobile robot control, and Isaac Lab tasks | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [code](https://github.com/bcTiann/tron2-gui) |
 | <a id="p-tron2_monitor"></a>**TRON2 Monitor**: ROS 2 monitoring and diagnostics with motion visualization, policy telemetry, state estimation and external-force monitoring | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [code](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**: calibration tools for the robot's head and wrist cameras | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [code](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-multi-robot-camera-collector"></a>**Multi-Robot Camera Collector**: switches between several robots' cameras and saves frames by task stage for data collection (Chinese) | `TRON1` `TRON2` | [oalaaCN](https://github.com/oalaaCN) | 2026 | [code](https://github.com/oalaaCN/multi_robot_camera_collector) |
@@ -100,7 +114,7 @@ Official TRON2 repositories: [tron2-robot-description](https://github.com/limxdy
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
-| <a id="p-versal"></a>**Versal**: cross-embodiment manipulation model, evaluated zero-shot on 22 real-world tasks | `TRON2`&nbsp;<sub>multi-robot</sub> | [LatentVerse](https://latentversetech.com) | 2026 | Code | [code](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[report](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
+| <a id="p-versal"></a>**Versal**: cross-embodiment manipulation model, evaluated zero-shot on 22 real-world tasks | `TRON2`&nbsp;<sub>multi-robot</sub> | [LatentVerse](https://latentversetech.com) | 2026 | Code | [code](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[model](https://huggingface.co/LatentVerseTech/versal9b)&nbsp;·&nbsp;[report](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**: Pi0.5 training configs and real-time inference for dual-arm manipulation | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | Code | [code](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**: robot models adjusted for a wrist camera mount on the SFYG arm | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | Code | [code](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-xense-pico4-teleoperator"></a>**LeRobot Pico4 Teleoperator**: PICO 4 bimanual teleoperation plugin for LeRobot, with TRON2 support | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | Code | [code](https://github.com/XenseRobotics-AI/lerobot-teleoperator-pico4) |

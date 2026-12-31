@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> TRON2로 만든 **37**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
+> TRON2로 만든 **46**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
 >
 > 공개 출처에서 정리했으며 각 항목에 원출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아닙니다. 제3자 프로젝트에는 각자의 라이선스가 적용되며 권리는 각 권리자에게 있습니다. 정정이나 삭제는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
@@ -16,10 +16,10 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 ## 목차
 
-- [보행 및 전신 제어](#보행-및-전신-제어) — 1
+- [보행 및 전신 제어](#보행-및-전신-제어) — 2
 - [매니퓰레이션](#매니퓰레이션) — 3
-- [임바디드 AI](#임바디드-ai) — 7
-- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 11
+- [임바디드 AI](#임바디드-ai) — 11
+- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 15
 - [교육 및 대회](#교육-및-대회) — 8
 - [산업 적용](#산업-적용) — 7
 
@@ -31,6 +31,7 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tron2a-perceptive-deploy"></a>**TRON2A Perceptive Deploy**: 공식 배포 스택에 휠풋용 깊이 카메라 지형 컨트롤러를 추가해 MuJoCo에서 계단, 틈과 막대를 통과 | `TRON2`&nbsp;*sim* | [Lkaho](https://github.com/Lkaho) | 2026 | 코드 | [코드](https://github.com/Lkaho/tron2a-perceptive-deploy) |
 | <a id="p-ame-locomotion-tron2a"></a>**AME Locomotion for TRON2A**: Isaac Lab AME 재현에 TRON2A 족형 환경 추가 | `TRON2`&nbsp;*sim* | [possibleustc](https://github.com/possibleustc) | 2026 | 코드 | [코드](https://github.com/possibleustc/AME_Locomotion) |
 
 ## 매니퓰레이션
@@ -45,6 +46,10 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tron2-blue-box-qr-scan-policy"></a>**TRON2 Blue-Box QR Scan Policy**: 물품을 분류하고 QR 코드를 스캔해 컨베이어에 올려놓는 OpenPI Pi0.5 체크포인트 | `TRON2` | [voniu](https://huggingface.co/voniu) | 2026 | 코드 | [모델](https://huggingface.co/voniu/tron2-blue-box-qr-scan-pi05) |
+| <a id="p-fast-rua-tron2"></a>**Fast-RUA for TRON2**: Fast-RUA를 양팔 로봇에 연결해 RGB-D 인식, SAM3 세그멘테이션, 동작 브리지, 에피소드 재생을 추가 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | 코드 | [코드](https://github.com/bcTiann/Fast-RUA-TRON2) |
+| <a id="p-fast-rua-duplex-on-tron2"></a>**Fast-RUA Duplex on TRON2**: 양팔 시뮬레이션 파지 작업에서 모델 출력과 로봇 동작을 겹쳐 실행 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | 코드 | [코드](https://github.com/zengxiong111/Fast-RUA-Duplex-TRON2) |
+| <a id="p-parallax"></a>**Parallax**: 동결된 VLM을 쓰는 학습 없는 시각 선택 조작 하네스, MuJoCo에서 양팔 로봇으로 평가 | `TRON2`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [trantor2nd](https://github.com/trantor2nd) | 2026 | 코드 | [코드](https://github.com/trantor2nd/Parallax) |
 | <a id="p-agentic-locomanip"></a>**Agentic Loco-Manipulation**: 로컬 비전-언어 모델이 로봇 도구를 호출해 이동과 픽앤플레이스를 계획하고, 다리는 공식 WF_TRON2A 정책으로 제어. 무료 Kaggle 노트북에서 실행 가능 | `TRON2`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | 코드 | [코드](https://github.com/supat-roong/agentic-locomanip)&nbsp;·&nbsp;[노트북](https://www.kaggle.com/code/supatroongpraiwan/agentic-loco-manipulation-with-a-local-vlm) |
 | <a id="p-cap-x-tron2"></a>**CaP-X-Tron2**: 코드 기반 정책(Code as Policies)으로 LLM이 Python을 작성해 DACH_TRON2A 그리퍼로 큐브 들기와 픽앤플레이스 수행, 웹 평가 UI 포함 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | 코드 | [코드](https://github.com/zengxiong111/CaP-X-Tron2) |
 | <a id="p-acg-wam"></a>**ACG-WAM**: 행동 조건부 기하 잠재 표현을 예측하는 월드 액션 모델, 다관절 손으로 검증 | `TRON2` | BIT, LimX | 2026 | 코드 | [프로젝트](https://RoboOpus.github.io/ACG-WAM)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2610.06965)&nbsp;·&nbsp;[코드](https://github.com/RoboOpus/ACG-WAM) |
@@ -55,10 +60,17 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 ## 도구, 시뮬레이션 및 SDK
 
+### 학습 프레임워크
+
+| 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
+|---|---|---|---|---|
+| <a id="p-rapidwm-wheel-legged-rl"></a>**RapidWM Wheel-Legged RL**: 로봇마다 설정 파일 하나로 동작하는 월드 모델 RL 프레임워크, 휠레그 9종에서 검증 (중국어) | `TRON1` `TRON2`&nbsp;<sub>다기종</sub> | [RadiantForever](https://github.com/RadiantForever) | 2026 | [프로젝트](https://radiantforever.github.io/RapidWM_WheelLeg_RL/)&nbsp;·&nbsp;[코드](https://github.com/RadiantForever/RapidWM_WheelLeg_RL) |
+
 ### 시뮬레이션 및 환경
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-tron2-dual-arm-sim-lab"></a>**TRON2 Dual-Arm Sim Lab**: MuJoCo에서 DACH 양팔과 머리 궤적 추종을 실행하고 SDK 관절 상태 순서와 타이밍을 검증 (중국어) | `TRON2`&nbsp;*sim* | [wtgst1122](https://github.com/wtgst1122) | 2026 | [코드](https://github.com/wtgst1122/tron2-sim-lab) |
 | <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**: 공식 양팔 매니퓰레이션 컨트롤러를 QEMU에서 실행하고 MoveJ, MoveL, Servo 명령으로 MuJoCo나 Isaac Sim을 구동하는 시뮬레이션 브리지 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2-mani-sim) |
 | <a id="p-revobench-tron2"></a>**RevoBench-TRON2**: RevoBench용 TRON2 양팔 Revo3 손 구성. 촉각 센싱을 지원하며 Isaac Sim에서 32개 장면을 모두 다룸 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**: 공식 TRON2A 양팔 매니퓰레이션 컨트롤러를 Isaac Sim 모터 시뮬레이터에서 실행하고 MuJoCo 버전과 비교 검증 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2_manipulation_isaac) |
@@ -68,7 +80,9 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
-| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**: 양팔 그리퍼 버전용 브라우저 티칭 펜던트. TCP 드래그, 관절·머리 제어, 프리셋 지원, 실기에서 검증 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [코드](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-tenstorrent-p150-ports"></a>**Tenstorrent P150 Ports**: 공식 PF_TRON1A와 SF_TRON2A 보행 정책을 Blackhole P150B 오프라인 추론용으로 이식 | `TRON1` `TRON2` | [Haverbex](https://huggingface.co/Haverbex) | 2026 | [모델 (TRON1)](https://huggingface.co/Haverbex/TRON1-PointFoot-P150)&nbsp;·&nbsp;[모델 (TRON2)](https://huggingface.co/Haverbex/TRON2-SoleFoot-P150) |
+| <a id="p-stator-teleop"></a>**Stator Teleop**: PICO와 Manus 프로파일을 갖춘 원격조작 콘솔 및 리타게팅 계층, Wuji Hand 2를 장착한 양팔 로봇 지원 | `TRON2` | [YAnG-0419](https://github.com/YAnG-0419) | 2026 | [코드](https://github.com/YAnG-0419/skydivo-teleop) |
+| <a id="p-tron2-pose-studio"></a>**Tron2 GUI**: 양팔 경로 계획, 고정식·이동식 로봇 제어, Isaac Lab 작업을 한곳에 모은 브라우저 작업 공간 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [코드](https://github.com/bcTiann/tron2-gui) |
 | <a id="p-tron2_monitor"></a>**TRON2 Monitor**: 동작 시각화, 정책 텔레메트리, 상태 추정, 외력 모니터링을 갖춘 ROS 2 모니터링·진단 프레임워크 | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [코드](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**: 머리·손목 카메라 캘리브레이션 도구 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [코드](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-multi-robot-camera-collector"></a>**Multi-Robot Camera Collector**: 여러 로봇의 카메라를 전환하며 작업 단계별로 프레임을 저장해 데이터 수집 (중국어) | `TRON1` `TRON2` | [oalaaCN](https://github.com/oalaaCN) | 2026 | [코드](https://github.com/oalaaCN/multi_robot_camera_collector) |
@@ -100,7 +114,7 @@ TRON2 공식 저장소: [tron2-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
-| <a id="p-versal"></a>**Versal**: 로봇 기종을 가리지 않는 범용 조작 모델, 실기 22개 태스크 제로샷 평가 | `TRON2`&nbsp;<sub>다기종</sub> | [LatentVerse](https://latentversetech.com) | 2026 | 코드 | [코드](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[보고서](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
+| <a id="p-versal"></a>**Versal**: 로봇 기종을 가리지 않는 범용 조작 모델, 실기 22개 태스크 제로샷 평가 | `TRON2`&nbsp;<sub>다기종</sub> | [LatentVerse](https://latentversetech.com) | 2026 | 코드 | [코드](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[모델](https://huggingface.co/LatentVerseTech/versal9b)&nbsp;·&nbsp;[보고서](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**: 양팔 조작용 Pi0.5 학습 설정과 실시간 추론 | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | 코드 | [코드](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**: SFYG 팔 손목 카메라 마운트에 맞춰 조정한 로봇 모델 | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | 코드 | [코드](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-xense-pico4-teleoperator"></a>**LeRobot Pico4 Teleoperator**: LeRobot용 PICO 4 양팔 원격 조작 플러그인, TRON2 지원 | `TRON2` | [Xense Robotics](https://github.com/XenseRobotics-AI) | 2026 | 코드 | [코드](https://github.com/XenseRobotics-AI/lerobot-teleoperator-pico4) |

@@ -6,7 +6,7 @@
 
 # TRON2 · Awesome LimX
 
-> 基于 TRON2 的 **37** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 TRON2 的 **46** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -16,10 +16,10 @@ TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/t
 
 ## 目录
 
-- [运动控制](#运动控制) — 1
+- [运动控制](#运动控制) — 2
 - [操作](#操作) — 3
-- [具身智能](#具身智能) — 7
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 11
+- [具身智能](#具身智能) — 11
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 15
 - [教学与竞赛](#教学与竞赛) — 8
 - [行业应用](#行业应用) — 7
 
@@ -31,6 +31,7 @@ TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-tron2a-perceptive-deploy"></a>**TRON2A Perceptive Deploy**：在官方部署栈上为轮足机器人加入深度相机地形控制器，在 MuJoCo 中通过楼梯、缝隙和横杆 | `TRON2`&nbsp;*仿真* | [Lkaho](https://github.com/Lkaho) | 2026 | 代码 | [代码](https://github.com/Lkaho/tron2a-perceptive-deploy) |
 | <a id="p-ame-locomotion-tron2a"></a>**AME Locomotion for TRON2A**：在 Isaac Lab 中复现 AME，并新增 TRON2A 双足环境 | `TRON2`&nbsp;*仿真* | [possibleustc](https://github.com/possibleustc) | 2026 | 代码 | [代码](https://github.com/possibleustc/AME_Locomotion) |
 
 ## 操作
@@ -45,6 +46,10 @@ TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-tron2-blue-box-qr-scan-policy"></a>**TRON2 Blue-Box QR Scan Policy**：OpenPI Pi0.5 检查点，用于分拣物品、扫描二维码并放到传送带上 | `TRON2` | [voniu](https://huggingface.co/voniu) | 2026 | 代码 | [模型](https://huggingface.co/voniu/tron2-blue-box-qr-scan-pi05) |
+| <a id="p-fast-rua-tron2"></a>**Fast-RUA for TRON2**：把 Fast-RUA 接入双臂机器人，加入 RGB-D 感知、SAM3 分割、运动桥接与回合回放 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | 代码 | [代码](https://github.com/bcTiann/Fast-RUA-TRON2) |
+| <a id="p-fast-rua-duplex-on-tron2"></a>**Fast-RUA Duplex on TRON2**：在双臂仿真抓取任务中让模型输出与机器人运动重叠 | `TRON2`&nbsp;*仿真* | [zengxiong111](https://github.com/zengxiong111) | 2026 | 代码 | [代码](https://github.com/zengxiong111/Fast-RUA-Duplex-TRON2) |
+| <a id="p-parallax"></a>**Parallax**：面向冻结 VLM 的免训练视觉选择操作框架，在 MuJoCo 中对双臂机器人评测 | `TRON2`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | [trantor2nd](https://github.com/trantor2nd) | 2026 | 代码 | [代码](https://github.com/trantor2nd/Parallax) |
 | <a id="p-agentic-locomanip"></a>**Agentic Loco-Manipulation**：本地视觉语言模型调用机器人工具规划导航与抓放，腿部使用官方 WF_TRON2A 策略；可在免费的 Kaggle notebook 中运行 | `TRON2`&nbsp;*仿真* | [supat-roong](https://github.com/supat-roong) | 2026 | 代码 | [代码](https://github.com/supat-roong/agentic-locomanip)&nbsp;·&nbsp;[notebook](https://www.kaggle.com/code/supatroongpraiwan/agentic-loco-manipulation-with-a-local-vlm) |
 | <a id="p-cap-x-tron2"></a>**CaP-X-Tron2**：代码即策略，由大模型编写 Python 控制 DACH_TRON2A 夹爪完成抬起方块与抓放，附网页评测界面 | `TRON2`&nbsp;*仿真* | [zengxiong111](https://github.com/zengxiong111) | 2026 | 代码 | [代码](https://github.com/zengxiong111/CaP-X-Tron2) |
 | <a id="p-acg-wam"></a>**ACG-WAM**：预测动作条件几何隐变量的世界-动作模型，在灵巧手上验证 | `TRON2` | 北京理工大学、逐际动力 | 2026 | 代码 | [主页](https://RoboOpus.github.io/ACG-WAM)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2610.06965)&nbsp;·&nbsp;[代码](https://github.com/RoboOpus/ACG-WAM) |
@@ -55,10 +60,17 @@ TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/t
 
 ## 工具、仿真与 SDK
 
+### 训练框架
+
+| 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
+|---|---|---|---|---|
+| <a id="p-rapidwm-wheel-legged-rl"></a>**RapidWM Wheel-Legged RL**：世界模型强化学习框架，每款机器人一份配置，在九款轮腿平台上验证 | `TRON1` `TRON2`&nbsp;<sub>多机型</sub> | [RadiantForever](https://github.com/RadiantForever) | 2026 | [主页](https://radiantforever.github.io/RapidWM_WheelLeg_RL/)&nbsp;·&nbsp;[代码](https://github.com/RadiantForever/RapidWM_WheelLeg_RL) |
+
 ### 仿真与环境
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
+| <a id="p-tron2-dual-arm-sim-lab"></a>**TRON2 Dual-Arm Sim Lab**：在 MuJoCo 中运行 DACH 双臂与头部轨迹跟踪，并核对 SDK 关节状态顺序与时间戳 | `TRON2`&nbsp;*仿真* | [wtgst1122](https://github.com/wtgst1122) | 2026 | [代码](https://github.com/wtgst1122/tron2-sim-lab) |
 | <a id="p-tron2-mani-sim"></a>**TRON2-Mani-Sim**：在 QEMU 中运行官方双臂操作控制器的仿真桥，通过 MoveJ、MoveL 与 Servo 指令驱动 MuJoCo 或 Isaac Sim | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2-mani-sim) |
 | <a id="p-revobench-tron2"></a>**RevoBench-TRON2**：适配 RevoBench 的 TRON2 双臂 Revo3 灵巧手方案，支持触觉感知并在 Isaac Sim 中覆盖 32 个场景 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/revobench-tron2) |
 | <a id="p-tron2-manipulation-isaac"></a>**TRON2 Manipulation in Isaac Sim**：在 Isaac Sim 电机仿真中运行官方 TRON2A 双臂操作控制器，并与 MuJoCo 版本对比验证 | `TRON2`&nbsp;*sim* | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2_manipulation_isaac) |
@@ -68,7 +80,9 @@ TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
-| <a id="p-tron2-pose-studio"></a>**TRON2 Pose Studio**：双臂夹爪版的浏览器示教器，支持拖拽末端位姿、调关节和头部、多段预设，已在真机验收 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [代码](https://github.com/bcTiann/tron2-pose-studio) |
+| <a id="p-tenstorrent-p150-ports"></a>**Tenstorrent P150 Ports**：把官方 PF_TRON1A 与 SF_TRON2A 运动策略移植到 Blackhole P150B 上做离线推理 | `TRON1` `TRON2` | [Haverbex](https://huggingface.co/Haverbex) | 2026 | [模型 (TRON1)](https://huggingface.co/Haverbex/TRON1-PointFoot-P150)&nbsp;·&nbsp;[模型 (TRON2)](https://huggingface.co/Haverbex/TRON2-SoleFoot-P150) |
+| <a id="p-stator-teleop"></a>**Stator Teleop**：遥操作控制台与重定向层，提供 PICO 与 Manus 配置，支持双机械臂机器人搭配 Wuji Hand 2 | `TRON2` | [YAnG-0419](https://github.com/YAnG-0419) | 2026 | [代码](https://github.com/YAnG-0419/skydivo-teleop) |
+| <a id="p-tron2-pose-studio"></a>**Tron2 GUI**：浏览器工作空间，集成双臂路径规划、固定及移动机器人控制与 Isaac Lab 任务 | `TRON2` | [bcTiann](https://github.com/bcTiann) | 2026 | [代码](https://github.com/bcTiann/tron2-gui) |
 | <a id="p-tron2_monitor"></a>**TRON2 Monitor**：ROS 2 监控诊断框架，包括运动可视化、策略遥测、状态估计和外力监测 | `TRON2` | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | [代码](https://github.com/Matt14-mander/TRON2_Monitor) |
 | <a id="p-tron2_camera_calibration"></a>**TRON2 Camera Calibration**：机器人头部与腕部相机的标定工具 | `TRON2` | [zengxiong111](https://github.com/zengxiong111) | 2026 | [代码](https://github.com/zengxiong111/tron2_camera_calibration) |
 | <a id="p-multi-robot-camera-collector"></a>**Multi-Robot Camera Collector**：在多台机器人相机间切换，按任务阶段保存画面用于数据采集 | `TRON1` `TRON2` | [oalaaCN](https://github.com/oalaaCN) | 2026 | [代码](https://github.com/oalaaCN/multi_robot_camera_collector) |
@@ -100,7 +114,7 @@ TRON2 官方仓库：[tron2-robot-description](https://github.com/limxdynamics/t
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
-| <a id="p-versal"></a>**Versal**：可跨机器人形态的通用操作模型，在 22 项真机任务上零样本评测 | `TRON2`&nbsp;<sub>多机型</sub> | [潜界科技 LatentVerse](https://latentversetech.com) | 2026 | 代码 | [代码](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[报告](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
+| <a id="p-versal"></a>**Versal**：可跨机器人形态的通用操作模型，在 22 项真机任务上零样本评测 | `TRON2`&nbsp;<sub>多机型</sub> | [潜界科技 LatentVerse](https://latentversetech.com) | 2026 | 代码 | [代码](https://github.com/LatentVerseTech/Versal)&nbsp;·&nbsp;[模型](https://huggingface.co/LatentVerseTech/versal9b)&nbsp;·&nbsp;[报告](https://latentversetech.com/assets/docs/versal_technical_report.pdf) |
 | <a id="p-xense-openpi-for-tron2"></a>**Xense OpenPI**：面向双臂操作的 Pi0.5 训练配置与实时推理 | `TRON2` | [他山科技 Xense](https://github.com/XenseRobotics-AI) | 2026 | 代码 | [代码](https://github.com/XenseRobotics-AI/xense-openpi) |
 | <a id="p-crest-tron2-description"></a>**TRON2 Description, Crest edition**：为 SFYG 手臂腕部相机支架调整过的机器人模型 | `TRON2` | [Crest Robotics](https://github.com/Crest-Robotics) | 2026 | 代码 | [代码](https://github.com/Crest-Robotics/tron2-robot-description) |
 | <a id="p-xense-pico4-teleoperator"></a>**LeRobot Pico4 Teleoperator**：LeRobot 的 PICO 4 双臂遥操作插件，支持 TRON2 | `TRON2` | [他山科技 Xense](https://github.com/XenseRobotics-AI) | 2026 | 代码 | [代码](https://github.com/XenseRobotics-AI/lerobot-teleoperator-pico4) |

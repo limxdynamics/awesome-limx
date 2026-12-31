@@ -6,7 +6,7 @@
 
 # TRON1 · Awesome LimX
 
-> TRON1로 만든 **88**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
+> TRON1로 만든 **93**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
 >
 > 공개 출처에서 정리했으며 각 항목에 원출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아닙니다. 제3자 프로젝트에는 각자의 라이선스가 적용되며 권리는 각 권리자에게 있습니다. 정정이나 삭제는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
@@ -16,11 +16,11 @@ TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamic
 
 ## 목차
 
-- [보행 및 전신 제어](#보행-및-전신-제어) — 34
-- [인지 및 내비게이션](#인지-및-내비게이션) — 12
+- [보행 및 전신 제어](#보행-및-전신-제어) — 35
+- [인지 및 내비게이션](#인지-및-내비게이션) — 13
 - [매니퓰레이션](#매니퓰레이션) — 6
 - [임바디드 AI](#임바디드-ai) — 1
-- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 18
+- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 21
 - [교육 및 대회](#교육-및-대회) — 9
 - [산업 적용](#산업-적용) — 8
 
@@ -45,6 +45,7 @@ TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tron1-rl-getup"></a>**TRON1 RL Get-Up**: 교사-학생 강화학습으로 휠풋 넘어짐 회복 정책을 학습하고 ONNX로 내보내 MuJoCo에서 검증 | `TRON1`&nbsp;*sim* | [shanzhetong](https://github.com/shanzhetong) | 2026 | 코드 | [코드](https://github.com/shanzhetong/tron1-rl-getup) |
 | <a id="p-c3-lorm"></a>**C3-LoRM**: 명령 조건부 저랭크 변조로 휠-레그 로봇의 주행·보행·점프·험지 주파를 하나의 정책으로 구현, 실기에 제로샷 배포 | `TRON1` | HIT Shenzhen, Zhongguancun Academy | 2026 | 논문 | [논문](https://arxiv.org/abs/2612.11178) |
 | <a id="p-biped-rl-with-pathfinding"></a>**Biped RL with Pathfinding**: 사용자 정의 목표와 경로 탐색을 갖춘 Isaac Lab 학습 환경 | `TRON1`&nbsp;*sim* | [shandilya1998](https://github.com/shandilya1998) | 2026 | 코드 | [코드](https://github.com/singhaman1750/biped-rl-isaaclab-iisc) |
 | <a id="p-osram"></a>**OSRAM**: 폐루프 시스템을 온라인으로 모델링해 실기에 남는 추종 오차를 보정 | `TRON1` | [Duke University](https://github.com/generalroboticslab) | 2026 | 코드 | [코드](https://github.com/generalroboticslab/OSRAM) |
@@ -86,6 +87,7 @@ TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-robot-friendly-building-retrofit"></a>**Robot-Friendly Building Retrofit**: 5층 사무실을 개조해 TRON1, T300, Go2가 순차적으로 지도 작성과 운용을 할 수 있게 함 | `TRON1` | M3 Systems, Kyung Hee University | 2026 | 논문 | [논문](https://doi.org/10.7315/cde.2026.476) |
 | <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**: ROS Noetic 기반 3D LiDAR SLAM, 동적 보행자 회피 내비게이션, 휠풋 강화학습 보행 시뮬레이션 | `TRON1`&nbsp;*sim* | [lilivid](https://github.com/lilivid), Chongqing University | 2026 | 코드 | [코드](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**: Isaac Lab에서 상위 내비게이션 정책만 RL로 학습하고 기존 보행 정책을 재사용 | `TRON1`&nbsp;*sim* | [jongbob1918](https://github.com/jongbob1918) | 2026 | 코드 | [코드](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**: 평면 주행, 층 전환, 계단 주행을 하나의 미션으로 운영 (한국어) | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | 코드 | [코드](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
@@ -122,6 +124,8 @@ TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-rl-robot-lab"></a>**RL Robot Lab**: 8자유도 이족 보행 커리큘럼, 보상 도구, 실험 추적을 갖춘 다로봇 RL 랩 | `TRON1`&nbsp;<sub>다기종</sub> | [frenb](https://github.com/frenb) | 2026 | [코드](https://github.com/frenb/rl-robotlab) |
+| <a id="p-rapidwm-wheel-legged-rl"></a>**RapidWM Wheel-Legged RL**: 로봇마다 설정 파일 하나로 동작하는 월드 모델 RL 프레임워크, 휠레그 9종에서 검증 (중국어) | `TRON1` `TRON2`&nbsp;<sub>다기종</sub> | [RadiantForever](https://github.com/RadiantForever) | 2026 | [프로젝트](https://radiantforever.github.io/RapidWM_WheelLeg_RL/)&nbsp;·&nbsp;[코드](https://github.com/RadiantForever/RapidWM_WheelLeg_RL) |
 | <a id="p-tron1-rl-mjlab"></a>**TRON1 RL on mjlab**: mjlab에서 휠풋 보행을 학습하고 ONNX로 내보내기 | `TRON1` | [Xinchen Yao](https://github.com/hoscy) | 2025 | [코드](https://github.com/hoscy/tron1-rl-mjlab) |
 | <a id="p-leggedgym-ex"></a>**LeggedGym-Ex**: Genesis, Isaac Gym, Isaac Sim에서 돌아가는 legged_gym | `TRON1`&nbsp;<sub>다기종</sub> | [Yasen Jia](https://github.com/lupinjia) | 2024 | [코드](https://github.com/lupinjia/LeggedGym-Ex) |
 | <a id="p-bipedal_locomotion_isaaclab"></a>**Bipedal Locomotion on Isaac Lab**: Isaac Lab에서 평지·험지·계단 보행을 학습하고 실기로 전이 | `TRON1` | [Andy-xiong6 (SUSTech)](https://github.com/Andy-xiong6) | 2024 | [코드](https://github.com/Andy-xiong6/bipedal_locomotion_isaaclab) |
@@ -141,6 +145,7 @@ TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamic
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-tenstorrent-p150-ports"></a>**Tenstorrent P150 Ports**: 공식 PF_TRON1A와 SF_TRON2A 보행 정책을 Blackhole P150B 오프라인 추론용으로 이식 | `TRON1` `TRON2` | [Haverbex](https://huggingface.co/Haverbex) | 2026 | [모델 (TRON1)](https://huggingface.co/Haverbex/TRON1-PointFoot-P150)&nbsp;·&nbsp;[모델 (TRON2)](https://huggingface.co/Haverbex/TRON2-SoleFoot-P150) |
 | <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**: 같은 제어기를 MuJoCo와 휠풋 실기에서 실행해 모델 기반 제어와 강화학습 정책을 비교 | `TRON1` | [Centro E. Piaggio, University of Pisa](https://github.com/CentroEPiaggio) | 2026 | [코드](https://github.com/CentroEPiaggio/tron1_ws) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**: 로봇 WebSocket SDK를 감싼 ROS 2 제어 패키지 | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [코드](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**: Qt와 ROS를 결합한 제어 패널로 노트북에서 휠풋 실기를 조종 | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [코드](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
@@ -179,7 +184,7 @@ TRON1 공식 저장소: [tron1-robot-description](https://github.com/limxdynamic
 | <a id="p-artefacts-tron1-nav2-newton"></a>**TRON1 Nav2 in Newton**: Newton 물리 시뮬레이터에서 Nav2 경로 추종 테스트 | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | 코드 | [코드](https://github.com/art-e-fact/tron-navigation-demo) |
 | <a id="p-anima-ros2-sim-net"></a>**ANIMA ROS 2 Simulation Network**: TRON1 이족 모델을 포함한 ROS 2·Gazebo 시뮬레이션 스택 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [RobotFlow Labs](https://github.com/RobotFlow-Labs) | 2026 | 코드 | [코드](https://github.com/RobotFlow-Labs/anima-ros2-sim-net) |
 | <a id="p-artefacts-tron1-workspace"></a>**TRON1 Artefacts Workspace**: Artefacts 로봇 테스트 플랫폼 기반 ROS 2·Gazebo 데모 | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | 코드 | [코드](https://github.com/art-e-fact/tron1-artefacts) |
-| <a id="p-openmind-om1-sim"></a>**OM1-sim**: 로봇 OS OM1용 Isaac Sim 환경, 휠풋 TRON1·Go2·G1 지원 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [OpenMind](https://github.com/OpenMind) | 2026 | 코드 | [코드](https://github.com/OpenMind/OM1-sim) |
+| <a id="p-openmind-om1-sim"></a>**OM-sim**: 로봇 OS OM1용 Isaac Sim 환경, 휠풋 TRON1·Go2·G1 지원 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [OpenMind](https://github.com/OpenMind) | 2026 | 코드 | [코드](https://github.com/OpenMind/OM-sim) |
 | <a id="p-anima-ros2-bridge"></a>**ANIMA ROS 2 Bridge**: AI 에이전트와 ROS 2 로봇을 잇는 DDS / WebSocket 브리지, LimX 로봇을 자동 인식하고 TRON1 모델 포함 | `TRON1`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [RobotFlow Labs](https://github.com/RobotFlow-Labs) | 2026 | 코드 | [코드](https://github.com/RobotFlow-Labs/anima-ros2-bridge) |
 | <a id="p-openmind-brainpack"></a>**OpenMind BrainPack**: TRON1, Unitree G1, Go2에 통합되는 모듈형 컴퓨팅·개발 백팩 | `TRON1`&nbsp;<sub>다기종</sub> | [OpenMind](https://github.com/OpenMind) | 2025 | 코드 | [코드](https://github.com/OpenMind/brainpack) |
 

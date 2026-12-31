@@ -6,7 +6,7 @@
 
 # TRON1 · Awesome LimX
 
-> TRON1 を使った **88** プロジェクト（[Awesome LimX](../README_ja.md) より）。
+> TRON1 を使った **93** プロジェクト（[Awesome LimX](../README_ja.md) より）。
 >
 > 公開情報を出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証や商業上の関係の表明ではありません。第三者のプロジェクトには各自のライセンスが適用され、権利は各権利者に帰属します。訂正や取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) まで。
 
@@ -16,11 +16,11 @@ TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxd
 
 ## 目次
 
-- [移動と全身制御](#移動と全身制御) — 34
-- [知覚とナビゲーション](#知覚とナビゲーション) — 12
+- [移動と全身制御](#移動と全身制御) — 35
+- [知覚とナビゲーション](#知覚とナビゲーション) — 13
 - [マニピュレーション](#マニピュレーション) — 6
 - [エンボディドAI](#エンボディドai) — 1
-- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 18
+- [ツール、シミュレーション、SDK](#ツールシミュレーションsdk) — 21
 - [教育と競技会](#教育と競技会) — 9
 - [産業応用](#産業応用) — 8
 
@@ -45,6 +45,7 @@ TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxd
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-tron1-rl-getup"></a>**TRON1 RL Get-Up**：教師・生徒型の強化学習でホイールフットの転倒復帰ポリシーを学習し、ONNX を書き出して MuJoCo で検証 | `TRON1`&nbsp;*sim* | [shanzhetong](https://github.com/shanzhetong) | 2026 | コード | [コード](https://github.com/shanzhetong/tron1-rl-getup) |
 | <a id="p-c3-lorm"></a>**C3-LoRM**：指令条件付き低ランク変調により、ホイール脚ロボットの走行・歩行・跳躍・不整地を一つの方策で実現、実機へゼロショット展開 | `TRON1` | HIT Shenzhen, Zhongguancun Academy | 2026 | 論文 | [論文](https://arxiv.org/abs/2612.11178) |
 | <a id="p-biped-rl-with-pathfinding"></a>**Biped RL with Pathfinding**：独自のゴールとそこへの経路探索を備えた Isaac Lab 学習環境 | `TRON1`&nbsp;*sim* | [shandilya1998](https://github.com/shandilya1998) | 2026 | コード | [コード](https://github.com/singhaman1750/biped-rl-isaaclab-iisc) |
 | <a id="p-osram"></a>**OSRAM**：閉ループ系をオンラインでモデル化し、実機に残る追従誤差を補正 | `TRON1` | [Duke University](https://github.com/generalroboticslab) | 2026 | コード | [コード](https://github.com/generalroboticslab/OSRAM) |
@@ -86,6 +87,7 @@ TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxd
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-robot-friendly-building-retrofit"></a>**Robot-Friendly Building Retrofit**：5 階建てのオフィスを改修し、TRON1・T300・Go2 が順に地図構築と運用を行えるようにする | `TRON1` | M3 Systems, Kyung Hee University | 2026 | 論文 | [論文](https://doi.org/10.7315/cde.2026.476) |
 | <a id="p-tron1-ros-noetic-nav-locomotion-sim"></a>**TRON1 Noetic Navigation & Locomotion Sim**：ROS Noetic での 3D LiDAR SLAM、動的な歩行者回避ナビゲーション、ホイールフット強化学習ロコモーションのシミュレーション | `TRON1`&nbsp;*sim* | [lilivid](https://github.com/lilivid), Chongqing University | 2026 | コード | [コード](https://github.com/lilivid/tron1-ros-noetic-nav-locomotion-sim) |
 | <a id="p-tron1_navrl"></a>**TRON1 NavRL**：Isaac Lab で上位のナビゲーションポリシーだけを RL で学習し、既存の歩容ポリシーを再利用（韓国語） | `TRON1`&nbsp;*sim* | [jongbob1918](https://github.com/jongbob1918) | 2026 | コード | [コード](https://github.com/jongbob1918/tron1_navrl) |
 | <a id="p-tron1-multi-floor-navigation"></a>**TRON1 Multi-floor Navigation**：平地走行、フロア切り替え、階段走行を一つのミッションに統合（韓国語） | `TRON1` | [justpastmarch](https://github.com/justpastmarch) | 2026 | コード | [コード](https://github.com/justpastmarch/TRON1_multifloor-navigation) |
@@ -122,6 +124,8 @@ TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxd
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
+| <a id="p-rl-robot-lab"></a>**RL Robot Lab**：8 自由度の二足歩行カリキュラム、報酬ツール、実験追跡を備えたマルチロボット RL ラボ | `TRON1`&nbsp;<sub>複数機種</sub> | [frenb](https://github.com/frenb) | 2026 | [コード](https://github.com/frenb/rl-robotlab) |
+| <a id="p-rapidwm-wheel-legged-rl"></a>**RapidWM Wheel-Legged RL**：ロボットごとの設定ファイルで動く世界モデル RL フレームワーク、ホイール脚 9 機種で検証（中国語） | `TRON1` `TRON2`&nbsp;<sub>複数機種</sub> | [RadiantForever](https://github.com/RadiantForever) | 2026 | [プロジェクト](https://radiantforever.github.io/RapidWM_WheelLeg_RL/)&nbsp;·&nbsp;[コード](https://github.com/RadiantForever/RapidWM_WheelLeg_RL) |
 | <a id="p-tron1-rl-mjlab"></a>**TRON1 RL on mjlab**：mjlab でホイールフット歩行を学習し ONNX を出力 | `TRON1` | [Xinchen Yao](https://github.com/hoscy) | 2025 | [コード](https://github.com/hoscy/tron1-rl-mjlab) |
 | <a id="p-leggedgym-ex"></a>**LeggedGym-Ex**：Genesis、Isaac Gym、Isaac Sim 上の legged_gym | `TRON1`&nbsp;<sub>複数機種</sub> | [Yasen Jia](https://github.com/lupinjia) | 2024 | [コード](https://github.com/lupinjia/LeggedGym-Ex) |
 | <a id="p-bipedal_locomotion_isaaclab"></a>**Bipedal Locomotion on Isaac Lab**：Isaac Lab で平地・不整地・階段の歩行を学習し、実機へ転移 | `TRON1` | [Andy-xiong6 (SUSTech)](https://github.com/Andy-xiong6) | 2024 | [コード](https://github.com/Andy-xiong6/bipedal_locomotion_isaaclab) |
@@ -141,6 +145,7 @@ TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxd
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | リンク |
 |---|---|---|---|---|
+| <a id="p-tenstorrent-p150-ports"></a>**Tenstorrent P150 Ports**：公式の PF_TRON1A と SF_TRON2A の移動ポリシーを Blackhole P150B 上のオフライン推論向けに移植 | `TRON1` `TRON2` | [Haverbex](https://huggingface.co/Haverbex) | 2026 | [モデル (TRON1)](https://huggingface.co/Haverbex/TRON1-PointFoot-P150)&nbsp;·&nbsp;[モデル (TRON2)](https://huggingface.co/Haverbex/TRON2-SoleFoot-P150) |
 | <a id="p-tron1_ws"></a>**TRON1 Wheel-Foot ROS 2 Workspace**：同じ制御器を MuJoCo とホイールフット実機で動かし、モデルベース制御と強化学習方策を比較 | `TRON1` | [Centro E. Piaggio, University of Pisa](https://github.com/CentroEPiaggio) | 2026 | [コード](https://github.com/CentroEPiaggio/tron1_ws) |
 | <a id="p-tron1_ctrl_ros2"></a>**TRON1 ROS 2 Control**：ロボットの WebSocket SDK をラップした ROS 2 制御パッケージ | `TRON1` | [Turing-zero](https://github.com/Turing-zero) | 2026 | [コード](https://github.com/Turing-zero/tron1_ctrl_ros2) |
 | <a id="p-tron1_wheel_gui"></a>**TRON1 Wheel GUI**：Qt と ROS を組み合わせた操作パネルで、ノート PC からホイールフット実機を動かす | `TRON1` | [Yang Zhuqi](https://github.com/Y20-code-cpu) | 2026 | [コード](https://github.com/Y20-code-cpu/tron1_wheel_gui) |
@@ -179,7 +184,7 @@ TRON1 公式リポジトリ：[tron1-robot-description](https://github.com/limxd
 | <a id="p-artefacts-tron1-nav2-newton"></a>**TRON1 Nav2 in Newton**：Newton 物理シミュレータでの Nav2 経路追従テスト | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | コード | [コード](https://github.com/art-e-fact/tron-navigation-demo) |
 | <a id="p-anima-ros2-sim-net"></a>**ANIMA ROS 2 Simulation Network**：TRON1 二足モデルを同梱した ROS 2 と Gazebo のシミュレーションスタック | `TRON1`&nbsp;*sim*&nbsp;<sub>複数機種</sub> | [RobotFlow Labs](https://github.com/RobotFlow-Labs) | 2026 | コード | [コード](https://github.com/RobotFlow-Labs/anima-ros2-sim-net) |
 | <a id="p-artefacts-tron1-workspace"></a>**TRON1 Artefacts Workspace**：Artefacts ロボットテスト基盤を使った ROS 2 と Gazebo のデモ | `TRON1`&nbsp;*sim* | [Artefacts](https://github.com/art-e-fact) | 2026 | コード | [コード](https://github.com/art-e-fact/tron1-artefacts) |
-| <a id="p-openmind-om1-sim"></a>**OM1-sim**：ロボット OS「OM1」向け Isaac Sim 環境、ホイールフット TRON1・Go2・G1 に対応 | `TRON1`&nbsp;*sim*&nbsp;<sub>複数機種</sub> | [OpenMind](https://github.com/OpenMind) | 2026 | コード | [コード](https://github.com/OpenMind/OM1-sim) |
+| <a id="p-openmind-om1-sim"></a>**OM-sim**：ロボット OS「OM1」向け Isaac Sim 環境、ホイールフット TRON1・Go2・G1 に対応 | `TRON1`&nbsp;*sim*&nbsp;<sub>複数機種</sub> | [OpenMind](https://github.com/OpenMind) | 2026 | コード | [コード](https://github.com/OpenMind/OM-sim) |
 | <a id="p-anima-ros2-bridge"></a>**ANIMA ROS 2 Bridge**：AI エージェントと ROS 2 ロボットをつなぐ DDS / WebSocket ブリッジ、LimX 機を自動識別し TRON1 モデルを同梱 | `TRON1`&nbsp;*sim*&nbsp;<sub>複数機種</sub> | [RobotFlow Labs](https://github.com/RobotFlow-Labs) | 2026 | コード | [コード](https://github.com/RobotFlow-Labs/anima-ros2-bridge) |
 | <a id="p-openmind-brainpack"></a>**OpenMind BrainPack**：TRON1、Unitree G1、Go2 に対応するモジュール式コンピュート・開発バックパック | `TRON1`&nbsp;<sub>複数機種</sub> | [OpenMind](https://github.com/OpenMind) | 2025 | コード | [コード](https://github.com/OpenMind/brainpack) |
 

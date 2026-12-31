@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> 基于 Oli 的 **27** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 Oli 的 **36** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -16,12 +16,12 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 
 ## 目录
 
-- [运动控制](#运动控制) — 14
+- [运动控制](#运动控制) — 21
 - [操作](#操作) — 3
 - [具身智能](#具身智能) — 3
-- [工具、仿真与 SDK](#工具仿真与-sdk) — 4
+- [工具、仿真与 SDK](#工具仿真与-sdk) — 5
 - [教学与竞赛](#教学与竞赛) — 2
-- [行业应用](#行业应用) — 1
+- [行业应用](#行业应用) — 2
 
 <sub>**代码** 可以直接跑 · **教程** 可以跟着学 · **论文** 可以阅读 · **报道** 媒体报道或公告 · *仿真* 只在仿真中展示过，其余都在实机上运行过 · **多机型** 通用项目，LimX 机型是它支持的多款机器人之一</sub>
 
@@ -31,6 +31,8 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-tgi-on-eden"></a>**TGI on Eden**：把 Terrain-Grounded Imagination 移植到 Eden 与 Genesis，在 AMD GPU 上实现楼梯与崎岖地形行走 | `Oli`&nbsp;*仿真* | [MertEcevit-ops](https://github.com/MertEcevit-ops) | 2026 | 代码 | [代码](https://github.com/MertEcevit-ops/terrain-grounded-imagination) |
+| <a id="p-ga-phl-reproduction"></a>**GA-PHL Reproduction**：复现 GA-PHL 的地形 U-Net 与行走策略，并加入两秒地形记忆扩展 | `Oli`&nbsp;*仿真* | [oimran99](https://github.com/oimran99) | 2026 | 代码 | [代码](https://github.com/oimran99/reproduction-locomotion) |
 | <a id="p-faststair"></a>**FastStair**：把基于模型的落脚点规划与强化学习结合，学会快速跑上楼梯 | `Oli` | 哈工大、逐际动力等 | 2026 | 论文 | [主页](https://npcliu.github.io/FastStair)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2601.10365)&nbsp;·&nbsp;[视频](https://youtu.be/SoLBK7VEGDo) |
 | <a id="p-ga-phl"></a>**GA-PHL**：实时重建机器人脚下地形并据此调整步态节奏的感知行走 | `Oli` | 中国科大、逐际动力等 | 2025 | 论文 | [主页](https://ga-phl.github.io/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2512.07464) |
 
@@ -52,6 +54,11 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-emr"></a>**EMR**：在 CPU 上将人体动作重定向到 14 款人形机器人和 8 款灵巧手，支持流式遥操作 | `Oli`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | 东南大学、MBZUAI | 2026 | 代码 | [主页](https://rcl-robotics.github.io/emr-project/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2612.03948)&nbsp;·&nbsp;[代码](https://github.com/Beat-in-our-hearts/EMR) |
+| <a id="p-canonmimic"></a>**CanonMimic**：跨构型动作跟踪器，在 15 款人形机器人上训练，并在八款未见过的机器人上零样本评估 | `Oli` `Luna`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | [seerier](https://github.com/seerier) | 2026 | 代码 | [主页](https://canonmimic.github.io)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[代码](https://github.com/seerier/CanonMimic) |
+| <a id="p-ura"></a>**URA**：用数分钟真实机器人数据改进人形动作跟踪器，在五种机器人平台上验证 | `Oli` | 银河通用、山东大学、香港大学等 | 2026 | 论文 | [主页](https://ura-humanoid.github.io/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2612.29055) |
+| <a id="p-xretarget"></a>**XRetarget**：在几何约束下迁移连杆朝向与足底接触时序，在六种人形机器人之间重定向动作 | `Oli`&nbsp;*仿真* | 国防科技大学、香港大学等 | 2026 | 论文 | [主页](https://sakuborder.github.io/XRetarget/)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2612.23821) |
+| <a id="p-oli-ramwong"></a>**Oli Ramwong**：用 GVHMR 与 GMR 把泰国 Ramwong 舞视频动作重定向到 31 关节人形机器人，附 Kaggle 笔记本 | `Oli`&nbsp;*仿真* | [supat-roong](https://github.com/supat-roong) | 2026 | 代码 | [代码](https://github.com/supat-roong/oli-ramwong-public) |
 | <a id="p-any2any"></a>**Any2Any**：把预训练的全身动作跟踪模型以少量适配迁移到新的人形机器人 | `Oli` `Luna` | 逐际动力 | 2026 | 代码 | [论文](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[代码](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-chip-for-oli"></a>**CHIP for Oli**：CHIP 自适应柔顺动作跟踪任务的移植版，在 mjlab 上训练 | `Oli`&nbsp;*仿真* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | 代码 | [代码](https://github.com/Matt14-mander/chip-oli) |
 | <a id="p-supermimic-for-oli"></a>**SuperMimic for Oli**：SuperMimic 世界模型全身控制的适配版，单个策略跟踪 40 段动作 | `Oli`&nbsp;*仿真* | [Tianxing Liu](https://github.com/liuskywalkerjskd) | 2026 | 代码 | [代码](https://github.com/liuskywalkerjskd/supermimic_oli) |
@@ -89,6 +96,7 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 链接 |
 |---|---|---|---|---|
+| <a id="p-roqsim"></a>**roqsim**：插件驱动的 MuJoCo 仿真器，除其他机器人外还内置 Oli 专用行走插件、策略和场景 | `Oli`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | [cps-test-lab](https://github.com/cps-test-lab) | 2026 | [代码](https://github.com/cps-test-lab/roqsim) |
 | <a id="p-limx-robotics-mcp"></a>**LimX Robotics MCP Server**：MCP 服务器，让 AI 智能体加载 MuJoCo 模型、控制关节并运行策略 | `TRON1` `Oli` | [sandraschi](https://github.com/sandraschi) | 2026 | [代码](https://github.com/sandraschi/limx-robotics-mcp) |
 
 ### 部署与控制
@@ -116,6 +124,7 @@ Oli 官方仓库：[humanoid-description](https://github.com/limxdynamics/humano
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**：开源浏览器仿真器，提供 Oli、Luna 以及另外四款人形机器人的行走策略 | `Oli` `Luna`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | 代码 | [主页](https://AsimovSim.com)&nbsp;·&nbsp;[代码](https://github.com/robot-ltd/asimov-sim) |
 | <a id="p-safesentinel-sonic-for-oli"></a>**SONIC Training for Oli**：在 31 自由度型号上训练 GEAR-SONIC 全身控制，支持 PICO VR 遥操作 | `Oli`&nbsp;*仿真* | [SafeSentinel](https://github.com/safe-sentinel-co) | 2026 | 代码 | [代码](https://github.com/safe-sentinel-co/hu_d04_sonic_setup) |
 
 用 Oli 做了东西？欢迎[提交](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)。

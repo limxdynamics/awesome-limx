@@ -6,7 +6,7 @@
 
 # Luna · Awesome LimX
 
-> Luna로 만든 **2**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
+> Luna로 만든 **4**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
 >
 > 공개 출처에서 정리했으며 각 항목에 원출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아닙니다. 제3자 프로젝트에는 각자의 라이선스가 적용되며 권리는 각 권리자에게 있습니다. 정정이나 삭제는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
@@ -16,7 +16,8 @@ Luna 공식 저장소: [luna-description](https://github.com/limxdynamics/luna-d
 
 ## 목차
 
-- [보행 및 전신 제어](#보행-및-전신-제어) — 2
+- [보행 및 전신 제어](#보행-및-전신-제어) — 3
+- [산업 적용](#산업-적용) — 1
 
 <sub>**코드** 바로 실행 가능 · **튜토리얼** 따라 배울 수 있음 · **논문** 읽을거리 · **보도** 언론 보도나 발표 · *sim* 시뮬레이션에서만 보여준 성과, 나머지는 실제 로봇에서 동작 · **다기종** 범용 프로젝트, LimX 로봇은 지원 기종 중 하나</sub>
 
@@ -26,7 +27,16 @@ Luna 공식 저장소: [luna-description](https://github.com/limxdynamics/luna-d
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-canonmimic"></a>**CanonMimic**: 15종 휴머노이드로 학습하고 본 적 없는 8종 로봇에서 제로샷 평가한 범용 모션 트래커 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [seerier](https://github.com/seerier) | 2026 | 코드 | [프로젝트](https://canonmimic.github.io)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[코드](https://github.com/seerier/CanonMimic) |
 | <a id="p-any2any"></a>**Any2Any**: 사전학습된 전신 모션 트래킹 모델을 적은 적응으로 새 휴머노이드에 이전 | `Oli` `Luna` | LimX | 2026 | 코드 | [논문](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[코드](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-timo"></a>**Timo**: 텍스트-투-모션용 운동학 인지 멀티모달 확산 트랜스포머, 생성 동작을 리타게팅해 Oli와 Luna 실기에서 실행 | `Oli` `Luna` | LimX | 2026 | 논문 | [프로젝트](https://kyfafyd.wang/projects/timo)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2609.30761) |
+
+## 산업 적용
+
+### 기업 오픈소스
+
+| 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
+|---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**: 오픈소스 브라우저 시뮬레이터, Oli·Luna와 다른 네 휴머노이드의 보행 정책 제공 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | 코드 | [프로젝트](https://AsimovSim.com)&nbsp;·&nbsp;[코드](https://github.com/robot-ltd/asimov-sim) |
 
 Luna로 무언가 만들었나요? [제출하기](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml).

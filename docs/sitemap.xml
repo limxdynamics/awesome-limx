@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://limxdynamics.github.io/awesome-limx/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tgi-on-eden.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/ga-phl-reproduction.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2a-perceptive-deploy.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/ame-2.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/faststair.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/steppingstonelocomotion.html</loc></url>
@@ -12,6 +15,7 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/ctbc.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/ga-phl.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/lipm-guided-rl.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-rl-getup.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/c3-lorm.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/hu-d03-rl-kaggle.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/biped-rl-with-pathfinding.html</loc></url>
@@ -39,6 +43,11 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/hierarchical-nmpc-stsmc.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/two-wheeled-robot-lqr.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/bipedal-mpc.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/emr.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/canonmimic.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/ura.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/xretarget.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/oli-ramwong.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-learning-from-human.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/any2any.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/chip-for-oli.html</loc></url>
@@ -49,6 +58,7 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/timo.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/hu-d03-rl-mjlab.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/multi-embodiment-retargeting.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/robot-friendly-building-retrofit.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-ros-noetic-nav-locomotion-sim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1_navrl.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-multi-floor-navigation.html</loc></url>
@@ -72,6 +82,10 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-vision-teleoperation.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/umi-on-tron1.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/quest-vr-teleop-for-oli.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-blue-box-qr-scan-policy.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/fast-rua-tron2.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/fast-rua-duplex-on-tron2.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/parallax.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/oli-via.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-hermes-agent.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/agentic-locomanip.html</loc></url>
@@ -83,10 +97,14 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-garment-feeder.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-lerobot-datasets.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/troncamp-pi05-policies.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/rl-robot-lab.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/rapidwm-wheel-legged-rl.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/eden.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1-rl-mjlab.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/leggedgym-ex.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/bipedal_locomotion_isaaclab.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-dual-arm-sim-lab.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/roqsim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-mani-sim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/revobench-tron2.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-manipulation-isaac.html</loc></url>
@@ -97,6 +115,8 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron_docker_sim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/gewu-unity-rl-playground.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/arc-bridge.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/tenstorrent-p150-ports.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/stator-teleop.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron2-pose-studio.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/limx-oli-digital-twin.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/tron1_ws.html</loc></url>
@@ -130,6 +150,7 @@
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/canton-tower-robot-climbing-challenge.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/rl-bipedal-locomotion.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/pointfootgym.html</loc></url>
+  <url><loc>https://limxdynamics.github.io/awesome-limx/p/asimov-sim.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/versal.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/xense-openpi-for-tron2.html</loc></url>
   <url><loc>https://limxdynamics.github.io/awesome-limx/p/crest-tron2-description.html</loc></url>

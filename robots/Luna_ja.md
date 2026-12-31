@@ -6,7 +6,7 @@
 
 # Luna · Awesome LimX
 
-> Luna を使った **2** プロジェクト（[Awesome LimX](../README_ja.md) より）。
+> Luna を使った **4** プロジェクト（[Awesome LimX](../README_ja.md) より）。
 >
 > 公開情報を出典リンクとともにまとめたものです。掲載は LimX Dynamics による推奨・認定・保証や商業上の関係の表明ではありません。第三者のプロジェクトには各自のライセンスが適用され、権利は各権利者に帰属します。訂正や取り下げは [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) まで。
 
@@ -16,7 +16,8 @@ Luna 公式リポジトリ：[luna-description](https://github.com/limxdynamics/
 
 ## 目次
 
-- [移動と全身制御](#移動と全身制御) — 2
+- [移動と全身制御](#移動と全身制御) — 3
+- [産業応用](#産業応用) — 1
 
 <sub>**コード** すぐ動かせる · **チュートリアル** 手順に沿って学べる · **論文** 読むもの · **報道** メディア報道や発表 · *sim* シミュレーションでのみ示された成果、それ以外は実機で動作 · **複数機種** 汎用プロジェクト、LimX のロボットは対応機種の一つ</sub>
 
@@ -26,7 +27,16 @@ Luna 公式リポジトリ：[luna-description](https://github.com/limxdynamics/
 
 | プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
 |---|---|---|---|---|---|
+| <a id="p-canonmimic"></a>**CanonMimic**：15 種の人形ロボットで学習し、未見の 8 機種でゼロショット評価する汎用モーショントラッカー | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>複数機種</sub> | [seerier](https://github.com/seerier) | 2026 | コード | [プロジェクト](https://canonmimic.github.io)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[コード](https://github.com/seerier/CanonMimic) |
 | <a id="p-any2any"></a>**Any2Any**：事前学習済みの全身モーショントラッキングを、少ない適応で新しいヒューマノイドへ移植 | `Oli` `Luna` | LimX | 2026 | コード | [論文](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[コード](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-timo"></a>**Timo**：テキストから動作を生成する運動学を考慮したマルチモーダル拡散 Transformer、生成動作を Oli と Luna の実機で実行 | `Oli` `Luna` | LimX | 2026 | 論文 | [プロジェクト](https://kyfafyd.wang/projects/timo)&nbsp;·&nbsp;[論文](https://arxiv.org/abs/2609.30761) |
+
+## 産業応用
+
+### 企業のオープンソース
+
+| プロジェクト | 機種 | 作者 / 組織 | 年 | 種別 | リンク |
+|---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**：オープンソースのブラウザーシミュレーター、Oli・Luna と他 4 種の人形ロボットの歩行ポリシーを搭載 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>複数機種</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | コード | [プロジェクト](https://AsimovSim.com)&nbsp;·&nbsp;[コード](https://github.com/robot-ltd/asimov-sim) |
 
 Luna で何か作りましたか？[投稿はこちら](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)。

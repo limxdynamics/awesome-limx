@@ -6,7 +6,7 @@
 
 # Luna · Awesome LimX
 
-> **2** projects built on Luna, from the [Awesome LimX](../README.md) list.
+> **4** projects built on Luna, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -16,7 +16,8 @@ Official Luna repositories: [luna-description](https://github.com/limxdynamics/l
 
 ## Contents
 
-- [Locomotion & whole-body control](#locomotion--whole-body-control) — 2
+- [Locomotion & whole-body control](#locomotion--whole-body-control) — 3
+- [Industry deployments](#industry-deployments) — 1
 
 <sub>**Code** something to run · **Tutorial** something to follow · **Paper** something to read · **News** a media report or announcement · *sim* shown only in simulation, everything else ran on a real robot · **multi-robot** a general project: LimX robots are one of several it supports</sub>
 
@@ -26,7 +27,16 @@ Official Luna repositories: [luna-description](https://github.com/limxdynamics/l
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-canonmimic"></a>**CanonMimic**: cross-embodiment motion tracker trained on 15 humanoids and evaluated zero-shot on eight unseen robots | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | [seerier](https://github.com/seerier) | 2026 | Code | [project](https://canonmimic.github.io)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[code](https://github.com/seerier/CanonMimic) |
 | <a id="p-any2any"></a>**Any2Any**: transfers a pretrained whole-body tracking model to new humanoids with little adaptation | `Oli` `Luna` | LimX | 2026 | Code | [paper](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[code](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-timo"></a>**Timo**: kinematics-aware multimodal diffusion transformer for text-to-motion; generated motions are retargeted and run on Oli and Luna | `Oli` `Luna` | LimX | 2026 | Paper | [project](https://kyfafyd.wang/projects/timo)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2609.30761) |
+
+## Industry deployments
+
+### Open source from companies
+
+| Project | Robot | Author / Org | Year | Type | Links |
+|---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**: open-source browser simulator with walking policies for Oli and Luna alongside four other humanoids | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | Code | [project](https://AsimovSim.com)&nbsp;·&nbsp;[code](https://github.com/robot-ltd/asimov-sim) |
 
 Built something on Luna? [Submit it](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml).

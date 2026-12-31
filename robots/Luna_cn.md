@@ -6,7 +6,7 @@
 
 # Luna · Awesome LimX
 
-> 基于 Luna 的 **2** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
+> 基于 Luna 的 **4** 个项目，摘自 [Awesome LimX](../README_cn.md) 列表。
 >
 > 内容汇编自公开来源，每条均附原始来源链接。收录不代表逐际动力的认可、认证或背书，也不构成对任何商业合作关系的表述；第三方项目适用其各自的许可证，权利归各自权利人所有。如需更正或下架，请联系 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)。
 
@@ -16,7 +16,8 @@ Luna 官方仓库：[luna-description](https://github.com/limxdynamics/luna-desc
 
 ## 目录
 
-- [运动控制](#运动控制) — 2
+- [运动控制](#运动控制) — 3
+- [行业应用](#行业应用) — 1
 
 <sub>**代码** 可以直接跑 · **教程** 可以跟着学 · **论文** 可以阅读 · **报道** 媒体报道或公告 · *仿真* 只在仿真中展示过，其余都在实机上运行过 · **多机型** 通用项目，LimX 机型是它支持的多款机器人之一</sub>
 
@@ -26,7 +27,16 @@ Luna 官方仓库：[luna-description](https://github.com/limxdynamics/luna-desc
 
 | 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
 |---|---|---|---|---|---|
+| <a id="p-canonmimic"></a>**CanonMimic**：跨构型动作跟踪器，在 15 款人形机器人上训练，并在八款未见过的机器人上零样本评估 | `Oli` `Luna`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | [seerier](https://github.com/seerier) | 2026 | 代码 | [主页](https://canonmimic.github.io)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[代码](https://github.com/seerier/CanonMimic) |
 | <a id="p-any2any"></a>**Any2Any**：把预训练的全身动作跟踪模型以少量适配迁移到新的人形机器人 | `Oli` `Luna` | 逐际动力 | 2026 | 代码 | [论文](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[代码](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-timo"></a>**Timo**：面向文本生成动作的运动学感知多模态扩散 Transformer，生成的动作重定向后在 Oli 和 Luna 实机上执行 | `Oli` `Luna` | 逐际动力 | 2026 | 论文 | [主页](https://kyfafyd.wang/projects/timo)&nbsp;·&nbsp;[论文](https://arxiv.org/abs/2609.30761) |
+
+## 行业应用
+
+### 企业开源项目
+
+| 项目 | 机型 | 作者 / 机构 | 年份 | 类型 | 链接 |
+|---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**：开源浏览器仿真器，提供 Oli、Luna 以及另外四款人形机器人的行走策略 | `Oli` `Luna`&nbsp;*仿真*&nbsp;<sub>多机型</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | 代码 | [主页](https://AsimovSim.com)&nbsp;·&nbsp;[代码](https://github.com/robot-ltd/asimov-sim) |
 
 用 Luna 做了东西？欢迎[提交](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)。

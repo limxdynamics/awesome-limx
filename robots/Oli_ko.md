@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> Oli로 만든 **27**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
+> Oli로 만든 **36**개 프로젝트 ([Awesome LimX](../README_ko.md) 목록에서 발췌).
 >
 > 공개 출처에서 정리했으며 각 항목에 원출처 링크가 있습니다. 수록은 LimX Dynamics의 보증·인증·추천이나 상업적 관계에 대한 표명이 아닙니다. 제3자 프로젝트에는 각자의 라이선스가 적용되며 권리는 각 권리자에게 있습니다. 정정이나 삭제는 [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com)으로 연락해 주세요.
 
@@ -16,12 +16,12 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 
 ## 목차
 
-- [보행 및 전신 제어](#보행-및-전신-제어) — 14
+- [보행 및 전신 제어](#보행-및-전신-제어) — 21
 - [매니퓰레이션](#매니퓰레이션) — 3
 - [임바디드 AI](#임바디드-ai) — 3
-- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 4
+- [도구, 시뮬레이션 및 SDK](#도구-시뮬레이션-및-sdk) — 5
 - [교육 및 대회](#교육-및-대회) — 2
-- [산업 적용](#산업-적용) — 1
+- [산업 적용](#산업-적용) — 2
 
 <sub>**코드** 바로 실행 가능 · **튜토리얼** 따라 배울 수 있음 · **논문** 읽을거리 · **보도** 언론 보도나 발표 · *sim* 시뮬레이션에서만 보여준 성과, 나머지는 실제 로봇에서 동작 · **다기종** 범용 프로젝트, LimX 로봇은 지원 기종 중 하나</sub>
 
@@ -31,6 +31,8 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-tgi-on-eden"></a>**TGI on Eden**: Terrain-Grounded Imagination을 Eden과 Genesis로 이식해 AMD GPU에서 계단과 험지 보행을 구현 | `Oli`&nbsp;*sim* | [MertEcevit-ops](https://github.com/MertEcevit-ops) | 2026 | 코드 | [코드](https://github.com/MertEcevit-ops/terrain-grounded-imagination) |
+| <a id="p-ga-phl-reproduction"></a>**GA-PHL Reproduction**: GA-PHL의 지형 U-Net과 보행 정책을 재현하고 2초 지형 기억 확장을 추가 | `Oli`&nbsp;*sim* | [oimran99](https://github.com/oimran99) | 2026 | 코드 | [코드](https://github.com/oimran99/reproduction-locomotion) |
 | <a id="p-faststair"></a>**FastStair**: 모델 기반 발판 계획과 강화학습을 결합해 계단을 달려 오름 | `Oli` | HIT, LimX et al. | 2026 | 논문 | [프로젝트](https://npcliu.github.io/FastStair)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2601.10365)&nbsp;·&nbsp;[영상](https://youtu.be/SoLBK7VEGDo) |
 | <a id="p-ga-phl"></a>**GA-PHL**: 발밑 지형을 실시간으로 재구성해 보행 타이밍을 조절하는 인지 보행 | `Oli` | USTC, LimX et al. | 2025 | 논문 | [프로젝트](https://ga-phl.github.io/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2512.07464) |
 
@@ -52,6 +54,11 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-emr"></a>**EMR**: CPU에서 인체 동작을 14종 휴머노이드와 8종 로봇 손으로 리타게팅하며 스트리밍 원격조작 지원 | `Oli`&nbsp;*sim*&nbsp;<sub>다기종</sub> | Southeast University, MBZUAI | 2026 | 코드 | [프로젝트](https://rcl-robotics.github.io/emr-project/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.03948)&nbsp;·&nbsp;[코드](https://github.com/Beat-in-our-hearts/EMR) |
+| <a id="p-canonmimic"></a>**CanonMimic**: 15종 휴머노이드로 학습하고 본 적 없는 8종 로봇에서 제로샷 평가한 범용 모션 트래커 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [seerier](https://github.com/seerier) | 2026 | 코드 | [프로젝트](https://canonmimic.github.io)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[코드](https://github.com/seerier/CanonMimic) |
+| <a id="p-ura"></a>**URA**: 몇 분의 실기 롤아웃으로 휴머노이드 모션 트래커를 개선하고 다섯 로봇 플랫폼에서 검증 | `Oli` | Galbot, Shandong University, HKU et al. | 2026 | 논문 | [프로젝트](https://ura-humanoid.github.io/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.29055) |
+| <a id="p-xretarget"></a>**XRetarget**: 기하 제약 아래 링크 방향과 발바닥 접촉 타이밍을 전이해 여섯 휴머노이드 간 동작을 리타게팅 | `Oli`&nbsp;*sim* | NUDT, HKU et al. | 2026 | 논문 | [프로젝트](https://sakuborder.github.io/XRetarget/)&nbsp;·&nbsp;[논문](https://arxiv.org/abs/2612.23821) |
+| <a id="p-oli-ramwong"></a>**Oli Ramwong**: 태국 람웡 춤 영상을 GVHMR과 GMR로 31관절 휴머노이드에 리타게팅하며 Kaggle 노트북 포함 | `Oli`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | 코드 | [코드](https://github.com/supat-roong/oli-ramwong-public) |
 | <a id="p-any2any"></a>**Any2Any**: 사전학습된 전신 모션 트래킹 모델을 적은 적응으로 새 휴머노이드에 이전 | `Oli` `Luna` | LimX | 2026 | 코드 | [논문](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[코드](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-chip-for-oli"></a>**CHIP for Oli**: 적응형 컴플라이언스 모션 트래킹 CHIP 이식판, mjlab에서 학습 | `Oli`&nbsp;*sim* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | 코드 | [코드](https://github.com/Matt14-mander/chip-oli) |
 | <a id="p-supermimic-for-oli"></a>**SuperMimic for Oli**: 월드 모델 전신 제어 SuperMimic 적용판, 정책 하나로 40개 동작 추종 | `Oli`&nbsp;*sim* | [Tianxing Liu](https://github.com/liuskywalkerjskd) | 2026 | 코드 | [코드](https://github.com/liuskywalkerjskd/supermimic_oli) |
@@ -89,6 +96,7 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 링크 |
 |---|---|---|---|---|
+| <a id="p-roqsim"></a>**roqsim**: 플러그인 기반 MuJoCo 시뮬레이터, 다른 로봇 외에 Oli 전용 보행 플러그인·정책·장면 내장 | `Oli`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [cps-test-lab](https://github.com/cps-test-lab) | 2026 | [코드](https://github.com/cps-test-lab/roqsim) |
 | <a id="p-limx-robotics-mcp"></a>**LimX Robotics MCP Server**: AI 에이전트가 MuJoCo 모델 로드, 관절 제어, 정책 실행을 할 수 있는 MCP 서버 | `TRON1` `Oli` | [sandraschi](https://github.com/sandraschi) | 2026 | [코드](https://github.com/sandraschi/limx-robotics-mcp) |
 
 ### 배포 및 제어
@@ -116,6 +124,7 @@ Oli 공식 저장소: [humanoid-description](https://github.com/limxdynamics/hum
 
 | 프로젝트 | 기종 | 저자 / 기관 | 연도 | 유형 | 링크 |
 |---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**: 오픈소스 브라우저 시뮬레이터, Oli·Luna와 다른 네 휴머노이드의 보행 정책 제공 | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>다기종</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | 코드 | [프로젝트](https://AsimovSim.com)&nbsp;·&nbsp;[코드](https://github.com/robot-ltd/asimov-sim) |
 | <a id="p-safesentinel-sonic-for-oli"></a>**SONIC Training for Oli**: 31자유도 모델에서 GEAR-SONIC 전신 제어 학습, PICO VR 원격 조작 지원 | `Oli`&nbsp;*sim* | [SafeSentinel](https://github.com/safe-sentinel-co) | 2026 | 코드 | [코드](https://github.com/safe-sentinel-co/hu_d04_sonic_setup) |
 
 Oli로 무언가 만들었나요? [제출하기](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml).

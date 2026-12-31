@@ -29,6 +29,8 @@ const stairs = [
   "3d-navigation-with-pct-planner",
   "bipedal_locomotion_isaaclab",
   "canton-tower-robot-climbing-challenge",
+  "tgi-on-eden",
+  "tron2a-perceptive-deploy",
 ];
 assert.ok(stairs.every((id) => data.items.some((item) => item.id === id)), "stair projects changed: update expectations");
 

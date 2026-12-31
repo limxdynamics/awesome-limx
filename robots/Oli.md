@@ -6,7 +6,7 @@
 
 # Oli · Awesome LimX
 
-> **27** projects built on Oli, from the [Awesome LimX](../README.md) list.
+> **36** projects built on Oli, from the [Awesome LimX](../README.md) list.
 >
 > Compiled from public sources, each entry linked to its original source. A listing is not an endorsement or certification by LimX Dynamics, nor a statement about any business relationship. Third-party projects keep their own licenses and rights. To correct or remove an entry, email [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com).
 
@@ -16,12 +16,12 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 
 ## Contents
 
-- [Locomotion & whole-body control](#locomotion--whole-body-control) — 14
+- [Locomotion & whole-body control](#locomotion--whole-body-control) — 21
 - [Manipulation](#manipulation) — 3
 - [Embodied AI](#embodied-ai) — 3
-- [Tools, simulation & SDK](#tools-simulation--sdk) — 4
+- [Tools, simulation & SDK](#tools-simulation--sdk) — 5
 - [Education & competitions](#education--competitions) — 2
-- [Industry deployments](#industry-deployments) — 1
+- [Industry deployments](#industry-deployments) — 2
 
 <sub>**Code** something to run · **Tutorial** something to follow · **Paper** something to read · **News** a media report or announcement · *sim* shown only in simulation, everything else ran on a real robot · **multi-robot** a general project: LimX robots are one of several it supports</sub>
 
@@ -31,6 +31,8 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-tgi-on-eden"></a>**TGI on Eden**: ports Terrain-Grounded Imagination to Eden and Genesis on an AMD GPU for stair and rough-terrain walking | `Oli`&nbsp;*sim* | [MertEcevit-ops](https://github.com/MertEcevit-ops) | 2026 | Code | [code](https://github.com/MertEcevit-ops/terrain-grounded-imagination) |
+| <a id="p-ga-phl-reproduction"></a>**GA-PHL Reproduction**: rebuilds GA-PHL's terrain U-Net and walking policy, adding a two-second terrain-memory extension | `Oli`&nbsp;*sim* | [oimran99](https://github.com/oimran99) | 2026 | Code | [code](https://github.com/oimran99/reproduction-locomotion) |
 | <a id="p-faststair"></a>**FastStair**: learns to run up stairs by combining a model-based foothold planner with RL | `Oli` | HIT, LimX et al. | 2026 | Paper | [project](https://npcliu.github.io/FastStair)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2601.10365)&nbsp;·&nbsp;[video](https://youtu.be/SoLBK7VEGDo) |
 | <a id="p-ga-phl"></a>**GA-PHL**: perceptive walking that adapts gait timing using terrain rebuilt under the robot in real time | `Oli` | USTC, LimX et al. | 2025 | Paper | [project](https://ga-phl.github.io/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2512.07464) |
 
@@ -52,6 +54,11 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-emr"></a>**EMR**: retargets human motion to 14 humanoids and 8 dexterous hands on CPU, with streaming teleoperation | `Oli`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | Southeast University, MBZUAI | 2026 | Code | [project](https://rcl-robotics.github.io/emr-project/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2612.03948)&nbsp;·&nbsp;[code](https://github.com/Beat-in-our-hearts/EMR) |
+| <a id="p-canonmimic"></a>**CanonMimic**: cross-embodiment motion tracker trained on 15 humanoids and evaluated zero-shot on eight unseen robots | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | [seerier](https://github.com/seerier) | 2026 | Code | [project](https://canonmimic.github.io)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2612.17317)&nbsp;·&nbsp;[code](https://github.com/seerier/CanonMimic) |
+| <a id="p-ura"></a>**URA**: improves humanoid motion trackers with minutes of real-world rollouts across five robot platforms | `Oli` | Galbot, Shandong University, HKU et al. | 2026 | Paper | [project](https://ura-humanoid.github.io/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2612.29055) |
+| <a id="p-xretarget"></a>**XRetarget**: retargets motion between six humanoids by transferring link orientations and foot-contact timing under geometric constraints | `Oli`&nbsp;*sim* | NUDT, HKU et al. | 2026 | Paper | [project](https://sakuborder.github.io/XRetarget/)&nbsp;·&nbsp;[paper](https://arxiv.org/abs/2612.23821) |
+| <a id="p-oli-ramwong"></a>**Oli Ramwong**: retargets Thai ramwong dance from video to the 31-joint humanoid with GVHMR and GMR, with Kaggle notebooks | `Oli`&nbsp;*sim* | [supat-roong](https://github.com/supat-roong) | 2026 | Code | [code](https://github.com/supat-roong/oli-ramwong-public) |
 | <a id="p-any2any"></a>**Any2Any**: transfers a pretrained whole-body tracking model to new humanoids with little adaptation | `Oli` `Luna` | LimX | 2026 | Code | [paper](https://arxiv.org/abs/2605.23733)&nbsp;·&nbsp;[code](https://github.com/Ming827/any2any_sonic2Oli) |
 | <a id="p-chip-for-oli"></a>**CHIP for Oli**: CHIP adaptive-compliance motion tracking task, ported and trained on mjlab | `Oli`&nbsp;*sim* | [Matt14-mander](https://github.com/Matt14-mander) | 2026 | Code | [code](https://github.com/Matt14-mander/chip-oli) |
 | <a id="p-supermimic-for-oli"></a>**SuperMimic for Oli**: SuperMimic world-model whole-body control, with one policy tracking 40 motions | `Oli`&nbsp;*sim* | [Tianxing Liu](https://github.com/liuskywalkerjskd) | 2026 | Code | [code](https://github.com/liuskywalkerjskd/supermimic_oli) |
@@ -89,6 +96,7 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 
 | Project | Robot | Author / Org | Year | Links |
 |---|---|---|---|---|
+| <a id="p-roqsim"></a>**roqsim**: plugin-driven MuJoCo simulator with a dedicated Oli locomotion plugin, policy and scene alongside other robots | `Oli`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | [cps-test-lab](https://github.com/cps-test-lab) | 2026 | [code](https://github.com/cps-test-lab/roqsim) |
 | <a id="p-limx-robotics-mcp"></a>**LimX Robotics MCP Server**: MCP server that lets AI agents load MuJoCo models, control joints and run policies | `TRON1` `Oli` | [sandraschi](https://github.com/sandraschi) | 2026 | [code](https://github.com/sandraschi/limx-robotics-mcp) |
 
 ### Deployment & control
@@ -116,6 +124,7 @@ Official Oli repositories: [humanoid-description](https://github.com/limxdynamic
 
 | Project | Robot | Author / Org | Year | Type | Links |
 |---|---|---|---|---|---|
+| <a id="p-asimov-sim"></a>**Asimov Sim**: open-source browser simulator with walking policies for Oli and Luna alongside four other humanoids | `Oli` `Luna`&nbsp;*sim*&nbsp;<sub>multi-robot</sub> | [ROBOT LTD](https://github.com/robot-ltd) | 2026 | Code | [project](https://AsimovSim.com)&nbsp;·&nbsp;[code](https://github.com/robot-ltd/asimov-sim) |
 | <a id="p-safesentinel-sonic-for-oli"></a>**SONIC Training for Oli**: GEAR-SONIC whole-body control on the 31-DoF model, with PICO VR teleoperation | `Oli`&nbsp;*sim* | [SafeSentinel](https://github.com/safe-sentinel-co) | 2026 | Code | [code](https://github.com/safe-sentinel-co/hu_d04_sonic_setup) |
 
 Built something on Oli? [Submit it](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml).
