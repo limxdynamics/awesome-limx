@@ -349,7 +349,7 @@ LimX のロボットが関わる企業のオープンソースと公開された
 
 ## コントリビュート
 
-自薦も他薦も歓迎します。[Pull Request](https://github.com/limxdynamics/awesome-limx/edit/main/README.md)、[投稿フォーム](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)、またはメール [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) でお送りください。英語・中国語・日本語・韓国語のどれでも構いません。収録基準は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。各カテゴリは年の新しい順に並んでいます。「種別」列は読者が得られるものを示します：すぐ動かせるもの（**コード**）、手順に沿って学べるもの（**チュートリアル**）、読むもの（**論文**）、メディア報道や発表（**報道**）。
+自薦も他薦も歓迎します。[Pull Request](https://github.com/limxdynamics/awesome-limx/edit/main/README.md)、[投稿フォーム](https://github.com/limxdynamics/awesome-limx/issues/new?template=add-project.yml)、またはメール [opensource@limxdynamics.com](mailto:opensource@limxdynamics.com) でお送りください。英語・中国語・日本語・韓国語のどれでも構いません。収録基準は [CONTRIBUTING_ja.md](CONTRIBUTING_ja.md) をご覧ください。各カテゴリは年の新しい順に並んでいます。「種別」列は読者が得られるものを示します：すぐ動かせるもの（**コード**）、手順に沿って学べるもの（**チュートリアル**）、読むもの（**論文**）、メディア報道や発表（**報道**）。
 
 掲載は LimX による推奨を意味するものではなく、権利はすべて原作者に帰属します。掲載の取り下げは、理由を問わずいつでも依頼できます。
 

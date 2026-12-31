@@ -1,6 +1,6 @@
 # 贡献指南
 
-[English](CONTRIBUTING.md)
+[English](CONTRIBUTING.md) | [日本語](CONTRIBUTING_ja.md)
 
 感谢你分享自己的工作。这个列表有用的前提是：每一条都指向真实存在、别人能核实的成果。
 
